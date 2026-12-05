@@ -1,6 +1,17 @@
 ---
 title: Protection and wiring (DCDB, ACDB, cables, MC4)
 summary: Between the panels and your switchboard sit the parts that keep a solar system safe, including distribution boxes, fuses, breakers, surge protectors, solar cables and connectors.
+seo_title: "DCDB, ACDB, Solar Cables and MC4 Connectors | Suryavamshi"
+description: "What the DCDB and ACDB do, why DC-rated fuses, isolators and surge protectors matter, and how solar cables and MC4 connectors keep a system safe."
+question: "What is a DCDB and ACDB in a solar system?"
+answer: "A DCDB (DC distribution box) sits between the solar panels and the inverter and holds DC fuses, a DC isolator and a surge protector. An ACDB (AC distribution box) sits between the inverter and the building supply and holds the AC breaker, surge protector and isolator. Together they protect people and equipment from faults and surges."
+faq:
+  - q: "Why do solar systems need DC-rated components?"
+    a: "Panel strings carry several hundred volts DC whenever there's daylight, and DC arcs are harder to extinguish than AC, so AC-rated parts are not a safe substitute."
+  - q: "What size cable is used for rooftop solar?"
+    a: "Home systems commonly use 4 mm² or 6 mm² UV-resistant solar DC cables. The exact size depends on current and cable length."
+  - q: "Can I mix MC4 connectors from different brands?"
+    a: "It is best not to. Connectors of different makes may not be designed to mate and can overheat over time."
 category: equipment
 order: 6
 audience: homes and businesses

@@ -1,0 +1,2271 @@
+# Suryavamshi Solar Library: full text
+> A free encyclopedia of rooftop solar for homes and businesses in India and Kerala: how panels work, system types, equipment, net metering, subsidies, costs and maintenance, plus an A to Z glossary.
+> Published by Suryavamshi Solar Projects LLP, Cherthala, Kerala, India. Phone +91 9061626868. Last reviewed 5 December 2026.
+> Source: https://suryavamshi.com/library/. General information; rules, subsidies and prices change. Final system capacity may vary based on location, roof orientation, shading, equipment efficiency, roof area and site conditions.
+
+
+---
+
+## How solar panels work
+URL: https://suryavamshi.com/library/how-solar-panels-work.html
+Topic: Solar basics
+Last reviewed: 2026-12-05
+
+**How do solar panels work?** Solar panels work through the photovoltaic effect. Light knocks electrons loose in treated silicon cells, and an electric field inside each cell pushes them into a current. The panels produce direct current (DC), which an inverter converts into the 230 V alternating current (AC) your home and the KSEB grid use.
+
+- Principle: Photovoltaic effect
+- Main material: Crystalline silicon
+- Cell voltage: About 0.5 to 0.7 V per cell
+- Typical home panel: 540 to 600 W, about 2.3 m × 1.1 m
+- Output: Direct current (DC), converted to AC by an [inverter](https://suryavamshi.com/library/glossary.html#inverter)
+- Moving parts: None
+
+A **solar panel** (or [PV module](https://suryavamshi.com/library/glossary.html#pv-module)) is a sheet of glass, cells and wiring that produces electricity whenever light falls on it. The process is called the **photovoltaic effect**: *photo* for light, *voltaic* for electricity. A rooftop system is simply many panels connected together, plus an [inverter](https://suryavamshi.com/library/solar-inverters.html) that makes their power usable in your home.
+
+### From sunlight to current
+
+Sunlight arrives as tiny packets of energy called photons. Inside a solar cell is a wafer of very pure silicon that has been treated ("doped") so that one side has a slight excess of electrons and the other a slight shortage. Where the two layers meet, a built-in electric field forms. This boundary is the **p–n junction**.
+
+When a photon with enough energy strikes the silicon, it knocks an electron loose. The electric field at the junction pushes freed electrons one way and the gaps they leave behind the other way. Thin metal lines printed on the cell collect those electrons, and when the cell is connected to a circuit, they flow as an electric current.
+
+That's the whole trick: light in, direct current (DC) out. Nothing moves, nothing burns, and the silicon itself is not used up.
+
+### From cell to panel to system
+
+One cell produces only about half a volt. To reach useful voltages, a panel wires its cells in series:
+
+| Level | What it is | Typical size |
+|---|---|---|
+| Cell | One silicon wafer (today often cut in half) | A few watts |
+| Panel (module) | 120 to 144 cells or half-cells behind glass | 540 to 600 W for homes |
+| String | Several panels wired in series | Hundreds of volts DC |
+| System | One or more strings plus inverter and protection | 1 kW to several hundred kW |
+
+The panel's aluminium frame, toughened front glass, encapsulant and backsheet (or rear glass, in [bifacial](https://suryavamshi.com/library/glossary.html#bifacial) panels) exist to keep the fragile cells dry and intact for 25 years or more.
+
+### Why you need an inverter
+
+Your home's wiring and appliances run on alternating current (AC) at 230 V, 50 Hz, the same as KSEB supply. Panels make DC. The [inverter](https://suryavamshi.com/library/solar-inverters.html) converts DC to AC, keeps the panels working at their best operating point (called [MPPT](https://suryavamshi.com/library/glossary.html#mppt)), and synchronises with the grid so solar and KSEB power can share your wiring safely.
+
+### What affects how much power you get
+
+- **Sunlight intensity.** Output rises and falls with the light. Panels still work under cloud, just at lower output. See [Sunlight, irradiance and peak sun hours](https://suryavamshi.com/library/sunlight-and-peak-sun-hours.html).
+- **Heat.** Silicon cells lose a little efficiency as they get hotter, roughly 0.3% to 0.4% of power for every degree Celsius above 25 °C. See [temperature coefficient](https://suryavamshi.com/library/glossary.html#temperature-coefficient).
+- **Shade.** Because cells are wired in series, shading even part of a panel can pull down the output of the whole string. See [Roof orientation, tilt and shading](https://suryavamshi.com/library/roof-orientation-tilt-and-shading.html).
+- **Dirt.** Dust, bird droppings and leaves block light. See [Cleaning and maintaining solar panels](https://suryavamshi.com/library/cleaning-and-maintenance.html).
+- **Angle.** Panels produce most when they face the sun squarely.
+
+**Good to know:** Solar panels use light, not heat. A cool, bright day is ideal. A very hot day actually lowers output slightly.
+
+### How efficient are solar panels?
+
+Panel **efficiency** is the share of sunlight hitting the panel that comes out as electricity. Mainstream panels sold in India today are roughly 20% to 23% efficient. That may sound low, but sunlight is free and abundant. Higher efficiency mainly means you need less roof area for the same power. See [Types of solar panels](https://suryavamshi.com/library/solar-panel-types.html) for how PERC, TOPCon and heterojunction cells compare.
+
+### Frequently asked questions
+**Do solar panels work on cloudy days?** Yes. Panels use daylight, not heat, so they keep producing under cloud, but at lower output. On heavy-overcast monsoon days a good panel still produces roughly 25% to 40% of its rated output.
+
+**Do solar panels work at night?** No. Panels need light to produce electricity. At night a grid-connected home draws power from KSEB, or from a battery in a hybrid system.
+
+**How efficient are solar panels today?** Mainstream panels sold in India today are roughly 20% to 23% efficient. Higher efficiency mainly means you need less roof area for the same power.
+
+
+---
+
+## kW vs kWh, and what a “unit” is
+URL: https://suryavamshi.com/library/kw-vs-kwh.html
+Topic: Solar basics
+Last reviewed: 2026-12-05
+
+**What is the difference between kW and kWh?** A kilowatt (kW) measures power, the rate at which energy flows. A kilowatt-hour (kWh) measures energy, the amount used over time. Running a 1 kW appliance for one hour uses 1 kWh, which is exactly one unit on a KSEB electricity bill. Solar systems are sized in kWp and save money in kWh.
+
+- kW: Power (rate), like the speed of a car
+- kWh: Energy (amount), like the distance travelled
+- 1 unit: 1 kWh on a KSEB bill
+- kWp: Peak DC power of solar panels under test conditions
+- Rule of thumb: In Kerala, 1 kW of panels makes about 3.5 to 4 kWh a day, averaged over the year
+
+Mixing up **kW** and **kWh** is the most common confusion in solar. The difference matters, because you size a system in kW but save money in kWh.
+
+### Power and energy
+
+- **Power** is how fast energy flows. It is measured in watts (W) or kilowatts (kW). 1 kW = 1,000 W.
+- **Energy** is how much flows over a period of time. It is measured in watt-hours (Wh) or kilowatt-hours (kWh).
+
+Think of a car: speed (km/h) is like power, and distance travelled (km) is like energy. A 1 kW heater running for 1 hour uses 1 kWh. The same heater running for 3 hours uses 3 kWh. A 100 W fan running for 10 hours also uses 1 kWh.
+
+### The "unit" on your KSEB bill
+
+When KSEB bills you for "units", each unit is one kilowatt-hour. If your bill shows 600 units for a two-month billing period, your home used 600 kWh, or about 300 kWh a month.
+
+### kWp: the size of a solar system
+
+Solar systems are sized in **kWp** (kilowatt-peak): the total DC power the panels can produce under standard test conditions ([STC](https://suryavamshi.com/library/glossary.html#stc)): strong sunlight of 1,000 W per square metre with the cells at 25 °C. Six 550 W panels make a 3.3 kWp array.
+
+Real-world output is almost always below kWp, because the sun is rarely that strong and panels run warmer than 25 °C. That is normal and is built into every honest generation estimate. See [How much electricity does a solar system produce?](https://suryavamshi.com/library/how-much-power-does-solar-produce.html).
+
+### kW vs kVA
+
+Inverters and electrical connections are sometimes rated in **kVA** (kilovolt-ampere), which includes power that flows back and forth without doing useful work. For homes the two are close. For factories with large motors, the gap can be significant. Your installer handles this during design.
+
+### Putting it together
+
+| You'll see | It measures | Example |
+|---|---|---|
+| 3 kWp system | Size of the panel array | Six 550 W panels |
+| 3 kW inverter | Maximum AC power out | Matches a 3 kWp array |
+| 12 kWh today | Energy made today | Shown in the inverter app |
+| 350 units/month | Energy used or made in a month | From your bill or app |
+
+**Kerala:** As a rough guide, a well-installed system in Kerala produces about 3.5 to 4 kWh per kWp per day averaged across the year, more on clear days and less in the monsoon. Our [solar calculator](https://suryavamshi.com/calculator.html) uses this kind of figure to estimate a size for your home.
+
+### Frequently asked questions
+**Is one unit of electricity equal to 1 kWh?** Yes. One unit on an Indian electricity bill is one kilowatt-hour (kWh) of energy.
+
+**What does kWp mean in solar?** kWp (kilowatt-peak) is the rated DC power of the solar panels under standard test conditions of 1,000 W/m² of sunlight at 25 °C. Six 550 W panels make a 3.3 kWp system.
+
+**How many units does a 1 kW solar system produce in Kerala?** As a rough guide, about 3.5 to 4 units a day averaged over the year, or about 105 to 120 units a month, depending on the site and weather.
+
+
+---
+
+## Sunlight, irradiance and peak sun hours
+URL: https://suryavamshi.com/library/sunlight-and-peak-sun-hours.html
+Topic: Solar basics
+Last reviewed: 2026-12-05
+
+**What are peak sun hours?** Peak sun hours express a day's total sunlight as the number of hours of full-strength sun at 1,000 watts per square metre. One peak sun hour equals 1 kWh of sunlight per square metre. Kerala rooftops typically receive roughly 4 to 5.5 peak sun hours a day, lower during the monsoon.
+
+- Irradiance: Power of sunlight, in W/m²
+- Insolation: Energy of sunlight over a day, in kWh/m²/day
+- 1 peak sun hour: 1 kWh/m², or one hour at 1,000 W/m²
+- Kerala: Roughly 4 to 5.5 peak sun hours a day, lower in the monsoon
+- Our calculator assumes: 4.3 peak sun hours, before losses
+
+Every solar estimate starts with one question: how much sunlight reaches the roof? Two related measurements answer it.
+
+### Irradiance: how strong the sunlight is
+
+**Irradiance** is the power of sunlight arriving on a surface, measured in watts per square metre (W/m²). Outside the atmosphere it is about 1,360 W/m². By the time it reaches the ground on a clear day, around noon, roughly 1,000 W/m² remains. Clouds, haze, dust and the sun's angle all reduce it.
+
+Panels are rated at exactly 1,000 W/m², called standard test conditions ([STC](https://suryavamshi.com/library/glossary.html#stc)). So a 550 W panel produces about 550 W only when the sunlight is that strong and the cells are 25 °C.
+
+### Insolation and peak sun hours
+
+**Insolation** is the total solar energy that falls on a surface over a day, measured in kWh/m² per day. It is often expressed as **peak sun hours** (PSH):
+
+> 1 peak sun hour = 1 kWh/m² = one hour of sunlight at 1,000 W/m²
+
+A day with 5 peak sun hours doesn't mean the sun shone for 5 hours. It means the whole day's varying sunlight, from dawn to dusk, added up to the same energy as 5 hours of full-strength sun.
+
+This makes the arithmetic simple. A 1 kWp array under 4.5 peak sun hours would produce 4.5 kWh, *before* real-world losses.
+
+### Sunlight in Kerala
+
+Kerala sits between about 8° and 13° north of the equator, so the sun is high in the sky all year. That's good for solar. But the state is also one of the wettest in India, with two monsoons: the south-west monsoon (roughly June to September) and the north-east monsoon (roughly October to November).
+
+- **Clear months** (about January to May) give the strongest output.
+- **Monsoon months** bring heavy cloud and lower output, though panels keep producing on overcast days. See our [monsoon guide](https://suryavamshi.com/solar-panels-monsoon-kerala.html).
+- **Year-round**, Kerala rooftops typically receive roughly 4 to 5.5 peak sun hours a day, varying by place, season and year.
+
+**Note:** Our [solar calculator](https://suryavamshi.com/calculator.html) assumes 4.3 peak sun hours and a performance ratio of 82%. That gives about 3.5 kWh per kWp per day, a deliberately careful figure. Actual generation depends on your site.
+
+### Where to look up sunlight data
+
+Free tools such as NREL's PVWatts and the Global Solar Atlas estimate sunlight and generation for any location from satellite data. They are good for a first look. A site assessment then adds what satellites can't see: your shading, roof angle and layout.
+
+### Frequently asked questions
+**How many peak sun hours does Kerala get?** Roughly 4 to 5.5 peak sun hours a day, varying by place, season and year. The monsoon months are lower and January to May are higher.
+
+**What is solar irradiance?** Irradiance is the power of sunlight falling on a surface, measured in W/m². Around noon on a clear day it is about 1,000 W/m² at ground level.
+
+**Where can I look up sunlight data for my location?** Free tools such as NREL's PVWatts and the Global Solar Atlas estimate sunlight and solar generation for any location from satellite data.
+
+Sources: NREL PVWatts Calculator (free generation estimates for any location) (https://pvwatts.nrel.gov/); Global Solar Atlas (World Bank / Solargis) (https://globalsolaratlas.info/)
+
+---
+
+## How much electricity does a solar system produce?
+URL: https://suryavamshi.com/library/how-much-power-does-solar-produce.html
+Topic: Solar basics
+Last reviewed: 2026-12-05
+
+**How many units does a solar system produce per day in Kerala?** A well-installed rooftop solar system in Kerala typically produces about 3.5 to 4 units (kWh) per kW per day averaged over the year. A 3 kW system therefore makes around 11 to 12 units a day, or roughly 350 units a month, with more on clear days and less in the monsoon.
+
+- Formula: kWp × peak sun hours × performance ratio
+- Typical performance ratio: About 75% to 85%
+- Kerala estimate: About 3.5 to 4 units per kWp per day, averaged over the year
+- 3 kW example: Around 350 units a month on average
+- Biggest losses: Heat, inverter conversion, dust, wiring, shade
+
+The single most useful number in solar is how many units (kWh) a system will produce. Here is how engineers estimate it, and why real output differs from the label.
+
+### The basic formula
+
+> **Daily generation (kWh) ≈ system size (kWp) × peak sun hours × performance ratio**
+
+- **System size** is the total panel rating in kWp. See [kW vs kWh, and what a “unit” is](https://suryavamshi.com/library/kw-vs-kwh.html).
+- **Peak sun hours** is the day's sunlight expressed as hours of full-strength sun. See [Sunlight, irradiance and peak sun hours](https://suryavamshi.com/library/sunlight-and-peak-sun-hours.html).
+- **Performance ratio** (PR) is the share of that ideal energy that actually reaches your meter after all losses.
+
+Example: a 3 kWp system, 4.3 peak sun hours and a PR of 0.82 gives 3 × 4.3 × 0.82 ≈ 10.6 kWh a day, or about 320 units a month. Our own 3 kW proposals quote about 11 to 12 units a day averaged across the year, around 350 a month. See the [3 kW system guide](https://suryavamshi.com/3kw-solar-system-kerala.html).
+
+### Where the losses go
+
+| Loss | Why it happens | Rough size |
+|---|---|---|
+| Temperature | Hot cells produce less. Rooftop panels often run 20 to 30 °C above air temperature. | Often the biggest, several % |
+| Inverter | Converting DC to AC | About 2% to 4% |
+| Dust and soiling | Dirt blocks light | 1% to 5%+, depending on cleaning |
+| Wiring | Resistance in DC and AC cables | 1% to 2% |
+| Mismatch | Panels in a string are never perfectly identical | About 1% to 2% |
+| Shade | Trees, tanks, parapets, neighbouring buildings | 0% to a lot |
+| Ageing | Panels slowly lose output over the years | About 0.4% to 0.7% a year |
+
+A well-designed, shade-free rooftop system in India typically achieves a performance ratio of roughly 75% to 85%.
+
+### Specific yield and CUF
+
+Two other ways to describe the same thing:
+
+- **Specific yield**: units per kWp per year. In Kerala, a good rooftop system typically gives somewhere around 1,300 to 1,450 kWh per kWp per year, depending on site and weather.
+- **Capacity utilisation factor (CUF)**: actual annual energy divided by what the system would make running at full rated power all 8,760 hours of the year. Rooftop solar in India typically has a CUF in the mid-teens, around 14% to 17%. It is widely used in commercial contracts and tenders.
+
+### Day to day, month to month
+
+Generation follows the weather. A clear day may give 4 to 5 units per kWp. A heavy monsoon day may give one or two. That's why sizing uses yearly averages, and why [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html) matters: it lets sunny-day surplus offset cloudy-day shortfall.
+
+**Watch out:** Be wary of any quote that promises a fixed number of units every single day, or "guaranteed" zero bills. Honest estimates are averages with a range.
+
+### How to check your own system
+
+Your inverter app shows daily, monthly and lifetime kWh. Compare each month with the same month last year rather than with the month before, because seasons change output a lot. A sudden drop on a clear day usually means dirt, shade, a tripped breaker or a fault. See [Net meter and solar monitoring](https://suryavamshi.com/library/net-meter-and-monitoring.html).
+
+### Frequently asked questions
+**What is performance ratio in solar?** Performance ratio is the share of the ideal solar energy that actually reaches your meter after losses from heat, inverter conversion, dust, wiring and shade. Good rooftop systems typically achieve about 75% to 85%.
+
+**How much does a 5 kW solar system produce in Kerala?** At about 3.5 to 4 units per kW per day, a 5 kW system produces roughly 17 to 20 units a day averaged over the year, or around 520 to 600 units a month.
+
+**Why is my solar output lower than the system size?** Panels are rated under lab conditions of strong sunlight and 25 °C cells. Real sunlight is usually weaker and rooftop panels run hotter, so output below the rating is normal.
+
+Sources: NREL PVWatts Calculator (https://pvwatts.nrel.gov/)
+
+---
+
+## A short history of solar power
+URL: https://suryavamshi.com/library/history-of-solar-power.html
+Topic: Solar basics
+Last reviewed: 2026-12-05
+
+**Who invented solar panels?** No single person invented solar panels. Edmond Becquerel observed the photovoltaic effect in 1839, and in 1954 researchers at Bell Labs demonstrated the first practical silicon solar cell, which converted about 6% of sunlight into electricity. Decades of research and mass manufacturing then made solar panels cheap enough for rooftops.
+
+- 1839: Edmond Becquerel observes the photovoltaic effect
+- 1954: Bell Labs demonstrates a practical silicon solar cell
+- 1958: Vanguard 1 satellite carries solar cells into space
+- 2010: India launches the Jawaharlal Nehru National Solar Mission
+- 2015: Cochin airport becomes known as the first fully solar-powered airport
+- 2024: PM Surya Ghar scheme launched for rooftop solar on homes
+
+The solar panel on a Kerala roof is the result of almost two centuries of science, space engineering and, more recently, mass manufacturing.
+
+### The discovery
+
+In **1839**, the French physicist Edmond Becquerel, then 19, noticed that certain materials produced a small electric current when exposed to light. This was the first observation of the **photovoltaic effect**. For decades it remained a curiosity. Early selenium cells in the late 1800s converted well under 1% of light into electricity.
+
+Understanding *why* it worked took a revolution in physics. Albert Einstein's 1905 explanation of the related photoelectric effect, that light arrives in packets of energy (photons), won him the Nobel Prize in 1921.
+
+### The first practical cell
+
+In **1954**, researchers at Bell Labs in the United States demonstrated the first practical silicon solar cell, converting about 6% of sunlight into electricity. It was far too expensive for everyday power, but perfect for one customer that could not use anything else: satellites.
+
+In **1958**, the Vanguard 1 satellite flew with solar cells, and solar became the standard power source for spacecraft.
+
+### Getting cheaper
+
+From the 1970s, oil shocks prompted governments to fund solar research. Over the following decades, larger factories, thinner wafers, better cells and automated production drove costs down dramatically. In much of the world, including India, new solar is now among the cheapest sources of electricity to build.
+
+Cell technology kept improving too: from early multicrystalline cells to monocrystalline [PERC](https://suryavamshi.com/library/glossary.html#perc), and now to [TOPCon](https://suryavamshi.com/library/glossary.html#topcon) and [heterojunction](https://suryavamshi.com/library/glossary.html#hjt) cells. See [Types of solar panels](https://suryavamshi.com/library/solar-panel-types.html).
+
+### Solar in India
+
+- **2010:** India launched the Jawaharlal Nehru National Solar Mission, with an initial target of 20 GW of solar by 2022. In 2015 the target was raised to 100 GW, including 40 GW of rooftop solar.
+- **2015:** Cochin International Airport in Kerala became widely known as the world's first airport to run fully on solar power.
+- **2019 onward:** The [ALMM](https://suryavamshi.com/library/glossary.html#almm) list and domestic content rules pushed for India-made modules and, later, cells. See [DCR panels and the ALMM list](https://suryavamshi.com/library/dcr-panels-and-almm.html).
+- **2024:** The government launched **PM Surya Ghar: Muft Bijli Yojana**, offering a central subsidy of up to ₹78,000 for rooftop solar on homes. See [Solar subsidies and schemes in India](https://suryavamshi.com/library/solar-subsidies-in-india.html).
+
+### Kerala's rooftop story
+
+Kerala has limited land and high rooftop density, which makes rooftops the natural place for solar. KSEB, ANERT (the state's renewable energy agency) and private installers have helped a large and fast-growing number of homes go solar. The rules governing how those homes connect to the grid were updated by KSERC in 2025. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html).
+
+### Frequently asked questions
+**When did solar power start in India?** India launched the Jawaharlal Nehru National Solar Mission in 2010 with a target of 20 GW by 2022, later raised to 100 GW including 40 GW of rooftop solar.
+
+**Which was the first fully solar-powered airport?** Cochin International Airport in Kerala became widely known in 2015 as the world's first airport to run fully on solar power.
+
+**When was PM Surya Ghar launched?** The Union Cabinet approved PM Surya Ghar: Muft Bijli Yojana on 29 February 2024, with a subsidy of up to ₹78,000 for rooftop solar on homes.
+
+Sources: PIB: Cabinet approves PM-Surya Ghar: Muft Bijli Yojana (29 February 2024) (https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2010130&reg=3&lang=2); US Department of Energy: The History of Solar (PDF) (https://www1.eere.energy.gov/solar/pdfs/solar_timeline.pdf)
+
+---
+
+## On-grid solar system
+URL: https://suryavamshi.com/library/on-grid-solar-system.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**What is an on-grid solar system?** An on-grid (grid-tied) solar system connects rooftop panels to the electricity grid through an inverter, without a battery. Your home uses solar power first, sends surplus to the grid through a net meter, and draws from the grid when solar isn't enough. It is the lowest-cost option, but gives no backup during a power cut.
+
+- Also called: Grid-tied, grid-connected
+- Battery: None
+- Power cut: Shuts down for safety (anti-islanding)
+- Metering: Net meter from KSEB
+- PM Surya Ghar subsidy: Eligible for homes, with DCR panels
+- Best for: Homes and businesses with reliable grid supply
+
+An **on-grid** solar system is connected to the electricity grid. During the day, your home uses solar power first. If the panels make more than you need, the extra flows out to the KSEB grid. At night or on cloudy days, you draw power from the grid as usual. A **net meter** records both directions.
+
+It is by far the most common type of rooftop system in Kerala and across India.
+
+### How it works
+
+1. **Panels** produce DC electricity.
+2. The **grid-tied inverter** converts it to AC that matches the grid's voltage and frequency.
+3. Your **appliances** use that solar power first.
+4. **Surplus** flows through the net meter to the grid and is credited to you.
+5. When solar isn't enough, you **draw** from the grid automatically. There's no switching and no interruption.
+
+The KSEB grid effectively works as a free "battery". You send units in during the day and take them back later. How those units are credited is decided by the rules on [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html).
+
+### Why it switches off during a power cut
+
+When grid supply fails, an on-grid inverter must shut down within moments. This is called **anti-islanding** protection. It stops your panels from sending power into lines that line workers believe are dead. So a basic on-grid system gives **no backup** during an outage, even at noon.
+
+If power cuts are a real problem where you live, look at a [Hybrid solar system](https://suryavamshi.com/library/hybrid-solar-system.html).
+
+### Advantages
+
+- **Lowest cost per kW.** There's no battery to buy or replace.
+- **Highest savings.** Almost every unit produced is used or credited.
+- **Simple and low maintenance.** Panels and inverter are the only main parts.
+- **Subsidy eligible.** Homes can get the PM Surya Ghar subsidy. See [PM Surya Ghar subsidy in Kerala](https://suryavamshi.com/pm-surya-ghar-subsidy-kerala.html).
+
+### Limitations
+
+- No backup in a power cut.
+- Needs KSEB approval, including a check that the local transformer has room for more solar. See [KSEB feasibility](https://suryavamshi.com/kseb-solar-feasibility-check.html).
+- How surplus units are valued depends on regulations, which can change. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html).
+
+### Main components
+
+| Component | Job |
+|---|---|
+| [Solar panels](https://suryavamshi.com/library/solar-panel-types.html) | Make DC power from sunlight |
+| [Grid-tied inverter](https://suryavamshi.com/library/solar-inverters.html) | DC to AC, MPPT, grid sync, anti-islanding |
+| [Mounting structure](https://suryavamshi.com/library/mounting-structures.html) | Holds panels at the right angle, resists wind |
+| [DCDB and ACDB](https://suryavamshi.com/library/protection-and-wiring.html) | Fuses, breakers and surge protection |
+| [Earthing and lightning arrester](https://suryavamshi.com/library/earthing-and-lightning-protection.html) | Safety |
+| [Net meter](https://suryavamshi.com/library/net-meter-and-monitoring.html) | Records import and export |
+
+### Frequently asked questions
+**Does an on-grid solar system work during a power cut?** No. An on-grid inverter shuts down automatically when grid supply fails, for the safety of line workers. For backup you need a hybrid system with a battery.
+
+**Is an on-grid system eligible for the PM Surya Ghar subsidy?** Yes. Homes with grid-connected rooftop systems using DCR panels, installed through a registered vendor, can get up to ₹78,000.
+
+**What is the difference between on-grid and off-grid solar?** An on-grid system is connected to the grid and needs no battery. An off-grid system has no grid connection and relies on batteries for night and cloudy weather.
+
+
+---
+
+## Hybrid solar system
+URL: https://suryavamshi.com/library/hybrid-solar-system.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**What is a hybrid solar system?** A hybrid solar system is connected to the electricity grid and also has a battery. A hybrid inverter manages panels, battery and grid together, so the system saves money through net metering like an on-grid system, and keeps selected essential loads running from the battery during a power cut.
+
+- Grid: Connected, with net metering
+- Battery: Yes, usually lithium (LFP) or lead-acid
+- Power cut: Keeps chosen loads running
+- Extra cost: Battery and a hybrid inverter
+- Subsidy: Panels can qualify; the battery is not subsidised
+- Best for: Areas with frequent or long outages
+
+A **hybrid** solar system combines the two other system types. Like an [on-grid system](https://suryavamshi.com/library/on-grid-solar-system.html), it is connected to the KSEB grid and uses net metering. Like an [off-grid system](https://suryavamshi.com/library/off-grid-solar-system.html), it has a [battery](https://suryavamshi.com/library/solar-batteries.html), so it can keep power flowing when the grid fails.
+
+### How it works
+
+A **hybrid inverter** manages three sources at once: panels, battery and grid.
+
+- **Sunny day, grid on:** Solar runs the home, tops up the battery, and sends surplus to the grid.
+- **Evening:** The battery can supply the home, or the grid can, depending on settings.
+- **Power cut:** The inverter isolates from the grid and powers the **backup circuit** from the battery and panels.
+
+Most installations wire only selected circuits, the **essential loads**, to the backup output. Backing up an air conditioner or a large motor needs a much bigger battery and inverter.
+
+### Sizing the battery
+
+Battery size is about how long, and what, you want to run in an outage. A simple approach:
+
+1. List the essential loads and their wattage (for example, 6 fans × 60 W, 10 LED lights × 10 W, fridge about 150 W, router 15 W).
+2. Estimate how many hours of backup you need.
+3. Multiply, then allow for usable capacity (see [depth of discharge](https://suryavamshi.com/library/glossary.html#dod)) and inverter losses.
+
+Our [on-grid vs hybrid guide](https://suryavamshi.com/on-grid-vs-hybrid-solar-kerala.html) works through an example in detail.
+
+### Advantages
+
+- Backup during power cuts, often with no noticeable break.
+- Same net-metering savings as on-grid for the energy you export.
+- Can use more of your own solar at night, which is useful if export credit is valued lower than imported power.
+
+### Limitations
+
+- **Higher upfront cost.** The battery and hybrid inverter add significantly to the price.
+- **Battery replacement.** Batteries wear out sooner than panels. See [Solar batteries](https://suryavamshi.com/library/solar-batteries.html).
+- **Not all of it is subsidised.** Under PM Surya Ghar, the subsidy is linked to panel capacity, not the battery. See [PM Surya Ghar subsidy in Kerala](https://suryavamshi.com/pm-surya-ghar-subsidy-kerala.html).
+
+### Is hybrid right for you?
+
+| Choose hybrid if… | Choose on-grid if… |
+|---|---|
+| Power cuts are frequent or long | Supply is reliable |
+| You run critical loads (medical equipment, home office, pumps) | Lowest cost and fastest payback matter most |
+| You want to use more solar at night | You don't mind outages being handled by the grid or an existing UPS |
+
+### Frequently asked questions
+**Is the battery in a hybrid system subsidised?** No. Under PM Surya Ghar the subsidy is linked to panel capacity. The battery is not subsidised.
+
+**Can a hybrid system run my whole house in a power cut?** It can, but that needs a large battery and inverter. Most homes back up only essential loads such as lights, fans, the fridge, Wi-Fi and a pump.
+
+**Should I choose hybrid or on-grid?** Choose hybrid if power cuts are frequent or long, or you run critical loads. Choose on-grid if supply is reliable and lowest cost and fastest payback matter most.
+
+
+---
+
+## Off-grid solar system
+URL: https://suryavamshi.com/library/off-grid-solar-system.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**What is an off-grid solar system?** An off-grid solar system powers a building with no connection to the electricity grid. Panels charge batteries that supply power at night and in cloudy weather. It suits remote farms, estates and sites without a grid line, but costs more per unit than grid-connected solar and is not covered by the PM Surya Ghar subsidy.
+
+- Grid: Not connected
+- Battery: Essential
+- Backup: Everything depends on panels and batteries
+- Subsidy: Not covered by PM Surya Ghar
+- Best for: Sites without a grid connection
+
+An **off-grid** (stand-alone) solar system runs a building with no connection to the electricity grid. All power comes from panels, stored in batteries for night and cloudy weather, sometimes with a generator for long spells of bad weather.
+
+### Where off-grid makes sense
+
+- Remote farms, estates and plantations without a nearby line.
+- Telecom towers, pumps and monitoring stations.
+- Homestays or cottages where extending a grid line is impractical.
+
+For homes already on the KSEB grid, an [on-grid](https://suryavamshi.com/library/on-grid-solar-system.html) or [hybrid](https://suryavamshi.com/library/hybrid-solar-system.html) system is almost always better value.
+
+### How it is sized
+
+Off-grid design is harder because there is no grid to fall back on.
+
+- **Energy budget.** Add up daily kWh for every load.
+- **Days of autonomy.** How many cloudy days the battery must carry you through, often two to three.
+- **Worst-month sunlight.** In Kerala, panels must be sized for monsoon months, not for April.
+- **Battery capacity.** Large enough for the autonomy target, within a safe [depth of discharge](https://suryavamshi.com/library/glossary.html#dod).
+
+The result is usually a much larger panel array and battery than a grid-connected home of the same size would need, and a lot of surplus energy is wasted on sunny days.
+
+### Advantages and limitations
+
+**Advantages:** total independence from grid outages, and power where no grid exists.
+
+**Limitations:**
+- Highest cost per unit of energy used.
+- Batteries need care and periodic replacement. See [Solar batteries](https://suryavamshi.com/library/solar-batteries.html).
+- Not eligible for PM Surya Ghar, which is for grid-connected rooftop systems.
+- Usage must be managed. Running heavy loads after several cloudy days can drain the battery.
+
+### Frequently asked questions
+**Is off-grid solar good for a home in Kerala?** Usually not if you already have a KSEB connection. On-grid or hybrid systems are better value. Off-grid suits places without a grid connection.
+
+**How long do off-grid batteries need to last?** Designers typically size batteries for two to three cloudy days of autonomy, and size panels for monsoon sunlight, not for sunny months.
+
+**Does off-grid solar get a subsidy?** Not under PM Surya Ghar, which is for grid-connected rooftop systems on homes.
+
+
+---
+
+## How to size a rooftop solar system
+URL: https://suryavamshi.com/library/how-to-size-a-solar-system.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**What size solar system do I need for my home?** Divide your average monthly electricity use by the units 1 kW of solar produces in a month, about 105 to 120 units in Kerala. A home using 300 to 400 units a month usually needs about 3 kW. Then check roof space (about 100 sq ft per kW), shade, your connection and KSEB rules.
+
+- Start with: 12 months of units (kWh) from your bills
+- Quick rule (Kerala): About 1 kW per 100 to 120 units a month
+- Roof area: About 100 sq ft of shade-free roof per kW
+- Panels: About 2 panels of 540 to 600 W per kW
+- Limits: Sanctioned load, phase, transformer capacity, KSERC rules
+- Tool: [Solar calculator](https://suryavamshi.com/calculator.html)
+
+Too small and you'll keep paying a large bill. Too big and you pay for panels whose surplus earns less than it costs. Good sizing balances your **consumption**, your **roof** and the **rules**.
+
+### Step 1: Find your real consumption
+
+Collect a year of electricity bills. KSEB bills homes every two months, so add the units from six bills, or use the consumption history on KSEB's website or app. Divide by 12 for your average monthly use.
+
+Why a full year? Use changes with the seasons: more fans and AC in March to May, less in the monsoon. A single bill can mislead.
+
+**Good to know:** Planning an AC, an EV, an induction cooktop or a new floor? Add their expected units now. It is easier to size for them up front than to extend the system later.
+
+### Step 2: Convert units to kW
+
+Use the generation estimate from [How much electricity does a solar system produce?](https://suryavamshi.com/library/how-much-power-does-solar-produce.html). In Kerala, about 3.5 to 4 units per kW per day averaged over the year, or roughly 105 to 120 units per kW per month.
+
+> **System size (kW) ≈ monthly units ÷ (units per kW per month)**
+
+| Average monthly use | Indicative size |
+|---|---|
+| 150 to 250 units | 2 kW |
+| 300 to 400 units | 3 kW |
+| 450 to 550 units | 4 to 5 kW |
+| 600 to 800 units | 5 to 7 kW |
+| 900 units and above | 8 kW or more, often three-phase |
+
+These are starting points only. Our [solar calculator](https://suryavamshi.com/calculator.html) does this arithmetic from your bill.
+
+### Step 3: Check the roof
+
+- **Area.** Allow roughly 100 square feet (about 9 to 10 m²) of shade-free roof per kW, including walking space for cleaning and maintenance.
+- **Shade.** Water tanks, parapets, trees and neighbouring buildings can rule out part of the roof. See [Roof orientation, tilt and shading](https://suryavamshi.com/library/roof-orientation-tilt-and-shading.html).
+- **Structure.** Flat RCC terraces are ideal. Sheet roofs and tiled roofs need different structures. See [Mounting structures](https://suryavamshi.com/library/mounting-structures.html).
+
+If the roof is smaller than the ideal system, an [elevated structure](https://suryavamshi.com/library/glossary.html#elevated-structure) or higher-wattage panels can help.
+
+### Step 4: Check the connection and rules
+
+- **Sanctioned load and phase.** Larger systems may need a three-phase connection or a load enhancement. See [Single-phase vs three-phase solar](https://suryavamshi.com/library/single-phase-vs-three-phase-solar.html).
+- **Transformer capacity.** KSEB checks whether the local transformer has room for more rooftop solar. See [KSEB solar feasibility check](https://suryavamshi.com/kseb-solar-feasibility-check.html).
+- **Metering rules.** Limits on net metering, and charges for larger systems, can change the best size. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html).
+- **Subsidy.** For homes, the PM Surya Ghar subsidy rises up to 3 kW and then stays flat at ₹78,000. See [PM Surya Ghar subsidy in Kerala](https://suryavamshi.com/pm-surya-ghar-subsidy-kerala.html).
+
+### Step 5: Choose the system type and equipment
+
+Decide between [on-grid](https://suryavamshi.com/library/on-grid-solar-system.html) and [hybrid](https://suryavamshi.com/library/hybrid-solar-system.html), then the number and wattage of panels and a matching [inverter](https://suryavamshi.com/library/solar-inverters.html).
+
+### Why not simply go bigger?
+
+Under net metering, units you export are set off against units you import. Surplus beyond what you use over the settlement period is typically paid at a much lower rate than the tariff you pay. So a system much larger than your consumption usually lengthens the payback. See [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html).
+
+**Note:** Every estimate here is indicative. Final system capacity may vary based on location, roof orientation, shading, equipment efficiency, roof area and site conditions. A [free site assessment](https://suryavamshi.com/contact.html) confirms it.
+
+### Frequently asked questions
+**How much roof space does a 3 kW solar system need?** About 300 square feet of shade-free roof, at roughly 100 square feet per kW including walking space.
+
+**How many solar panels are needed for 3 kW?** About six panels of 540 to 600 W each, roughly two panels per kW.
+
+**Should I install a bigger solar system than I need?** Usually not. Surplus beyond your consumption over the settlement period is typically paid at a much lower rate than your tariff, so oversizing lengthens payback.
+
+
+---
+
+## Roof orientation, tilt and shading
+URL: https://suryavamshi.com/library/roof-orientation-tilt-and-shading.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**Which direction should solar panels face in Kerala?** In Kerala, solar panels produce the most when they face south, tilted at about 10° to 12° on flat roofs. Because Kerala is close to the equator, east- or west-facing panels at a low tilt lose only a modest share of output. Avoiding shade matters more than the exact angle.
+
+- Best direction (Kerala): Facing south
+- East or west: Usually only a modest loss at low tilt
+- Typical tilt: About 10° to 12° on flat roofs
+- Shade: The single biggest avoidable loss
+- Check: Shadow analysis across the year, not just at noon
+
+Two panels of the same brand can produce very different amounts of energy depending on where and how they are mounted.
+
+### Orientation (azimuth)
+
+In the northern hemisphere, the sun is generally to the south. Panels in Kerala therefore produce most when they **face south**.
+
+Because Kerala is only about 8° to 13° north of the equator, the sun passes nearly overhead for part of the year. At low tilt, an east- or west-facing array loses only a modest share of annual output compared with south. That makes east–west layouts a reasonable option where the roof shape demands it. North-facing tilted panels lose more and are best avoided.
+
+### Tilt
+
+The **tilt** is the angle between the panel and the horizontal. A common rule is that the best fixed tilt is close to the site's latitude. For most of Kerala, that's around 8° to 13°.
+
+On flat RCC roofs, installers in Kerala typically tilt panels at about **10° to 12° facing south**. That angle:
+
+- captures nearly all the available annual sunlight,
+- lets monsoon rain wash dust off, because flat panels collect dirt and puddles at the edge,
+- keeps wind load lower than a steep tilt.
+
+On sloping roofs, panels usually follow the roof slope, because a custom angle adds cost and wind load.
+
+### Shading: the hidden thief
+
+Shade does more damage than most people expect. Cells in a panel, and panels in a string, are wired in series, so the weakest point limits the current. A shadow across part of one panel can reduce the output of the whole string.
+
+Panels include **bypass diodes** that let current skip shaded cell groups, which limits the damage but doesn't eliminate it.
+
+Common sources of shade on Kerala roofs:
+
+- water tanks and staircase rooms (*mumty*),
+- parapet walls and railings,
+- coconut palms and other trees, which also grow,
+- neighbouring buildings, mobile towers and cable bundles.
+
+**Watch out:** A shadow that misses the panels at noon may cover them at 9 am or 4 pm, or in December when the sun is lower in the south. A proper shadow analysis looks at the sun's path across the whole year.
+
+### Dealing with shade
+
+1. **Avoid it.** Place panels on the unshaded part of the roof, even if that means a smaller system.
+2. **Raise the panels.** An [elevated structure](https://suryavamshi.com/library/glossary.html#elevated-structure) lifts panels above parapets and tanks.
+3. **Split the strings.** An inverter with two or more [MPPT](https://suryavamshi.com/library/glossary.html#mppt) inputs lets shaded and unshaded panels work separately.
+4. **Panel-level electronics.** [Microinverters](https://suryavamshi.com/library/glossary.html#microinverter) or [optimisers](https://suryavamshi.com/library/glossary.html#optimiser) let each panel work independently. They cost more and are used mostly on complex or partly shaded roofs.
+5. **Trim trees,** with permission, and plan for growth.
+
+### Frequently asked questions
+**What is the best tilt angle for solar panels in Kerala?** About 10° to 12° facing south on flat roofs. It captures nearly all the annual sunlight and lets rain wash dust off.
+
+**How much does shade affect solar panels?** A lot. Because cells and panels are wired in series, shade on part of one panel can reduce the output of the whole string.
+
+**Can solar panels face east or west?** Yes. At low tilt in Kerala the loss compared with south is modest, so east–west layouts are reasonable where the roof requires them.
+
+
+---
+
+## Single-phase vs three-phase solar
+URL: https://suryavamshi.com/library/single-phase-vs-three-phase-solar.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**Do I need a single-phase or three-phase solar inverter?** Match the inverter to your electricity connection. A single-phase connection (230 V) needs a single-phase inverter, and a three-phase connection (415 V between phases) normally uses a three-phase inverter that feeds all phases equally. Larger home systems and most businesses use three-phase. KSEB rules and your sanctioned load can limit system size.
+
+- Single-phase: Two wires (phase and neutral), 230 V
+- Three-phase: Four wires (three phases and neutral), 415 V between phases
+- Typical homes: Single-phase
+- Larger homes and businesses: Three-phase
+- Who decides limits: KSEB and KSERC rules for your connection
+
+Electricity reaches buildings in one of two common ways: **single-phase** or **three-phase**. Your connection decides what kind of solar inverter you need and can cap the size of the system.
+
+### The difference
+
+- **Single-phase** supply uses one live wire and a neutral at 230 V. Most smaller homes in Kerala have single-phase connections.
+- **Three-phase** supply uses three live wires and a neutral, with 415 V between phases. Larger homes, apartments, shops, offices and factories usually have three-phase connections, especially with several ACs, pumps or motors.
+
+Your KSEB bill and the meter itself show which one you have.
+
+### What it means for solar
+
+- **Inverter type.** A single-phase connection needs a single-phase inverter. A three-phase connection normally uses a three-phase inverter that feeds all three phases equally.
+- **System size.** Larger systems are generally connected on three-phase supply. Limits on solar capacity for a connection are set by KSEB and KSERC rules and by your sanctioned load, so check them before finalising size.
+- **Balance.** Putting a large single-phase inverter on one phase of a three-phase building can unbalance the supply. Three-phase inverters avoid this.
+
+### Do I need to upgrade to three-phase?
+
+Possibly, if you want a system larger than your current connection allows, or if your consumption is growing (AC, EV charging). Upgrading the connection involves an application to KSEB, fees, and sometimes changes to your meter and wiring. Your installer will tell you during the site assessment whether it is needed.
+
+Our [8 kW three-phase system guide](https://suryavamshi.com/8kw-solar-system-kerala.html) shows an example of a larger three-phase home system.
+
+**Note:** Phase and sanctioned load rules are technical and change over time. Treat this article as background, and confirm the requirements for your connection with KSEB or your installer.
+
+### Frequently asked questions
+**How do I know if my home has single-phase or three-phase supply?** Your KSEB bill and meter show the connection type. Three-phase connections have three live wires and a neutral.
+
+**Can I install a large solar system on single-phase supply?** There are limits set by KSEB and KSERC rules and your sanctioned load. Larger systems are generally connected on three-phase supply.
+
+**Do I need to upgrade to three-phase for solar?** Possibly, if you want a system larger than your connection allows. Upgrading needs an application to KSEB and fees.
+
+
+---
+
+## Solar for apartments and housing societies
+URL: https://suryavamshi.com/library/solar-for-apartments-and-housing-societies.html
+Topic: Systems & design
+Last reviewed: 2026-12-05
+
+**Can apartments install rooftop solar?** Yes. Apartments usually connect rooftop solar to the common service connection that powers lifts, pumps and common lighting, lowering maintenance charges. Housing societies and RWAs can get ₹18,000 per kW under PM Surya Ghar for common facilities, and Kerala's 2025 rules allow net metering up to 500 kW for apartment common service connections.
+
+- Typical use: Common areas such as lifts, pumps, lights and EV charging
+- Central support: ₹18,000 per kW for GHS/RWA common facilities
+- Capacity limit for support: Up to 500 kW, at up to 3 kW per house
+- Kerala net metering: Up to 500 kW for common service connections in multi-storey apartments
+- Other options: Virtual and group net metering
+
+Apartments are where many people in Kochi and other Kerala cities live, but they come with a puzzle: many households, one roof, and many meters.
+
+### The usual approach: power the common areas
+
+The simplest and most common setup connects a rooftop system to the building's **common service connection**, the one that runs:
+
+- lifts and water pumps,
+- corridor, staircase and compound lighting,
+- security systems, gates and intercoms,
+- shared EV chargers.
+
+Common-area bills are often large and fall mainly in the day, which is a good match for solar. The savings lower the monthly maintenance charge for every owner.
+
+### Central support for housing societies
+
+Under **PM Surya Ghar: Muft Bijli Yojana**, Group Housing Societies and Residents' Welfare Associations (GHS/RWA) can receive central financial assistance of **₹18,000 per kW** for rooftop solar for common facilities, including EV charging. The supported capacity is capped at 500 kW, counted at up to 3 kW per house. The usual scheme conditions, such as using [DCR panels](https://suryavamshi.com/library/dcr-panels-and-almm.html) and a registered vendor, apply. See [Solar subsidies and schemes in India](https://suryavamshi.com/library/solar-subsidies-in-india.html).
+
+### Metering options
+
+**Kerala:** KSERC's 2025 regulations allow [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html) for multi-storey residential apartments up to 500 kW for common service connections, and also provide for newer arrangements such as virtual net metering. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html).
+
+- **Net metering on the common connection** is the most straightforward.
+- **[Virtual net metering](https://suryavamshi.com/library/glossary.html#vnm)** lets the energy from one shared system be credited across several consumers' bills according to an agreed share.
+- **[Group net metering](https://suryavamshi.com/library/glossary.html#gnm)** lets surplus from one connection offset consumption at other connections belonging to the same consumer.
+
+Eligibility, minimum sizes and procedures for virtual and group arrangements are set by KSERC and KSEB, so confirm them before planning.
+
+### Practical questions for an association
+
+1. **Who owns the roof?** The association, usually, so the decision needs a resolution under its bye-laws.
+2. **How much roof is usable?** Lift machine rooms, tanks and antennas take space and cast shade.
+3. **Structure and waterproofing.** Use non-penetrating or properly sealed mounting so the terrace stays watertight. See [Mounting structures](https://suryavamshi.com/library/mounting-structures.html).
+4. **Access and safety.** Plan safe access for cleaning and maintenance.
+5. **Funding.** Common funds, a special levy, a loan or a [RESCO model](https://suryavamshi.com/library/capex-opex-and-resco-models.html).
+
+### Frequently asked questions
+**What subsidy do housing societies get for solar?** Under PM Surya Ghar, Group Housing Societies and Residents' Welfare Associations can get ₹18,000 per kW for common facilities, including EV charging, up to 500 kW at up to 3 kW per house.
+
+**What is virtual net metering?** Virtual net metering credits the energy from one shared solar system across several consumers' bills according to an agreed share, such as flats in one building.
+
+**Can individual flat owners use apartment rooftop solar?** It depends on the metering arrangement. Common-area systems are simplest. Virtual or group net metering can share benefits, subject to KSERC and KSEB rules.
+
+Sources: MNRE: Operational guidelines for PM Surya Ghar CFA to residential consumers (https://mnre.gov.in/en/notice/operational-guidelines-for-implementation-of-the-component-central-financial-assistance-to-residential-consumers-of-pm-surya-ghar-muft-bijli-yojana/); Bioenergy Times: KSERC notifies Renewable Energy and Related Matters Regulations, 2025 (https://bioenergytimes.com/kerala-state-electricity-regulatory-commission-notifies-kserc-regulations-2025/)
+
+---
+
+## Types of solar panels
+URL: https://suryavamshi.com/library/solar-panel-types.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**What are the main types of solar panels?** Most rooftop panels today are monocrystalline silicon. By cell technology, the main types are PERC (p-type), TOPCon and heterojunction (HJT), which are usually n-type and slightly more efficient with better heat performance. Datasheets also list features such as bifacial, half-cut cells and glass-glass construction. Mainstream panels are about 20% to 23% efficient.
+
+- Most common today: Monocrystalline silicon
+- Cell technologies: PERC (p-type), TOPCon and HJT (n-type)
+- Typical efficiency: About 20% to 23%
+- Home panel sizes: About 540 to 600 W
+- Common features: Half-cut cells, multi-busbar, bifacial, glass-glass
+- Look for: BIS certification, ALMM listing, IEC 61215 / 61730 testing
+
+A panel's datasheet can read like alphabet soup. This guide decodes it, from the type of silicon to the way the cells are cut and packaged.
+
+### By material
+
+| Type | What it is | Where you see it |
+|---|---|---|
+| **Monocrystalline** | Cells cut from a single silicon crystal. Uniform dark look, highest efficiency. | Almost all new rooftop panels |
+| **Polycrystalline** | Cells cast from many crystals. Blue, speckled look, lower efficiency. | Older installations; now largely phased out |
+| **Thin-film** | Very thin layers (such as CdTe) on glass. Lower efficiency per square metre. | Some large ground-mounted plants |
+
+For rooftops, where space is limited, monocrystalline panels are the standard choice today.
+
+### By cell technology
+
+Inside "monocrystalline" there are several generations of cell design. Each squeezes more power out of the same area.
+
+### PERC
+**Passivated Emitter and Rear Cell.** A layer on the back of the cell reflects light back for a second pass and reduces losses. PERC was the mainstream technology for several years and is usually made on **p-type** silicon wafers.
+
+### TOPCon
+**Tunnel Oxide Passivated Contact.** An ultra-thin oxide layer and a doped silicon layer improve the rear contact. TOPCon is usually made on **n-type** wafers, typically has slightly higher efficiency, a better [temperature coefficient](https://suryavamshi.com/library/glossary.html#temperature-coefficient) and lower first-year degradation than PERC, and has rapidly become the mainstream technology.
+
+### Heterojunction (HJT)
+Combines crystalline silicon with thin layers of amorphous silicon. HJT cells have very good temperature behaviour, which helps in hot climates, and high efficiency, but have usually cost more to make.
+
+### Back-contact
+All the metal contacts move to the back of the cell, so the front has no lines blocking light. Premium and less common.
+
+### Features you will see on datasheets
+
+- **Half-cut cells.** Each cell is cut in two, which halves the current in each half and reduces resistive losses and hot spots. It also improves tolerance to partial shade. A "144 half-cell" panel is a 72-cell design with every cell halved.
+- **Multi-busbar (MBB) / 0BB.** More, thinner contact wires collect current with less shading and loss.
+- **[Bifacial](https://suryavamshi.com/library/glossary.html#bifacial).** Cells collect light from both sides. The rear gain depends on what is under the panel: a white or light roof, and enough height, help most.
+- **Glass-glass (dual glass).** Glass on both faces instead of a plastic backsheet. More robust against moisture, often paired with bifacial cells and longer warranties.
+- **Wattage class.** Larger wafers and more cells mean that today's home panels are commonly 540 to 600 W or more, each about 2.3 m × 1.1 m.
+
+### How to compare panels
+
+1. **Certification.** In India, PV modules need BIS registration and should be tested to IEC 61215 (performance) and IEC 61730 (safety).
+2. **ALMM listing,** and DCR if you want the home subsidy. See [DCR panels and the ALMM list](https://suryavamshi.com/library/dcr-panels-and-almm.html).
+3. **Efficiency and wattage.** These matter most when roof space is tight.
+4. **Temperature coefficient.** Lower is better in Kerala's heat.
+5. **Degradation and warranty.** First-year loss, annual loss and the warranted output after 25 or 30 years. See [Panel degradation, lifespan and warranties](https://suryavamshi.com/library/degradation-and-warranties.html).
+6. **Manufacturer track record and service in India.**
+
+**Good to know:** Efficiency is about area, not quality. A 21% panel and a 22.5% panel of the same wattage produce about the same energy. The more efficient one is simply a little smaller.
+
+### Frequently asked questions
+**Which is better, TOPCon or PERC?** TOPCon usually has slightly higher efficiency, a better temperature coefficient and lower first-year degradation than PERC, and has become the mainstream technology. Price and warranty also matter.
+
+**Are bifacial solar panels worth it?** They collect light on the back too. Gain depends on the surface underneath and mounting height. Light roofs and elevated structures help most.
+
+**Are polycrystalline panels still used?** They are largely phased out for rooftops in favour of more efficient monocrystalline panels.
+
+Sources: NREL: Best Research-Cell Efficiency Chart (https://www.nrel.gov/pv/cell-efficiency.html)
+
+---
+
+## DCR panels and the ALMM list
+URL: https://suryavamshi.com/library/dcr-panels-and-almm.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**What is the difference between DCR and non-DCR solar panels?** DCR (Domestic Content Requirement) panels use solar cells and modules made in India. Non-DCR panels may use imported cells. DCR panels usually cost more but are required for the PM Surya Ghar home subsidy of up to ₹78,000. Businesses without subsidy commonly use non-DCR panels, subject to ALMM rules.
+
+- ALMM: MNRE's Approved List of Models and Manufacturers
+- List-I: Solar PV modules
+- List-II: Solar PV cells, in force from 1 June 2026
+- DCR: Cells and modules made in India
+- Needed for: PM Surya Ghar home subsidy, and other government schemes
+- Typical price: DCR panels usually cost more than non-DCR
+
+Two acronyms come up again and again in Indian solar quotations: **ALMM** and **DCR**. They decide which panels you are allowed, or required, to use.
+
+### ALMM: the approved list
+
+The **Approved List of Models and Manufacturers** is maintained by the Ministry of New and Renewable Energy (MNRE). A manufacturer's factory and models are inspected and enlisted.
+
+- **List-I** covers solar PV **modules** (panels).
+- **List-II** covers solar PV **cells**. MNRE made it effective from **1 June 2026**, so projects that must use ALMM modules also need modules made with List-II cells, subject to the exemptions and transition dates MNRE has notified.
+
+ALMM matters for government-supported projects, and MNRE has applied it to net-metering and open-access projects too. MNRE has clarified certain exemptions and dates for List-II, including for net-metering and open-access projects commissioned by 31 December 2026. Because these rules have changed several times, always check the latest MNRE notices or ask your installer.
+
+### DCR vs non-DCR
+
+**DCR** (Domestic Content Requirement) panels use **cells and modules made in India**. **Non-DCR** panels may be assembled in India from imported cells, or imported entirely.
+
+| | DCR | Non-DCR |
+|---|---|---|
+| Cells | Made in India | Often imported |
+| PM Surya Ghar home subsidy | Required | Not eligible |
+| Price | Usually higher | Usually lower |
+| Typical use | Subsidised home systems, government schemes | Commercial and industrial projects without subsidy |
+
+### Which should you choose?
+
+- **Homes claiming PM Surya Ghar:** DCR is mandatory. The subsidy, up to ₹78,000, normally more than covers the price difference. See [PM Surya Ghar subsidy in Kerala](https://suryavamshi.com/pm-surya-ghar-subsidy-kerala.html).
+- **Businesses:** There is no PM Surya Ghar subsidy for non-residential consumers, so non-DCR panels are common, subject to any ALMM requirements for the project.
+
+**Watch out:** Ask for the exact panel model and check its DCR status and ALMM listing. Panel serial numbers and the DCR certificate are part of the subsidy paperwork, so a wrong panel can cost you the subsidy.
+
+### Frequently asked questions
+**Are DCR panels mandatory for the PM Surya Ghar subsidy?** Yes. Any non-DCR panel makes a home system ineligible for the PM Surya Ghar subsidy.
+
+**What is ALMM List-II?** ALMM List-II is MNRE's approved list of solar cell manufacturers, effective from 1 June 2026, with exemptions and transition dates notified by MNRE.
+
+**How can I check if a panel is DCR?** Ask for the exact panel model and the DCR certificate, and check the manufacturer's ALMM listing. Serial numbers are part of the subsidy paperwork.
+
+Sources: MNRE: ALMM order and notices (PDF, 2026) (https://mnre.gov.in/static/uploads/2026/10/47a7f5489232b4634abc74957ad59e34.pdf); Powerline: MNRE clarifies applicability of ALMM List-II for solar PV cells (August 2026) (https://powerline.net.in/2026/08/07/mnre-clarifies-applicability-of-almm-list-ii-for-solar-pv-cells/); MNRE: Operational guidelines for PM Surya Ghar CFA to residential consumers (https://mnre.gov.in/en/notice/operational-guidelines-for-implementation-of-the-component-central-financial-assistance-to-residential-consumers-of-pm-surya-ghar-muft-bijli-yojana/)
+
+---
+
+## Solar inverters
+URL: https://suryavamshi.com/library/solar-inverters.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**What does a solar inverter do?** A solar inverter converts the panels' direct current (DC) into alternating current (AC) for your home and the grid. It also tracks the panels' maximum power point (MPPT), synchronises with the grid, shuts down during power cuts for safety, and reports generation to a monitoring app. Most homes use a string inverter.
+
+- Job: DC to AC conversion, MPPT, grid sync, protection
+- Efficiency: Typically about 97% to 98.5% for string inverters
+- Common home type: Single-phase string inverter
+- Life: Usually shorter than panels; plan for a replacement
+- Warranty: Typically 5 to 10 years, sometimes extendable
+- Must have: Anti-islanding, BIS certification
+
+The inverter is the brain of a solar system. Panels produce direct current (DC) that changes with every passing cloud. The inverter turns that into clean alternating current (AC) at 230 V or 415 V and 50 Hz, in step with the grid.
+
+### What an inverter does
+
+1. **Converts DC to AC** so your appliances and the grid can use it.
+2. **Tracks the maximum power point ([MPPT](https://suryavamshi.com/library/glossary.html#mppt)).** A panel's output depends on the voltage it is operated at. The inverter constantly adjusts to find the point of maximum power as light and temperature change.
+3. **Synchronises with the grid,** matching its voltage, frequency and phase.
+4. **Protects** against faults: anti-islanding during power cuts, ground faults, over- and under-voltage, over-temperature.
+5. **Records and reports** generation to an app or portal. See [Net meter and solar monitoring](https://suryavamshi.com/library/net-meter-and-monitoring.html).
+
+### Types of inverter
+
+| Type | How it works | Best for |
+|---|---|---|
+| **String inverter** | One box for a string, or a few strings, of panels | Most homes and businesses with unshaded roofs |
+| **Microinverter** | A small inverter behind each panel | Shaded or complex roofs; panel-level monitoring |
+| **String + optimisers** | DC optimisers on each panel feed one inverter | Partial shade, panel-level monitoring |
+| **Hybrid inverter** | Manages panels, battery and grid | [Hybrid systems](https://suryavamshi.com/library/hybrid-solar-system.html) with backup |
+| **Off-grid inverter / PCU** | Runs a site from panels and batteries alone | [Off-grid systems](https://suryavamshi.com/library/off-grid-solar-system.html) |
+| **Central inverter** | Very large single unit | Utility-scale plants |
+
+### Sizing: the DC/AC ratio
+
+Panels rarely hit their full rated power, especially in heat, so installers often connect slightly more panel kWp than the inverter's AC rating. This **DC/AC ratio** is commonly around 1.1 to 1.25. A modest ratio uses the inverter more fully. Too high a ratio "clips" useful energy on bright days. Too low wastes inverter capacity.
+
+### MPPT inputs and strings
+
+Many inverters have two or more independent MPPT inputs. Panels on different roof faces, or with different shading, should go on separate MPPTs so one group doesn't drag down the other. See [Roof orientation, tilt and shading](https://suryavamshi.com/library/roof-orientation-tilt-and-shading.html).
+
+### Choosing an inverter
+
+- **Matches your connection:** single-phase or three-phase. See [Single-phase vs three-phase solar](https://suryavamshi.com/library/single-phase-vs-three-phase-solar.html).
+- **Certified** for India, and accepted for net metering by KSEB.
+- **Efficiency:** compare the weighted (European or CEC) efficiency, not just the peak figure.
+- **Number of MPPTs** for your roof layout.
+- **Monitoring app** that is easy to use, with alerts.
+- **Warranty and local service:** a fast replacement matters more than a long brochure.
+- **IP rating:** IP65 or better for outdoor or semi-outdoor mounting.
+
+### Placement
+
+Mount the inverter in shade, out of direct rain, with free airflow, and close enough to the panels to keep DC cables short. Heat shortens the life of electronics, so a cool, ventilated spot pays off.
+
+### Frequently asked questions
+**Which type of solar inverter is best for homes?** A string inverter suits most homes with unshaded roofs. Microinverters or optimisers help on shaded or complex roofs, and hybrid inverters are needed for battery backup.
+
+**How long do solar inverters last?** Usually less than the panels. Inverter warranties are typically 5 to 10 years, so plan for at least one replacement over the panels' life.
+
+**What is MPPT in a solar inverter?** Maximum power point tracking continuously adjusts the panels' operating voltage to extract the most power as light and temperature change.
+
+
+---
+
+## Solar batteries
+URL: https://suryavamshi.com/library/solar-batteries.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**Which battery is best for a solar system, lithium or lead-acid?** Lithium iron phosphate (LFP) batteries have become the common choice for new solar systems because they allow deeper use, last several thousand cycles, need little maintenance and are compact. Lead-acid batteries cost less upfront but give shallower usable capacity, wear out sooner and need more care. The right choice depends on budget and how often you use backup.
+
+- Measured in: kWh (energy) and kW (power)
+- Common chemistries: Lithium iron phosphate (LFP), lead-acid
+- LFP: Deeper usable capacity, longer cycle life, little maintenance
+- Lead-acid: Lower upfront cost, shallower use, more maintenance
+- Needed for: Hybrid and off-grid systems
+- Subsidy: Not covered by PM Surya Ghar
+
+A battery lets you use solar energy when the sun isn't shining, at night or during a power cut. It is the heart of [hybrid](https://suryavamshi.com/library/hybrid-solar-system.html) and [off-grid](https://suryavamshi.com/library/off-grid-solar-system.html) systems, and it is not needed for a basic [on-grid](https://suryavamshi.com/library/on-grid-solar-system.html) system.
+
+### Key battery terms
+
+- **Capacity (kWh):** how much energy it stores. For 12 V or 48 V batteries rated in Ah, kWh = volts × Ah ÷ 1,000. For example, 48 V × 100 Ah = 4.8 kWh.
+- **Power (kW):** how fast it can deliver energy, which decides what loads it can run at once.
+- **[Depth of discharge](https://suryavamshi.com/library/glossary.html#dod) (DoD):** how much of the capacity you can safely use.
+- **Cycle life:** how many charge-discharge cycles it lasts before capacity drops to a set level, often 70% or 80% of new.
+- **Round-trip efficiency:** energy out ÷ energy in. Some is always lost as heat.
+
+### Lithium vs lead-acid
+
+| | Lithium iron phosphate (LFP) | Lead-acid (tubular, VRLA) |
+|---|---|---|
+| Usable depth | Typically about 80% to 90%+ | Typically about 50% for long life |
+| Cycle life | Typically several thousand cycles | Typically several hundred to around 1,500 |
+| Round-trip efficiency | High, often above 90% | Lower, roughly 75% to 85% |
+| Maintenance | Very little; built-in BMS | Water topping (flooded types), ventilation |
+| Weight and space | Compact and light | Heavy and bulky |
+| Upfront price | Higher | Lower |
+
+Figures vary by product, temperature and how hard the battery is used. Compare datasheets and warranty terms.
+
+**LFP** has become the common chemistry for new solar storage because it is stable, long-lasting and has a lower fire risk than some other lithium chemistries. It relies on a **battery management system (BMS)** that protects the cells and talks to the hybrid inverter.
+
+### How big a battery?
+
+1. List the loads you want to back up and their wattage.
+2. Multiply by the hours of backup you need, to get kWh.
+3. Divide by the usable DoD, and allow for inverter losses.
+
+Example: 400 W of essential loads for 4 hours = 1.6 kWh. With LFP at 90% DoD and about 10% losses, that's roughly a 2 kWh battery. Our [on-grid vs hybrid guide](https://suryavamshi.com/on-grid-vs-hybrid-solar-kerala.html) has a fuller example.
+
+### Care and safety
+
+- Install in a cool, dry, ventilated place, out of direct sun.
+- Keep lead-acid batteries topped up and terminals clean.
+- Use a battery and inverter that are certified as compatible.
+- Don't add new batteries to an old bank. Mismatched batteries age badly.
+
+### Frequently asked questions
+**How big a solar battery do I need?** Add up the watts of the loads you want to back up, multiply by the hours of backup, then allow for usable depth of discharge and inverter losses. For example, 400 W for 4 hours needs roughly a 2 kWh LFP battery.
+
+**Do I need a battery for solar?** Not for an on-grid system. Batteries are needed for hybrid systems with backup and for off-grid systems.
+
+**Is a solar battery covered by the PM Surya Ghar subsidy?** No. The subsidy is linked to panel capacity, not the battery.
+
+
+---
+
+## Mounting structures
+URL: https://suryavamshi.com/library/mounting-structures.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**What is a solar mounting structure?** A solar mounting structure is the frame that holds panels at the right angle on a roof or the ground. In Kerala it must resist monsoon winds and coastal corrosion and keep the roof watertight. Common types are tilted frames on flat RCC terraces, elevated structures, rails on sheet roofs and hooks on tiled roofs.
+
+- Materials: Hot-dip galvanised steel, aluminium, coated GI
+- Flat roofs: Tilted frames, typically about 10° to 12° facing south
+- Sheet roofs: Clamps and rails fixed to purlins
+- Elevated: Raised frames that keep the terrace usable
+- Design checks: Wind load, corrosion, waterproofing, access
+
+Panels sit on a frame called the **mounting structure**. It is easy to overlook, but it decides whether the system survives the monsoon, keeps your roof watertight and stays at a productive angle for decades.
+
+### Types of structure
+
+| Roof type | Structure | Notes |
+|---|---|---|
+| Flat RCC terrace | Tilted frames on concrete pedestals or anchored legs | Most common in Kerala homes |
+| Flat RCC, terrace in use | **[Elevated structure](https://suryavamshi.com/library/glossary.html#elevated-structure)**, raised high | Keeps space underneath for drying clothes, gardens or parking; clears parapet shade |
+| Metal sheet roof | Rails clamped to the sheet or fixed to purlins | Common on factories and warehouses |
+| Tiled roof | Hooks fixed to rafters under the tiles | Needs careful work to avoid leaks |
+| Ground | Ground-mounted frames on foundations | Farms, open plots, larger sites |
+
+### Materials and corrosion
+
+- **Hot-dip galvanised (HDG) steel.** Steel dipped in molten zinc. Coating thickness matters, especially near the coast.
+- **Aluminium.** Light and naturally corrosion-resistant, common on sheet roofs.
+- **Pre-galvanised or coated GI.** Cheaper, but cut ends and drill holes can rust if not treated.
+
+Fasteners should be stainless steel or properly coated. Mixing metals, such as aluminium against plain steel, can cause galvanic corrosion in salty, humid air.
+
+### Wind
+
+Panels act like sails. Structures should be designed for local wind speeds using the Indian wind load code (IS 875 Part 3), with the right anchoring and bracing. Higher tilt and higher elevation increase wind load, which is one reason flat roofs in Kerala use modest tilts.
+
+### Waterproofing
+
+Drilling into an RCC terrace can cause leaks if not sealed. Good practice includes:
+
+- concrete pedestals or anchors with proper sealing (such as chemical anchors with waterproof sealant),
+- not blocking roof drainage,
+- treating the terrace before installation if it is old or already leaking.
+
+### Access and maintenance
+
+Leave walkways for cleaning and inspection. An elevated structure should allow safe access to every panel without stepping on them.
+
+### Frequently asked questions
+**What is an elevated solar structure?** A structure that raises panels well above the terrace, keeping the space underneath usable and lifting panels clear of parapet shade.
+
+**Which material is best for solar structures near the coast?** Hot-dip galvanised steel with an adequate zinc coating, or aluminium, with stainless or properly coated fasteners.
+
+**Will solar panels cause roof leaks?** Not if anchoring is properly sealed, drainage is not blocked and an old terrace is treated before installation.
+
+
+---
+
+## Protection and wiring (DCDB, ACDB, cables, MC4)
+URL: https://suryavamshi.com/library/protection-and-wiring.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**What is a DCDB and ACDB in a solar system?** A DCDB (DC distribution box) sits between the solar panels and the inverter and holds DC fuses, a DC isolator and a surge protector. An ACDB (AC distribution box) sits between the inverter and the building supply and holds the AC breaker, surge protector and isolator. Together they protect people and equipment from faults and surges.
+
+- DCDB: DC distribution box between panels and inverter
+- ACDB: AC distribution box between inverter and building supply
+- SPD: Surge protective device, on both DC and AC sides
+- DC cables: UV-resistant solar cables, commonly 4 mm² or 6 mm² copper
+- Connectors: MC4-type, used as matched pairs
+
+The panels and inverter get the attention, but a safe, long-lasting system depends on the **balance of system** (BOS): everything that connects and protects them.
+
+### DCDB: the DC distribution box
+
+The **DC distribution box** sits between the panel strings and the inverter. It typically contains:
+
+- **DC fuses** or breakers to protect each string from fault currents,
+- a **DC isolator** to safely disconnect the panels for maintenance,
+- a **DC surge protective device (SPD)** to divert voltage spikes, for example from nearby lightning, to earth.
+
+Because panel strings can carry several hundred volts DC whenever there's daylight, every DC component must be rated for DC at that voltage. AC-rated parts are not a safe substitute.
+
+### ACDB: the AC distribution box
+
+The **AC distribution box** sits between the inverter and your building's main board or meter. It typically includes:
+
+- an **MCB** (miniature circuit breaker) or MCCB for overcurrent protection,
+- an **RCD/RCCB** where required, for earth-leakage protection,
+- an **AC SPD**,
+- an isolator so the inverter can be disconnected from the supply.
+
+### Cables
+
+- **DC solar cables** run from panels to the inverter. They must withstand years of sun, heat and rain, so use proper solar cables, which are UV-resistant, double-insulated and typically tinned copper. Common sizes for homes are 4 mm² and 6 mm².
+- **AC cables** run from the inverter to the ACDB and the building supply, sized for the current and distance.
+- **Size and length.** Undersized or long cables waste energy as heat and can be a fire risk. Designers aim for low voltage drop.
+- **Routing.** Cables should run in UV-resistant conduits or trays, be clamped, and be kept out of standing water.
+
+### MC4 connectors
+
+Panels connect to each other and to string cables with **MC4-type** connectors. Good practice:
+
+- Use connectors of the **same make and type** on both halves of a joint.
+- Crimp with the proper tool, not pliers.
+- Never connect or disconnect under load.
+- Keep them off the roof surface, where water can pool.
+
+**Watch out:** Loose or mismatched connectors are a common cause of heating and faults in solar systems. They are worth checking during annual maintenance. See [Cleaning and maintaining solar panels](https://suryavamshi.com/library/cleaning-and-maintenance.html).
+
+### Frequently asked questions
+**Why do solar systems need DC-rated components?** Panel strings carry several hundred volts DC whenever there's daylight, and DC arcs are harder to extinguish than AC, so AC-rated parts are not a safe substitute.
+
+**What size cable is used for rooftop solar?** Home systems commonly use 4 mm² or 6 mm² UV-resistant solar DC cables. The exact size depends on current and cable length.
+
+**Can I mix MC4 connectors from different brands?** It is best not to. Connectors of different makes may not be designed to mate and can overheat over time.
+
+
+---
+
+## Earthing and lightning protection
+URL: https://suryavamshi.com/library/earthing-and-lightning-protection.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**Why is earthing important for solar panels?** Earthing connects the panel frames, structure, inverter and distribution boxes to the ground so that faults and surges flow safely to earth instead of through people or equipment. A typical home system uses separate earth pits for the DC side, the AC side and the lightning arrester, and installers commonly aim for earth resistance below about 5 ohms.
+
+- Purpose: Shock protection, fault clearing, surge and lightning safety
+- Typical layout: Separate earth pits for the panel frames (DC), the AC side and the lightning arrester
+- Electrodes: Copper-bonded rods or GI pipes, often with earth-enhancing compound
+- Commonly targeted resistance: Below about 5 ohms
+- Lightning: An air terminal (lightning arrester) above the array
+
+A rooftop solar array is a large metal structure on the highest point of the building. **Earthing** and **lightning protection** make sure that faults, surges and lightning strikes go safely into the ground instead of through people or equipment.
+
+### Earthing
+
+**Earthing** (grounding) connects metal parts to the ground through a low-resistance path. In a solar system it is used to:
+
+- bond the **panel frames and structure**, so they can never carry a dangerous voltage,
+- earth the **inverter and distribution boxes**,
+- give **surge protective devices** a path to divert surges,
+- help protective devices trip quickly in a fault.
+
+A typical home installation uses separate **earth pits** for different purposes, commonly one for the DC side (frames and structure), one for the AC side, and one for the lightning arrester. Installers often use copper-bonded or GI electrodes with earth-enhancing compound to keep resistance low through dry months.
+
+**Good to know:** Installers commonly aim for an earth resistance below about 5 ohms. It is measured with an earth tester at commissioning, and is worth rechecking every year or two, because soil dries and connections corrode.
+
+### Lightning protection
+
+A **lightning arrester** (air terminal) is a metal rod mounted above the array, connected by a dedicated down conductor to its own earth pit. It gives a lightning strike a preferred path to ground, away from the panels and wiring.
+
+Lightning protection works together with **surge protective devices** in the [DCDB and ACDB](https://suryavamshi.com/library/protection-and-wiring.html), which protect electronics from the induced surges of nearby strikes. Neither one replaces the other.
+
+### What good work looks like
+
+- Continuous bonding of all panel frames and structure sections, not just one corner.
+- Proper earthing cable sizes and lugs, with no twisted wires.
+- Inspection chambers so earth pits can be tested.
+- The arrester's down conductor kept separate from PV cables and routed as directly as possible.
+- Earth resistance measured and recorded at commissioning.
+
+### Frequently asked questions
+**How many earth pits does a home solar system need?** Commonly three: one for the DC side, one for the AC side and one for the lightning arrester.
+
+**Do solar panels attract lightning?** Panels do not attract lightning in themselves, but an array on the highest point of a building is exposed, so a lightning arrester and surge protection are recommended, especially in Kerala's thunderstorm seasons.
+
+**How often should solar earthing be tested?** Earth resistance is measured at commissioning and is worth rechecking every year or two.
+
+
+---
+
+## Net meter and solar monitoring
+URL: https://suryavamshi.com/library/net-meter-and-monitoring.html
+Topic: Equipment
+Last reviewed: 2026-12-05
+
+**How do I read a solar net meter?** A net meter shows two main readings: import (units drawn from the KSEB grid) and export (surplus solar units sent to the grid). It does not show total solar generation, which comes from the inverter app. Solar used directly equals generation minus export, and total home use equals import plus generation minus export.
+
+- Net meter: Bi-directional meter, installed and sealed by KSEB
+- Records: Import (from grid) and export (to grid)
+- Generation: Shown by the inverter, and sometimes a separate solar meter
+- Self-consumption: Generation − export
+- Total home use: Import + generation − export
+
+Once your system is running, you'll have two sources of numbers: the **net meter** and the **inverter's monitoring**. Understanding both helps you read your bill and spot problems early.
+
+### The net meter
+
+A **net meter** (bi-directional meter) replaces your normal energy meter. It counts energy in both directions:
+
+- **Import:** units drawn from the KSEB grid,
+- **Export:** surplus solar units sent to the grid.
+
+KSEB installs and seals the net meter as part of the connection process. Your bill uses its readings to work out the net units for each billing period under the [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html) rules.
+
+### Monitoring generation
+
+Your inverter measures how much your panels produce. Most inverters connect to Wi-Fi and send data to an app showing:
+
+- power right now (kW),
+- energy today, this month and lifetime (kWh),
+- alerts and error codes.
+
+Some systems also have a separate **generation meter** on the inverter output.
+
+### Putting the numbers together
+
+| What you want | How to calculate it |
+|---|---|
+| Solar used directly in the home | Generation − Export |
+| Total electricity your home used | Import + Generation − Export |
+| Share of solar used in the home | (Generation − Export) ÷ Generation |
+
+Example for one month: generation 360 units, export 200, import 150. Solar used directly = 160 units. Total home use = 150 + 360 − 200 = 310 units.
+
+### Using monitoring to catch problems
+
+- **Compare like with like.** Compare this month with the same month last year, or a clear day with another clear day.
+- **Watch for sudden drops** on sunny days. Common causes are heavy dirt, new shade, a tripped breaker, a loose connector or a Wi-Fi drop that stops data, not generation.
+- **Check error codes** in the app and note them for your installer.
+- **Keep Wi-Fi working.** If the inverter goes offline, the system usually keeps producing, but you lose the record.
+
+See [Cleaning and maintaining solar panels](https://suryavamshi.com/library/cleaning-and-maintenance.html) for a simple routine.
+
+### Frequently asked questions
+**Who installs the net meter in Kerala?** KSEB installs and seals the bi-directional net meter as part of the solar connection process.
+
+**Why doesn't my net meter show solar generation?** It only records what crosses the meter. Units you use directly from solar never pass through it.
+
+**What should I do if my solar app shows low generation?** Compare with a similar clear day. Common causes are heavy dirt, new shade, a tripped breaker, a loose connector or the inverter losing Wi-Fi.
+
+
+---
+
+## Net metering, net billing and gross metering
+URL: https://suryavamshi.com/library/net-metering.html
+Topic: Grid, rules & subsidies
+Last reviewed: 2026-12-05
+
+**What is net metering?** Net metering is a billing arrangement in which the solar units you export to the grid are set off against the units you import, and you pay only for the net difference. A bi-directional net meter records both. Surplus is carried forward to later bills, and any remainder at the end of the settlement period is usually paid at a lower, regulated rate.
+
+- Net metering: Exported units set off against imported units
+- Net billing: Exports paid at a set rate; imports billed at tariff
+- Gross metering: All generation sold to the utility
+- Meter: Bi-directional net meter from KSEB
+- Kerala rules: KSERC (Renewable Energy and Related Matters) Regulations, 2025
+
+A grid-connected solar system rarely makes exactly what you use. At noon it usually makes more; at night, nothing. The **metering arrangement** decides how the surplus you send to the grid is counted, and therefore how much you save.
+
+Someone who both consumes and produces electricity is often called a **prosumer**.
+
+### Net metering
+
+Under **net metering**, a bi-directional [net meter](https://suryavamshi.com/library/net-meter-and-monitoring.html) records units you **import** and units you **export**. Exported units are set off against imported units, and you are billed for the net difference.
+
+> **Net units billed = Units imported − Units exported** (when imports are larger)
+
+If you export more than you import in a billing period, the surplus is carried forward ("banked") to later periods. At the end of the **settlement period** set by the regulator, any remaining surplus is typically paid for at a rate fixed by the regulator, which is usually well below the retail tariff.
+
+**Why it is attractive:** each exported unit is worth roughly as much as a unit you would otherwise buy. Timing matters much less, because the grid absorbs daytime surplus and returns it later.
+
+### Net billing
+
+Under **net billing** (sometimes called net feed-in), imports and exports are valued separately:
+
+- every **imported** unit is billed at your normal tariff,
+- every **exported** unit is credited at a fixed rate, which is often lower.
+
+Under net billing, solar you **use directly** is worth far more than solar you **export**. That rewards matching the system to daytime consumption, or adding a battery.
+
+### Gross metering
+
+Under **gross metering**, all the energy the system generates is sold to the utility at an agreed tariff, and your own consumption is billed separately as if the system did not exist. It suits owners who want to sell power rather than offset their bill.
+
+### Side by side
+
+| | Net metering | Net billing | Gross metering |
+|---|---|---|---|
+| What is credited | Exported units set off against imported units | Exported units paid at a set rate | All generation sold |
+| Value of exported unit | About the same as the tariff, within the settlement period | Usually lower than the tariff | Contract tariff |
+| Best system size | Close to annual consumption | Close to daytime use | As large as allowed |
+
+### Kerala
+
+**Kerala:** Metering for rooftop solar in Kerala is governed by the **KSERC (Renewable Energy and Related Matters) Regulations, 2025**. The final regulations allow net metering for domestic consumers up to 20 kW, with exemptions from grid support charges for systems up to 10 kW. They also provide for net billing, gross metering and newer options such as virtual net metering. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html) for a summary.
+
+### Other arrangements
+
+- **[Virtual net metering](https://suryavamshi.com/library/glossary.html#vnm):** one system's output is credited across several consumers, such as flats in a building.
+- **[Group net metering](https://suryavamshi.com/library/glossary.html#gnm):** surplus at one of a consumer's connections offsets use at their other connections.
+- **Time-of-day (ToD) accounting:** units may be valued differently depending on when they are imported or exported.
+
+**Note:** Metering rules, settlement rates and charges are set by the regulator and change from time to time. Always check the current KSERC regulations and KSEB orders, or ask your installer, before deciding on system size.
+
+### Frequently asked questions
+**What is the difference between net metering and net billing?** Net metering sets exported units off against imported units. Net billing values them separately: imports at the normal tariff and exports at a set, usually lower, rate.
+
+**What is the net metering limit in Kerala?** Under the final KSERC 2025 regulations, net metering is allowed for domestic consumers up to 20 kW, industrial consumers up to 500 kW and apartment common service connections up to 500 kW.
+
+**What is gross metering?** Gross metering sells all the energy a system generates to the utility at an agreed tariff, while your own consumption is billed separately.
+
+Sources: KSERC (Renewable Energy and Related Matters) Regulations, 2025 (PDF) (https://dev.erckerala.org/api/storage/final-regulations/BDm5OZBLIuAbHoyTX0xoploDz82DbFy1O6klxxfS.pdf); Bioenergy Times: KSERC notifies Renewable Energy and Related Matters Regulations, 2025 (https://bioenergytimes.com/kerala-state-electricity-regulatory-commission-notifies-kserc-regulations-2025/)
+
+---
+
+## Kerala's rooftop solar rules (KSERC 2025)
+URL: https://suryavamshi.com/library/kerala-solar-rules-2025.html
+Topic: Grid, rules & subsidies
+Last reviewed: 2026-12-05
+
+**What are Kerala's new rooftop solar rules?** Kerala's rooftop solar rules are the KSERC (Renewable Energy and Related Matters) Regulations, 2025, in force from 6 November 2025. As reported at notification, they allow net metering for homes up to 20 kW and industries up to 500 kW, exempt systems up to 10 kW from grid support charges, and limit rooftop solar to 90% of a transformer's capacity.
+
+- Full name: KSERC (Renewable Energy and Related Matters) Regulations, 2025
+- Regulator: Kerala State Electricity Regulatory Commission
+- In force: From 6 November 2025, to 31 March 2030
+- Domestic net metering: Up to 20 kW
+- Grid support charge: Not charged on systems up to 10 kW
+- Transformer limit: Rooftop solar up to 90% of a transformer's capacity
+
+In Kerala, the rules for connecting rooftop solar to the grid, and for billing it, are set by the **Kerala State Electricity Regulatory Commission (KSERC)**. KSEB, the distribution utility, applies them. The current rules are the **KSERC (Renewable Energy and Related Matters) Regulations, 2025**, which replaced the earlier 2020 net-metering regulations.
+
+This article is a summary for orientation only. The notified regulation, and any later amendments and KSEB orders, are what count.
+
+### From draft to final
+
+KSERC published a draft in May 2025. It proposed, among other things, limiting net metering to systems of 1 to 3 kW, or up to 5 kW with battery storage, and a grid support charge. The draft drew strong objections from homeowners, installers and industry groups.
+
+The **final regulations**, notified later in 2025, were significantly relaxed compared with the draft.
+
+### Key points of the final regulations
+
+As reported at notification:
+
+- **Effective period:** in force from 6 November 2025 until 31 March 2030, with new billing arrangements applied from 1 January 2026.
+- **Net metering limits:**
+  - domestic consumers up to **20 kW**,
+  - industrial consumers up to **500 kW**,
+  - agricultural consumers up to **3,000 kW**,
+  - multi-storey residential apartments up to **500 kW** for common service connections.
+- **Grid support charges:**
+  - **not charged** on systems up to and including 10 kW,
+  - for larger systems, charged only on energy drawn from the grid in non-solar hours that is adjusted against banked energy: 50 paise per unit for the first 300 units in a month and ₹1 per unit beyond that,
+  - agricultural consumers are exempt.
+- **Other metering options:** net billing, gross metering, virtual net metering and related arrangements, with provisions for newer ideas such as vehicle-to-grid and virtual power plants.
+
+**Kerala:** Most home systems in Kerala are well under 10 kW, so under the final rules they can use net metering without a grid support charge.
+
+### Transformer capacity
+
+The regulations also limit how much rooftop solar can connect to a single distribution transformer, to 90% of its capacity. When a transformer is full, new connections may need upgrades, export limits or other solutions. This is why KSEB checks **technical feasibility** before approving a system. See our [KSEB feasibility guide](https://suryavamshi.com/kseb-solar-feasibility-check.html).
+
+### What it means for buyers
+
+1. **Homes up to 10 kW:** net metering remains the default and is straightforward.
+2. **Larger homes and businesses:** factor grid support charges, and the value of exports, into sizing and payback. Matching the system to daytime use, or adding storage, may make more sense.
+3. **Apartments:** common-area systems up to 500 kW can use net metering. See [Solar for apartments and housing societies](https://suryavamshi.com/library/solar-for-apartments-and-housing-societies.html).
+4. **Check before you buy:** capacity limits, charges and procedures can be amended. Ask your installer to confirm the arrangement for your connection.
+
+### Frequently asked questions
+**Is there a grid support charge on rooftop solar in Kerala?** Not for systems up to and including 10 kW. Larger systems pay 50 paise per unit for the first 300 units and ₹1 per unit beyond, on non-solar-hour drawal adjusted against banked energy.
+
+**Did Kerala limit net metering to 3 kW?** That was in the May 2025 draft. The final regulations relaxed it, allowing domestic net metering up to 20 kW.
+
+**When did the KSERC 2025 regulations take effect?** They were reported to be in force from 6 November 2025 until 31 March 2030, with new billing arrangements from 1 January 2026.
+
+Sources: KSERC (Renewable Energy and Related Matters) Regulations, 2025 (PDF) (https://dev.erckerala.org/api/storage/final-regulations/BDm5OZBLIuAbHoyTX0xoploDz82DbFy1O6klxxfS.pdf); Bioenergy Times: KSERC notifies Renewable Energy and Related Matters Regulations, 2025 (https://bioenergytimes.com/kerala-state-electricity-regulatory-commission-notifies-kserc-regulations-2025/); Mercom: From leader to lagging? Kerala's net metering cap proposal (on the 2025 draft) (https://mercomindia.com/from-leader-to-lagging-keralas-net-metering-cap-proposal-threatens-growth)
+
+---
+
+## Solar subsidies and schemes in India
+URL: https://suryavamshi.com/library/solar-subsidies-in-india.html
+Topic: Grid, rules & subsidies
+Last reviewed: 2026-12-05
+
+**How much solar subsidy can I get in India?** Under PM Surya Ghar: Muft Bijli Yojana, homes get ₹30,000 per kW for the first 2 kW and ₹18,000 for the third kW, up to a maximum of ₹78,000 for systems of 3 kW or more. Housing societies get ₹18,000 per kW for common facilities. The system must use DCR panels and a registered vendor.
+
+- Main scheme: PM Surya Ghar Muft Bijli Yojana (2024)
+- Homes: ₹30,000/kW for the first 2 kW, ₹18,000 for the 3rd kW, capped at ₹78,000
+- Housing societies (GHS/RWA): ₹18,000 per kW for common facilities, up to 500 kW
+- Conditions: DCR panels, registered vendor, national portal, capex model
+- Businesses: No PM Surya Ghar subsidy
+- Farmers: PM-KUSUM, for solar pumps and agricultural feeders
+
+Government support can cut the cost of rooftop solar significantly, but only if you meet the conditions. Here is an overview of the schemes most relevant to Kerala.
+
+### PM Surya Ghar: Muft Bijli Yojana (homes)
+
+Approved by the Union Cabinet in February 2024, **PM Surya Ghar** is the main scheme for rooftop solar on homes. It provides **central financial assistance (CFA)**, the subsidy, paid directly to the homeowner's bank account after the system is commissioned.
+
+| System size | Subsidy |
+|---|---|
+| 1 kW | ₹30,000 |
+| 2 kW | ₹60,000 |
+| 3 kW or more | ₹78,000 (maximum) |
+
+That is ₹30,000 per kW for the first 2 kW and ₹18,000 for the third kW. There is **no additional subsidy beyond 3 kW**.
+
+### Main conditions
+
+- The house must have its own electricity connection, and the system must be grid-connected.
+- Apply through the **national portal** (pmsuryaghar.gov.in) and install through a **registered vendor**.
+- Use **[DCR panels](https://suryavamshi.com/library/dcr-panels-and-almm.html)**, with cells and modules made in India.
+- The subsidy is for systems the household pays for, the **capex model**.
+- KSEB must inspect the system, install the net meter and issue a commissioning certificate.
+
+See our detailed [PM Surya Ghar guide for Kerala](https://suryavamshi.com/pm-surya-ghar-subsidy-kerala.html) and the [application process](https://suryavamshi.com/library/rooftop-solar-application-process.html).
+
+### Housing societies and RWAs
+
+Group Housing Societies and Residents' Welfare Associations can receive **₹18,000 per kW** for rooftop solar for common facilities, including EV charging, up to 500 kW (counted at up to 3 kW per house). See [Solar for apartments and housing societies](https://suryavamshi.com/library/solar-for-apartments-and-housing-societies.html).
+
+### Loans
+
+The scheme is linked with **collateral-free bank loans** for home systems. At launch, the government announced loans at about 7% interest for systems up to 3 kW. Terms change, so check with your bank. See [Solar loans and financing](https://suryavamshi.com/library/solar-loans-and-financing.html).
+
+### Businesses and institutions
+
+The PM Surya Ghar subsidy is for residential consumers only. Shops, offices, factories and other non-residential consumers don't receive it. They can still benefit from:
+
+- bill savings, often larger because commercial tariffs are higher,
+- tax depreciation on the plant as a business asset (confirm with your chartered accountant),
+- third-party ownership models such as RESCO or PPA. See [CAPEX, OPEX and RESCO solar models](https://suryavamshi.com/library/capex-opex-and-resco-models.html).
+
+See [Commercial and industrial rooftop solar](https://suryavamshi.com/library/commercial-rooftop-solar.html).
+
+### Farmers: PM-KUSUM
+
+**PM-KUSUM** supports solar for agriculture: standalone solar pumps, solarisation of existing grid-connected pumps, and small solar plants on farmland. Support levels and procedures vary by component and state, so check with ANERT or KSEB.
+
+**Note:** Subsidy amounts, eligibility and procedures are set by MNRE and can change. The scheme's current phase has a set end date, so check the latest guidelines on the national portal before you apply.
+
+### Frequently asked questions
+**Is there a solar subsidy for systems above 3 kW?** No additional central subsidy. A 5 kW home system gets the same ₹78,000 as a 3 kW system.
+
+**Do businesses get the PM Surya Ghar subsidy?** No. The subsidy is for residential consumers. Businesses benefit from bill savings, tax depreciation and RESCO models instead.
+
+**How is the solar subsidy paid?** Directly to the homeowner's bank account after KSEB issues the commissioning certificate and the bank details are accepted on the national portal.
+
+Sources: MNRE: Operational guidelines for PM Surya Ghar CFA to residential consumers (https://mnre.gov.in/en/notice/operational-guidelines-for-implementation-of-the-component-central-financial-assistance-to-residential-consumers-of-pm-surya-ghar-muft-bijli-yojana/); PIB: Cabinet approves PM-Surya Ghar: Muft Bijli Yojana (29 February 2024) (https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2010130&reg=3&lang=2); PM Surya Ghar national portal (https://pmsuryaghar.gov.in)
+
+---
+
+## How to get rooftop solar connected (application process)
+URL: https://suryavamshi.com/library/rooftop-solar-application-process.html
+Topic: Grid, rules & subsidies
+Last reviewed: 2026-12-05
+
+**How do I apply for rooftop solar in Kerala?** Register on the PM Surya Ghar national portal with your KSEB consumer number, apply and choose a registered vendor, get technical feasibility from KSEB, install the system, submit the installation details, get KSEB's inspection and net meter, receive the commissioning certificate, then submit bank details for the subsidy.
+
+- Portal: pmsuryaghar.gov.in
+- Utility: KSEB (feasibility, inspection, net meter)
+- You need: KSEB consumer number, Aadhaar, bank details, a recent bill
+- Key approval: Technical feasibility from KSEB
+- Final step: Commissioning certificate, then subsidy to your bank
+
+Connecting a rooftop system to the grid involves your installer, KSEB and, for the home subsidy, the national portal. Here is the usual sequence for a home in Kerala.
+
+### Before you apply
+
+- **Your KSEB bill** with your **13-digit consumer number**.
+- **Aadhaar** and a mobile number.
+- **Bank account details** for the subsidy, in the name of the consumer.
+- A sense of your **consumption** over the year. See [How to size a rooftop solar system](https://suryavamshi.com/library/how-to-size-a-solar-system.html).
+
+You can check how much solar capacity is left on your local transformer using KSEB's reCap portal. See our [feasibility guide](https://suryavamshi.com/kseb-solar-feasibility-check.html).
+
+**Watch out:** Never share your KSEB login password, OTPs or banking passwords with anyone, including an installer. They are not needed for a solar application.
+
+### The steps
+
+1. **Register on the national portal** with your state (Kerala), electricity company (KSEB), consumer number and mobile number.
+2. **Apply for rooftop solar** and choose a **registered vendor**.
+3. **Technical feasibility.** KSEB checks that your connection and the local transformer can take the system.
+4. **Installation.** After feasibility is approved, the vendor installs the system with [DCR panels](https://suryavamshi.com/library/dcr-panels-and-almm.html) if you are claiming the subsidy. See [What happens during a rooftop solar installation](https://suryavamshi.com/library/rooftop-solar-installation-process.html).
+5. **Submit installation details** on the portal, including panel and inverter details.
+6. **Inspection and net meter.** KSEB inspects the system and installs the bi-directional [net meter](https://suryavamshi.com/library/net-meter-and-monitoring.html).
+7. **Commissioning certificate.** Once commissioned, the system is officially connected.
+8. **Subsidy.** Submit your bank details (often with a cancelled cheque). The subsidy is paid to your account, usually about 30 days after the details are accepted.
+
+### How long does it take?
+
+It varies with KSEB workload, feasibility and paperwork. The installation itself usually takes a day or two for a home. Approvals and inspection take longer. Mistakes in names or bank details are a common cause of delay.
+
+### Businesses
+
+Non-residential consumers don't use PM Surya Ghar, but still need KSEB feasibility, inspection and metering under KSERC rules. Larger systems may need extra approvals, such as electrical inspectorate clearance. See [Commercial and industrial rooftop solar](https://suryavamshi.com/library/commercial-rooftop-solar.html).
+
+**Note:** Procedures change over time. Your installer should confirm the current steps for your connection.
+
+### Frequently asked questions
+**What documents do I need for rooftop solar in Kerala?** Your KSEB bill with the 13-digit consumer number, Aadhaar, a mobile number and bank account details in the consumer's name.
+
+**How long does the subsidy take to arrive?** It usually arrives about 30 days after the commissioning certificate is issued and your bank details are accepted on the portal.
+
+**Should I share my KSEB password or OTP with the installer?** No. Never share your KSEB login password, OTPs or banking passwords. They are not needed for a solar application.
+
+Sources: PM Surya Ghar national portal (https://pmsuryaghar.gov.in); KSEB reCap portal (renewable capacity by transformer) (https://wss.kseb.in/selfservices/reCap)
+
+---
+
+## Commercial and industrial rooftop solar
+URL: https://suryavamshi.com/library/commercial-rooftop-solar.html
+Topic: Commercial & industrial
+Last reviewed: 2026-12-05
+
+**Is rooftop solar worth it for a business?** For many businesses, yes. Offices, shops, schools and factories use most of their electricity in daylight, when panels produce, and commercial tariffs are generally higher, so each solar unit saves more. The case depends on load profile, tariff, roof condition, metering rules and whether the business buys the plant (CAPEX) or the power (RESCO).
+
+- Typical sizes: Tens of kW to several hundred kW on rooftops
+- Best fit: Daytime-heavy loads such as offices, shops, schools, factories, cold storage
+- Kerala net metering: Industrial consumers up to 500 kW (KSERC 2025)
+- Subsidy: No PM Surya Ghar subsidy for non-residential consumers
+- Ownership: CAPEX (you own it) or OPEX/RESCO (you buy the power)
+- Key metric: Cost per unit (₹/kWh) vs your grid tariff
+
+**Commercial and industrial (C&I)** solar covers everything that isn't a home: shops, offices, hotels, hospitals, schools, colleges, warehouses and factories. The physics is the same as a home system. The economics and decision-making are different.
+
+### Why solar suits many businesses
+
+- **Daytime demand.** Offices, shops, schools and most factories use the bulk of their power between 9 am and 5 pm, exactly when panels produce. More solar is used on site, and less depends on export rules.
+- **Higher tariffs.** Commercial and industrial tariffs are generally higher than domestic ones, so each solar unit saves more.
+- **Large roofs.** Factory sheds, warehouses and institutional buildings often have big, unshaded roofs.
+- **Sustainability goals.** Many companies now report emissions and want visible green credentials.
+
+### How businesses evaluate solar
+
+1. **Load profile.** Study the hourly or monthly consumption, ideally from the utility's meter data, to see how much daytime load solar can cover.
+2. **Contract demand and tariff.** Know your tariff category, energy charges and demand charges. Solar mainly reduces energy (kWh) charges. It may do little for peak demand (kVA) charges if the peak happens at night or on cloudy days.
+3. **Metering arrangement.** Net metering, net billing or behind-the-meter self-consumption, depending on size and category. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html) and [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html).
+4. **Roof condition.** A 25-year system needs a roof that will last 25 years. Older sheet roofs may need replacing first.
+5. **Ownership model.** Buy it ([CAPEX](https://suryavamshi.com/library/capex-opex-and-resco-models.html)) or buy the power from a developer (OPEX/RESCO).
+6. **Financials.** Levelised cost per unit, payback, internal rate of return (IRR) and tax effects. See [Solar cost, savings and payback](https://suryavamshi.com/library/solar-cost-and-payback.html).
+
+**Kerala:** KSERC's 2025 regulations allow net metering for industrial consumers up to 500 kW. Systems above 10 kW may attract grid support charges on energy adjusted against banked units, which favours sizing to match daytime use.
+
+### Typical design choices
+
+- **Three-phase string inverters,** several of them for larger plants, giving redundancy.
+- **Non-DCR panels** are common where no subsidy is involved, subject to any [ALMM](https://suryavamshi.com/library/dcr-panels-and-almm.html) rules for the project.
+- **Sheet-roof structures** with walkways, and checks on roof load and fire access.
+- **Export limitation** where the grid can't take surplus, or when the business uses it all anyway.
+- **Remote monitoring** with alerts, and a clear maintenance contract.
+
+### Approvals and safety
+
+Larger systems may need additional clearances, such as from the electrical inspectorate, as well as KSEB feasibility and metering. Fire-safety access, roof walkways and proper DC isolation matter more as systems grow. See [Solar safety](https://suryavamshi.com/library/solar-safety.html).
+
+### Beyond the rooftop
+
+If a business needs more clean energy than its roof can produce, options include ground-mounted plants on its own land and buying renewable power through [Green energy open access](https://suryavamshi.com/library/green-energy-open-access.html).
+
+### Frequently asked questions
+**Do businesses get a solar subsidy?** Not under PM Surya Ghar, which is for homes. Businesses may claim tax depreciation on the plant and can use third-party ownership models.
+
+**What is the net metering limit for industries in Kerala?** KSERC's 2025 regulations allow net metering for industrial consumers up to 500 kW.
+
+**Does solar reduce demand charges?** Solar mainly reduces energy (kWh) charges. It may do little for demand (kVA) charges if the peak occurs at night or on cloudy days.
+
+Sources: Bioenergy Times: KSERC notifies Renewable Energy and Related Matters Regulations, 2025 (https://bioenergytimes.com/kerala-state-electricity-regulatory-commission-notifies-kserc-regulations-2025/)
+
+---
+
+## CAPEX, OPEX and RESCO solar models
+URL: https://suryavamshi.com/library/capex-opex-and-resco-models.html
+Topic: Commercial & industrial
+Last reviewed: 2026-12-05
+
+**What is the difference between CAPEX and RESCO solar?** Under the CAPEX model you pay for and own the solar plant and keep all the savings. Under the OPEX or RESCO model a developer funds, owns and maintains the plant on your roof, and you buy its electricity at an agreed per-unit tariff under a long-term power purchase agreement, with little or no upfront cost.
+
+- CAPEX: You pay for and own the plant
+- OPEX / RESCO: A developer owns the plant; you buy the power
+- PPA: Power Purchase Agreement, the contract behind RESCO
+- Typical PPA length: Long term, often 15 to 25 years
+- Home subsidy: PM Surya Ghar residential subsidy needs the CAPEX model
+
+Owning a solar plant is not the only way to benefit from one. The three common models differ in who pays, who owns and who carries the risk.
+
+### CAPEX: you own it
+
+Under the **capital expenditure (CAPEX)** model, you buy the system outright, with your own money or a loan.
+
+- **You pay:** the full cost upfront, or through a loan. See [Solar loans and financing](https://suryavamshi.com/library/solar-loans-and-financing.html).
+- **You get:** all the savings for the life of the system, plus any tax benefits for businesses.
+- **You carry:** performance risk after the warranty period, maintenance and insurance.
+- **Best for:** owners with capital, a long-term view and a secure roof. It usually gives the **highest lifetime savings**.
+
+Homes claiming the PM Surya Ghar subsidy use this model.
+
+### OPEX / RESCO: you buy the power
+
+Under the **operational expenditure (OPEX)** or **RESCO** (renewable energy service company) model, a developer designs, funds, installs, owns and maintains the plant on your roof. You sign a **power purchase agreement (PPA)** and pay for each unit the plant produces at an agreed tariff, usually lower than your grid tariff.
+
+- **You pay:** little or nothing upfront, then a per-unit tariff for the contract term.
+- **You get:** immediate savings on each unit, with no maintenance worries.
+- **The developer carries:** the investment and performance risk.
+- **Watch for:** contract length, tariff escalation, minimum purchase (take-or-pay) terms, what happens if you move or sell the building, roof access rights, and buy-out options.
+
+RESCO suits businesses and institutions that prefer to keep capital for their core operations, or that can't use the tax benefits of ownership.
+
+### Lease and other variants
+
+- **Lease:** you pay a fixed monthly rent for the equipment rather than per unit.
+- **BOOT / BOT:** build-own-operate-transfer, where ownership passes to you after an agreed period.
+
+### Comparing them
+
+| | CAPEX | RESCO / PPA |
+|---|---|---|
+| Upfront cost | High | Low or nil |
+| Lifetime savings | Highest | Lower, shared with the developer |
+| Maintenance | Your responsibility (or an AMC) | Developer |
+| Ownership | You | Developer (sometimes transfers later) |
+| Contract | Purchase and warranty | Long-term PPA |
+
+**Good to know:** A fair comparison looks at cost per unit over the life of the plant. Compare a RESCO tariff with your expected grid tariff over the same years, and with the levelised cost of owning a plant. See [Solar cost, savings and payback](https://suryavamshi.com/library/solar-cost-and-payback.html).
+
+### Frequently asked questions
+**Which gives higher savings, CAPEX or RESCO?** CAPEX usually gives the highest lifetime savings. RESCO avoids upfront cost, but the savings are shared with the developer.
+
+**How long is a solar PPA?** Long term, often 15 to 25 years.
+
+**Can homes use the RESCO model with PM Surya Ghar?** The PM Surya Ghar residential subsidy is available under the CAPEX model, where the household pays for the system.
+
+
+---
+
+## Green energy open access
+URL: https://suryavamshi.com/library/green-energy-open-access.html
+Topic: Commercial & industrial
+Last reviewed: 2026-12-05
+
+**Who is eligible for green energy open access?** Under India's Green Energy Open Access Rules, 2022, consumers with a contract demand or sanctioned load of 100 kW or more, through one connection or several in the same distribution area, can buy renewable power from a generator of their choice through the grid. Captive consumers face no load limit.
+
+- Rules: Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022
+- Eligibility: Contract demand or sanctioned load of 100 kW or more
+- Captive users: No load limit for captive green energy
+- Charges: Transmission, wheeling, surcharges and banking, as set by the state regulator
+- Use when: You need more green power than your roof can provide
+
+A rooftop can only hold so many panels. Businesses that want more renewable power than their roof can produce can buy it from a solar or wind plant elsewhere and have it delivered through the grid. This is **open access**.
+
+### What open access is
+
+Under the Electricity Act, 2003, eligible consumers can use the transmission and distribution network to receive power from a generator other than their local utility, paying network charges for the service.
+
+The **Electricity (Promoting Renewable Energy Through Green Energy Open Access) Rules, 2022** made this easier for green power:
+
+- The threshold was reduced from **1 MW to 100 kW**. Consumers with a contract demand or sanctioned load of 100 kW or more, through one connection or several connections in the same distribution area, can apply.
+- **Captive consumers**, who own a stake in the generating plant, face no such load limit.
+- A national single-window system handles applications, with time-bound approvals.
+
+### Common structures
+
+- **Third-party sale:** buy power from an independent green energy developer under a PPA.
+- **Captive:** own the plant, or at least the required share of it, and consume its power.
+- **Group captive:** several consumers jointly own a plant and share its output.
+
+### Costs to consider
+
+Open-access power is not just the generator's tariff. Depending on the arrangement and the state regulator's orders, there may be:
+
+- transmission and wheeling charges,
+- cross-subsidy and additional surcharges (green open access rules cap or modify some of these),
+- banking charges for storing surplus with the utility,
+- standby or other charges, and scheduling and forecasting requirements.
+
+The total **landed cost** per unit is what you compare with your grid tariff.
+
+### Rooftop first, then open access
+
+For most businesses in Kerala, [rooftop solar](https://suryavamshi.com/library/commercial-rooftop-solar.html) is the first step: it avoids most network charges and is simpler. Open access becomes relevant when demand is large and roof space is limited.
+
+**Note:** Implementation depends on state regulations and the utility's procedures. Get specialist advice on current KSERC orders and charges before committing.
+
+### Frequently asked questions
+**What did the 2022 open access rules change?** They reduced the threshold for green energy open access from 1 MW to 100 kW, so smaller consumers can buy green power.
+
+**What charges apply to open access power?** Depending on state regulations: transmission and wheeling charges, surcharges, banking and standby charges. Compare the total landed cost with your tariff.
+
+**Should a business choose rooftop solar or open access?** Rooftop solar is usually the first step because it avoids most network charges. Open access helps when demand is large and roof space is limited.
+
+Sources: PIB: Green Energy Open Access Rules, 2022 (https://pib.gov.in/PressReleasePage.aspx?PRID=1842737)
+
+---
+
+## Solar cost, savings and payback
+URL: https://suryavamshi.com/library/solar-cost-and-payback.html
+Topic: Cost & finance
+Last reviewed: 2026-12-05
+
+**How long does it take for solar panels to pay for themselves?** Simple payback is the net cost after subsidy divided by annual savings. As an illustration only, a 3 kW home system costing about ₹1,27,000 after the ₹78,000 subsidy and offsetting about 4,200 units a year at ₹7.20 a unit pays back in a little over four years. Your result depends on tariff slab, use, roof and export.
+
+- Indicative 3 kW home price: About ₹2,05,000 before subsidy (our standard proposal)
+- After PM Surya Ghar subsidy: About ₹1,27,000
+- Savings depend on: Units generated × value of each unit
+- Simple payback: Net cost ÷ annual savings
+- Lifetime: Panels warranted for 25 years or more
+
+"How much does it cost, and when do I get my money back?" is the question behind every solar decision. Here is how to answer it honestly for your own situation.
+
+### What you pay for
+
+A rooftop system price usually covers:
+
+- **panels** (often the largest single item),
+- **inverter**, and battery for hybrid systems,
+- **mounting structure**,
+- **balance of system**: DCDB, ACDB, cables, connectors, earthing, lightning arrester,
+- **design, installation, testing and commissioning**,
+- **paperwork** for KSEB and the subsidy,
+- sometimes an **annual maintenance** package.
+
+KSEB application and meter fees are usually extra.
+
+**Kerala:** As examples, our standard proposals list indicative prices of about ₹2,05,000 for a 3 kW home system, ₹3,10,000 for 5 kW, and ₹4,00,000 for an 8 kW three-phase system, before any subsidy. Prices depend on roof, structure and equipment choices. See the [3 kW](https://suryavamshi.com/3kw-solar-system-kerala.html), [5 kW](https://suryavamshi.com/5kw-solar-system-kerala.html) and [8 kW](https://suryavamshi.com/8kw-solar-system-kerala.html) guides.
+
+### Subtract the subsidy
+
+For homes using DCR panels, PM Surya Ghar pays up to ₹78,000. A ₹2,05,000 3 kW system costs about ₹1,27,000 after subsidy. See [Solar subsidies and schemes in India](https://suryavamshi.com/library/solar-subsidies-in-india.html).
+
+### Estimate the savings
+
+> **Annual savings ≈ units your system offsets per year × value of each unit (₹)**
+
+- **Units:** from a realistic generation estimate. See [How much electricity does a solar system produce?](https://suryavamshi.com/library/how-much-power-does-solar-produce.html).
+- **Value per unit:** what you would otherwise pay KSEB for those units, including energy charges and duties. Under Kerala's telescopic domestic tariff, units in higher slabs cost more, so homes with high bills often save more per unit.
+- **Export:** surplus units are credited according to [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html) rules. Surplus beyond your use over a settlement period is usually worth much less.
+
+### Simple payback
+
+> **Payback (years) ≈ net cost ÷ annual savings**
+
+**Illustration only:** a 3 kW system producing about 350 units a month (4,200 a year), all of which offset units valued at ₹7.20 each, saves about ₹30,000 a year. At a net cost of ₹1,27,000, simple payback is a little over 4 years. Your result will differ with your tariff slab, consumption, roof and how much you export.
+
+### Cost per unit over the system's life
+
+The **levelised cost of energy (LCOE)** spreads the system's lifetime cost over its lifetime generation:
+
+> **LCOE ≈ (net cost + lifetime maintenance and replacements) ÷ lifetime units**
+
+Lifetime units should allow for gradual [panel degradation](https://suryavamshi.com/library/degradation-and-warranties.html). Compare the result with what you expect to pay the grid over the same years. Grid tariffs have historically tended to rise over time.
+
+### What lengthens payback
+
+- oversizing beyond your consumption,
+- shade, poor orientation or dirty panels,
+- a low tariff slab, so each unit offset is worth less,
+- battery costs in hybrid systems,
+- extra charges for larger systems under the current rules. See [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html).
+
+**Watch out:** Treat any "guaranteed" payback or "zero bill" promise with caution. Savings depend on weather, usage and tariffs, which nobody controls.
+
+### Frequently asked questions
+**How much does a 3 kW solar system cost in Kerala?** Our standard proposal lists an indicative ₹2,05,000 for design, supply, installation and commissioning, about ₹1,27,000 after the ₹78,000 PM Surya Ghar subsidy. KSEB fees are extra.
+
+**What is LCOE in solar?** The levelised cost of energy is the system's lifetime cost divided by its lifetime units, giving a cost per unit to compare with the grid tariff.
+
+**Can solar guarantee a zero electricity bill?** No honest installer can guarantee it. Savings depend on weather, usage, tariffs and metering rules.
+
+
+---
+
+## Solar loans and financing
+URL: https://suryavamshi.com/library/solar-loans-and-financing.html
+Topic: Cost & finance
+Last reviewed: 2026-12-05
+
+**Can I get a loan for rooftop solar in India?** Yes. Under PM Surya Ghar, public sector banks offer collateral-free loans for home rooftop solar, announced at about 7% interest for systems up to 3 kW at launch. Businesses can use term loans or equipment finance, or avoid borrowing with a RESCO model. Terms change, so confirm current rates with your bank.
+
+- Homes: Collateral-free loans under PM Surya Ghar, about 7% at launch for systems up to 3 kW
+- Businesses: Term loans, equipment finance, green loans
+- No-capital option: RESCO / PPA
+- Compare: EMI vs expected monthly savings
+
+Solar has a high upfront cost and low running costs, which makes it well suited to financing: you spread the cost over the years in which it saves you money.
+
+### Loans for homes
+
+Under **PM Surya Ghar**, the government arranged **collateral-free loans** for residential rooftop solar. At launch, it announced loans at about **7% interest** for systems up to 3 kW. Public sector banks offer these loans, and you can apply through the national portal or directly with a bank.
+
+Things to check with your bank:
+
+- current interest rate and maximum loan amount,
+- your required contribution (margin),
+- tenure and EMI,
+- documents needed, including the vendor quotation and KSEB papers,
+- how the subsidy is handled. It is paid to your account after commissioning, and you may choose to use it to prepay the loan.
+
+### Loans for businesses
+
+Businesses can use term loans, equipment finance or green and sustainability-linked loans from banks and NBFCs. Lenders look at the business's credit, the project's savings, and the roof and building ownership.
+
+### Comparing EMI with savings
+
+A simple test:
+
+> If **monthly EMI < expected monthly savings**, the system pays for itself from month one.
+
+Use a careful savings estimate. See [Solar cost, savings and payback](https://suryavamshi.com/library/solar-cost-and-payback.html). Remember that savings vary by season, being lower in the monsoon and higher in summer.
+
+### Not borrowing at all
+
+Businesses and institutions that want no upfront cost can use a **RESCO** model, buying solar units from a developer under a PPA. See [CAPEX, OPEX and RESCO solar models](https://suryavamshi.com/library/capex-opex-and-resco-models.html).
+
+**Note:** Loan terms change and differ between banks. Treat the figures here as background, and confirm the current terms with your bank.
+
+### Frequently asked questions
+**What is the interest rate on PM Surya Ghar solar loans?** At launch the government announced collateral-free loans at about 7% for home systems up to 3 kW. Check current terms with your bank.
+
+**Can I use the subsidy to repay my solar loan?** The subsidy is paid to your account after commissioning, and you may choose to use it to prepay the loan.
+
+**Is a solar loan worth it?** If the monthly EMI is lower than the expected monthly savings, the system pays for itself from the first month.
+
+Sources: PIB: Cabinet approves PM-Surya Ghar: Muft Bijli Yojana (29 February 2024) (https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2010130&reg=3&lang=2); PM Surya Ghar national portal (https://pmsuryaghar.gov.in)
+
+---
+
+## How to read a solar quotation
+URL: https://suryavamshi.com/library/reading-a-solar-quotation.html
+Topic: Cost & finance
+Last reviewed: 2026-12-05
+
+**What should a solar quotation include?** A good solar quotation states the system size in kWp, the exact make and model of panels and inverter, DCR status, structure material and height, cable and protection specifications, earthing and lightning arrester, an expected generation estimate, warranties, who handles KSEB and subsidy paperwork, excluded fees, payment schedule and after-sales service.
+
+- Must list: Exact make and model of panels and inverter
+- Must state: kWp, number and wattage of panels
+- Check: Structure material, cable specs, earthing, protection
+- Ask about: Generation estimate, warranties, service, paperwork, fees
+- Watch out for: Vague brands, "equivalent" models, guaranteed savings
+
+Comparing quotations on price alone is risky. A good quotation is specific enough that you know exactly what you are buying. Use this checklist.
+
+### 1. System size and type
+
+- Total size in **kWp**, the number of panels and the **wattage** of each panel.
+- **On-grid** or **hybrid**, and battery size in kWh if hybrid.
+- **Single- or three-phase** inverter. See [Single-phase vs three-phase solar](https://suryavamshi.com/library/single-phase-vs-three-phase-solar.html).
+
+### 2. Panels
+
+- **Exact make and model,** not "Tier-1 or equivalent".
+- Technology: PERC, TOPCon and so on, and whether bifacial. See [Types of solar panels](https://suryavamshi.com/library/solar-panel-types.html).
+- **DCR or non-DCR,** and ALMM listing. DCR is required for the home subsidy. See [DCR panels and the ALMM list](https://suryavamshi.com/library/dcr-panels-and-almm.html).
+- Product warranty and performance warranty, in years and percentages. See [Panel degradation, lifespan and warranties](https://suryavamshi.com/library/degradation-and-warranties.html).
+
+### 3. Inverter
+
+- Make, model and AC rating, and the number of MPPTs.
+- Warranty period and who provides service locally.
+- Monitoring: app, Wi-Fi or data logger.
+
+### 4. Structure
+
+- Material and finish (for example hot-dip galvanised steel or aluminium) and the **height** if elevated.
+- Tilt and orientation.
+- How it is fixed to the roof, and how waterproofing is protected. See [Mounting structures](https://suryavamshi.com/library/mounting-structures.html).
+
+### 5. Wiring and protection
+
+- DC and AC **cable brand and size**, and conduit.
+- **DCDB and ACDB** contents: fuses, MCBs, SPDs, isolators. See [Protection and wiring (DCDB, ACDB, cables, MC4)](https://suryavamshi.com/library/protection-and-wiring.html).
+- **Earthing:** number of pits and electrode type, and a **lightning arrester**. See [Earthing and lightning protection](https://suryavamshi.com/library/earthing-and-lightning-protection.html).
+
+### 6. Performance estimate
+
+- Expected generation per year or per month, and the assumptions behind it.
+- Be cautious of exact "guaranteed" savings or zero-bill claims.
+
+### 7. Scope, fees and timeline
+
+- Who handles KSEB feasibility, net metering and the subsidy paperwork.
+- What's **excluded**: KSEB fees, civil work, extra cable runs, terrace treatment.
+- Payment schedule and expected timeline.
+
+### 8. After-sales
+
+- Workmanship or system warranty period.
+- Free service visits, and what an annual maintenance contract covers and costs.
+- Response time for faults.
+
+### Questions to ask
+
+1. Has someone visited the roof and checked the shade at different times of day?
+2. Why this size, and how does it compare with my last 12 months of use?
+3. What happens if a panel or the inverter fails in year 3? Who do I call?
+4. Can I see a similar system you have installed?
+
+A [free site assessment](https://suryavamshi.com/contact.html) is the best way to get a quotation that reflects your actual roof.
+
+### Frequently asked questions
+**Why does the panel model number matter on a quote?** It lets you check the datasheet, certification, DCR status and warranty yourself instead of accepting 'Tier-1 or equivalent'.
+
+**What questions should I ask a solar installer?** Ask whether they checked shade at different times of day, why they chose the size, who services failures, and whether you can see a similar installation.
+
+**Are KSEB fees included in solar quotes?** Often not. KSEB application and meter fees are usually extra, so check the exclusions.
+
+
+---
+
+## What happens during a rooftop solar installation
+URL: https://suryavamshi.com/library/rooftop-solar-installation-process.html
+Topic: Installation & care
+Last reviewed: 2026-12-05
+
+**How long does a rooftop solar installation take?** The physical installation of a home rooftop system usually takes one to two days on site. The full process, from site assessment, design and KSEB feasibility to installation, testing, KSEB inspection, net meter and commissioning, takes longer, mainly because of approvals and inspection.
+
+- Stages: Survey, design, approvals, installation, testing, inspection, handover
+- Home installation: Usually one to two days on site
+- Tests: Insulation resistance, earth resistance, polarity, voltage checks
+- Handover: Documents, warranties, app setup, safety briefing
+
+A rooftop system is a 25-year electrical installation on your roof, so the process matters as much as the parts. Here is what a professional installation looks like.
+
+### 1. Site assessment
+
+An engineer visits to:
+
+- measure the usable roof area and note tanks, parapets and other obstructions,
+- check **shade** across the day and the seasons,
+- assess the **roof structure** and waterproofing,
+- check the **electrical connection**: phase, sanctioned load and the main board,
+- plan **cable routes** and the inverter location,
+- review your **bills** to size the system. See [How to size a rooftop solar system](https://suryavamshi.com/library/how-to-size-a-solar-system.html).
+
+### 2. Design and proposal
+
+The installer prepares a layout, equipment list, single-line diagram and generation estimate, then a quotation. See [How to read a solar quotation](https://suryavamshi.com/library/reading-a-solar-quotation.html).
+
+### 3. Approvals
+
+Feasibility from KSEB, and portal registration for the home subsidy. See [How to get rooftop solar connected (application process)](https://suryavamshi.com/library/rooftop-solar-application-process.html).
+
+### 4. Installation
+
+Typically in this order:
+
+1. **Structure:** marking, anchoring or pedestals, assembling the frames at the designed tilt.
+2. **Panels:** mounted and clamped, then wired into strings with MC4 connectors.
+3. **Earthing and lightning arrester:** earth pits, bonding of frames, the arrester and its down conductor.
+4. **DCDB, inverter and ACDB:** mounted and wired.
+5. **Cable routing:** in conduits or trays, neatly clamped.
+6. **Connection** to the building's supply at the agreed point.
+
+### 5. Testing and commissioning
+
+Before switching on, a careful installer checks and records:
+
+- string **voltages** and **polarity**,
+- **insulation resistance** of DC cables,
+- **earth resistance** of each pit,
+- correct operation of breakers, isolators and SPDs,
+- inverter settings for the grid, and that it starts and exports correctly.
+
+### 6. KSEB inspection and net meter
+
+KSEB inspects the system and installs the net meter. After commissioning, the system is officially connected. See [Net meter and solar monitoring](https://suryavamshi.com/library/net-meter-and-monitoring.html).
+
+### 7. Handover
+
+You should receive:
+
+- datasheets and warranty cards for panels and inverter,
+- the single-line diagram and test results,
+- setup of the monitoring app on your phone,
+- a short safety briefing: how to switch the system off, and what not to touch,
+- maintenance guidance. See [Cleaning and maintaining solar panels](https://suryavamshi.com/library/cleaning-and-maintenance.html).
+
+### Frequently asked questions
+**What tests are done when solar is commissioned?** String voltages and polarity, insulation resistance of DC cables, earth resistance of each pit, operation of breakers and surge protectors, and inverter grid settings.
+
+**What documents should I get at handover?** Datasheets and warranty cards, the single-line diagram, test results, monitoring app setup and maintenance guidance.
+
+**What happens during a solar site assessment?** An engineer measures usable roof area, checks shade and structure, reviews your connection and bills, and plans cable routes and the inverter location.
+
+
+---
+
+## Cleaning and maintaining solar panels
+URL: https://suryavamshi.com/library/cleaning-and-maintenance.html
+Topic: Installation & care
+Last reviewed: 2026-12-05
+
+**How should I clean solar panels?** Clean solar panels with plain water and a soft brush, sponge or squeegee, in the early morning or evening when the glass is cool. Avoid pressure washers, harsh detergents, abrasive pads and walking on panels. In Kerala's dry months panels often need cleaning every few weeks, while monsoon rain helps keep them clean.
+
+- Cleaning: Soft brush or sponge and plain water
+- When: Early morning or evening
+- How often: More in dry, dusty months; monsoon rain helps
+- Avoid: Pressure jets, harsh detergents, abrasive tools, walking on panels
+- Yearly check: Connections, earthing, structure, inverter logs
+
+Solar panels have no moving parts, so maintenance is light. But dust, bird droppings, leaves and loose connections all cost energy. A simple routine keeps the system producing.
+
+### Cleaning the panels
+
+**How:**
+
+- Use **plain water** and a **soft brush, sponge or squeegee** on a long handle.
+- If needed, a very mild soap, then rinse thoroughly. Avoid harsh detergents, which can damage anti-reflective coatings.
+- **Don't** use pressure washers, metal scrapers or abrasive pads.
+- **Don't** walk or stand on panels. It can crack cells invisibly.
+
+**When:**
+
+- Clean in the **early morning or evening**, when the glass is cool. Cold water on hot glass is best avoided.
+- Avoid cleaning with wet hands near damaged cables or connectors.
+
+**How often:**
+
+- It depends on dust, birds, nearby roads, trees and construction. In Kerala, dry months (roughly December to May) usually need more frequent cleaning, often every few weeks.
+- Monsoon rain washes panels, especially when they are tilted. Leaves and droppings may still need removing. See our [monsoon guide](https://suryavamshi.com/solar-panels-monsoon-kerala.html).
+- Watch your monitoring app. A steady drop on clear days often means it's time to clean.
+
+**Watch out:** Safety first. Use a safe access route, never lean over parapets, avoid wet, slippery roofs, and stay away from panels during thunderstorms.
+
+### Yearly check by a technician
+
+A yearly inspection, often part of an annual maintenance contract (AMC), typically covers:
+
+- **connections:** MC4 connectors, terminals and cable lugs for heating, looseness or corrosion,
+- **cables and conduits:** UV damage, rodent damage, sagging,
+- **structure:** rust, loose bolts, anchor condition and roof leaks,
+- **earthing:** resistance of each earth pit and bonding continuity,
+- **DCDB and ACDB:** fuses, breakers and the SPD status indicator,
+- **inverter:** error logs, fan and vents, firmware, and display,
+- **performance:** comparing generation with expected values.
+
+### Signs to call your installer
+
+- An inverter error code or a red fault light.
+- No generation on a sunny day.
+- A burning smell, scorched connectors, or a breaker that keeps tripping.
+- A cracked panel, or a panel that looks discoloured.
+- A sudden, unexplained drop in output.
+
+### Frequently asked questions
+**How often should solar panels be cleaned in Kerala?** It depends on dust, birds and trees. Dry months, roughly December to May, usually need cleaning every few weeks. Watch your monitoring app for steady drops.
+
+**Can I use soap to clean solar panels?** Plain water is best. If needed, use a very mild soap and rinse thoroughly. Harsh detergents can damage anti-reflective coatings.
+
+**What does annual solar maintenance include?** Checking connectors, cables, structure, earthing, distribution boxes, inverter logs and comparing generation with expected values.
+
+
+---
+
+## Panel degradation, lifespan and warranties
+URL: https://suryavamshi.com/library/degradation-and-warranties.html
+Topic: Installation & care
+Last reviewed: 2026-12-05
+
+**How long do solar panels last?** Good solar panels typically last 25 years or more. They lose a little output each year, around 1% to 2% in the first year and then about 0.4% to 0.7% a year. Performance warranties often run 25 to 30 years and guarantee roughly 80% to 87% of original output at the end, depending on the product.
+
+- Panel lifespan: 25 years or more is normal
+- Typical annual degradation: About 0.4% to 0.7% a year
+- Performance warranty: Often 25 to 30 years
+- Product warranty: Often 10 to 15 years, sometimes longer
+- Inverter warranty: Typically 5 to 10 years
+- Batteries: Rated by years and cycles
+
+Solar panels don't suddenly stop working. They age gradually, producing a little less each year. How fast, and what the manufacturer promises about it, matters for long-term savings.
+
+### Why panels degrade
+
+- **Light-induced degradation (LID):** a small drop in the first months of operation, more noticeable in some p-type cells.
+- **Normal ageing:** slow changes in cells, solder joints, encapsulant and backsheet from heat, UV light and humidity.
+- **Potential-induced degradation (PID):** power loss from voltage stress in some panels and systems. Modern panels are tested for PID resistance.
+- **Damage:** micro-cracks from poor handling or walking on panels, hot spots, moisture getting in.
+
+Kerala's heat, humidity and coastal salt air make panel quality and good installation especially important.
+
+### How much do they degrade?
+
+Good modern panels typically lose around **1% to 2% in the first year** and then about **0.4% to 0.7% a year**. N-type panels such as [TOPCon](https://suryavamshi.com/library/glossary.html#topcon) and [HJT](https://suryavamshi.com/library/glossary.html#hjt) generally claim lower degradation than older p-type PERC panels. After 25 years, a good panel is typically warranted to produce **about 80% to 87%** of its original rating, depending on the product.
+
+### Types of warranty
+
+| Warranty | What it covers | Typical length |
+|---|---|---|
+| **Product (materials and workmanship)** | Defects in the panel itself | Often 10 to 15 years, sometimes longer |
+| **Performance (power output)** | Minimum output over time | Often 25 to 30 years |
+| **Inverter** | Inverter defects | Typically 5 to 10 years, sometimes extendable |
+| **Installer or system workmanship** | Installation quality: structure, wiring, leaks | Set by the installer |
+
+**Kerala:** As an example, our sample 3 kW proposal lists a 25-year panel performance warranty (at least 90% output at 10 years and 80% at 25 years), a 5-year system warranty from commissioning with free inspection visits, and the inverter warranty from its maker, typically 5 to 10 years.
+
+### Reading the fine print
+
+- **Linear vs stepped.** A linear warranty guarantees a minimum for every year. A stepped one only at certain points, such as year 10 and year 25.
+- **Who honours it.** Is there an Indian office or a service partner?
+- **What voids it.** Improper installation, cleaning damage or non-approved mounting.
+- **Claims process.** How you prove under-performance, and who pays for testing and transport.
+
+### Planning for the long run
+
+- Expect to replace or repair the **inverter** at least once in a panel's lifetime.
+- Batteries in hybrid systems have shorter lives than panels. See [Solar batteries](https://suryavamshi.com/library/solar-batteries.html).
+- Keep **invoices, serial numbers and warranty cards** safe. You'll need them for any claim.
+
+### Frequently asked questions
+**What is the difference between product and performance warranty?** A product warranty covers defects in the panel, often 10 to 15 years. A performance warranty guarantees minimum output over time, often 25 to 30 years.
+
+**How long is a solar inverter warranty?** Typically 5 to 10 years, sometimes extendable.
+
+**What causes solar panel degradation?** Light-induced degradation, normal ageing from heat, UV and humidity, potential-induced degradation, and damage such as micro-cracks.
+
+
+---
+
+## Solar safety
+URL: https://suryavamshi.com/library/solar-safety.html
+Topic: Installation & care
+Last reviewed: 2026-12-05
+
+**Is rooftop solar safe?** Yes, when it is designed and installed to standard. The key facts are that panels stay live whenever light falls on them, even with the inverter off, and that on-grid inverters shut down in a power cut to protect line workers. DC-rated protection, quality connectors, proper earthing and trained technicians keep a system safe.
+
+- Key fact: Panels are live in daylight, even with the inverter off
+- String voltage: Commonly a few hundred volts DC
+- Grid safety: On-grid inverters shut down in a power cut (anti-islanding)
+- Main protection: DC isolator, fuses, SPDs, earthing, RCD
+- Rule: Only trained people should open boxes or connectors
+
+Solar systems have an excellent safety record when they are built to standard. Most incidents trace back to poor-quality parts, poor workmanship or untrained people working on live equipment.
+
+### DC is different
+
+Panel strings can carry **several hundred volts of DC** whenever there's daylight. Unlike AC from the grid, you can't simply "switch off the mains" to make the roof wiring safe:
+
+- Turning off the **inverter** or the **AC breaker** stops AC output, but the panels and DC cables stay live while light falls on them.
+- DC arcs are harder to extinguish than AC arcs, which is why DC-rated fuses, isolators and connectors matter. See [Protection and wiring (DCDB, ACDB, cables, MC4)](https://suryavamshi.com/library/protection-and-wiring.html).
+
+**Watch out:** Never open a DCDB, unplug MC4 connectors or cut solar cables yourself. Call your installer.
+
+### Grid safety: anti-islanding
+
+On-grid and hybrid inverters disconnect from the grid automatically when supply fails. This **anti-islanding** protection prevents solar power from flowing into lines that line workers believe are dead. It is a core requirement for grid connection. See [On-grid solar system](https://suryavamshi.com/library/on-grid-solar-system.html).
+
+### Fire safety
+
+Good practice reduces the risk of fire:
+
+- quality, correctly crimped and matched connectors,
+- correctly sized cables and DC-rated protection,
+- cables protected in conduit, kept off sharp edges and away from water,
+- the inverter and batteries in ventilated spots, away from flammable materials,
+- clear access routes on larger roofs for firefighters,
+- regular inspection of connections. See [Cleaning and maintaining solar panels](https://suryavamshi.com/library/cleaning-and-maintenance.html).
+
+In an emergency, tell firefighters there is a solar system on the roof and where the inverter and isolators are.
+
+### Lightning and surges
+
+Earthing, a lightning arrester and surge protective devices protect people and equipment during storms. See [Earthing and lightning protection](https://suryavamshi.com/library/earthing-and-lightning-protection.html).
+
+### Working on the roof
+
+- Use a safe, fixed access route. Avoid portable ladders on wet surfaces.
+- Don't walk on panels.
+- Keep children away from panels, cables and the inverter.
+- Stay off the roof during rain and thunderstorms.
+
+### Batteries
+
+Battery systems store a lot of energy. Install them in cool, ventilated spaces, follow the manufacturer's clearances, and use only compatible, certified batteries and inverters. See [Solar batteries](https://suryavamshi.com/library/solar-batteries.html).
+
+### Frequently asked questions
+**Are solar panels live when the inverter is off?** Yes. Panels produce voltage whenever light falls on them, so DC cables on the roof can be live in daylight.
+
+**Can rooftop solar cause a fire?** The risk is low with quality, correctly installed parts. Most problems trace back to poor connectors, undersized cables or poor workmanship.
+
+**What is anti-islanding?** A safety feature that makes grid-connected inverters shut down when the grid fails, so they never power lines that workers think are dead.
+
+
+---
+
+## Glossary
+
+- **AC (alternating current)**: Electricity that reverses direction many times a second, 50 times a second (50 Hz) in India. Grid supply and home appliances use AC.
+- **ACDB**: The box between the inverter and the building's supply that holds the AC breaker, surge protector and isolator.
+- **ALMM**: MNRE's approved list of solar module (List-I) and cell (List-II) makers and models. Many projects in India must use listed products.
+- **ANERT**: The Agency for New and Renewable Energy Research and Technology, Kerala's state nodal agency for renewable energy programmes.
+- **Anti-islanding**: A safety feature that makes a grid-connected inverter shut down when grid supply fails, so it never powers lines that workers think are dead.
+- **Azimuth**: The compass direction a panel faces. In Kerala, a south-facing azimuth usually gives the most energy.
+- **Balance of system (BOS)**: Everything in a solar system apart from the panels, such as the inverter, structure, cables, protection and earthing.
+- **Banking**: Storing surplus exported units with the utility as a credit, to be adjusted against later consumption under the metering rules.
+- **Battery management system (BMS)**: The electronics inside a lithium battery that monitor and protect each cell and communicate with the inverter.
+- **Bifacial panel**: A panel that collects light on both front and back, gaining extra energy from light reflected off the roof or ground.
+- **Bypass diode**: A component in a panel's junction box that lets current skip a shaded group of cells, limiting the loss and preventing hot spots.
+- **Capacity utilisation factor (CUF)**: A plant's actual yearly energy divided by what it would make running at full rated power all year. Rooftop solar in India is typically in the mid-teens of percent.
+- **CAPEX model**: Buying a solar system outright, with cash or a loan, so you own it and keep all the savings.
+- **CFA (central financial assistance)**: The government term for a subsidy, such as the up to ₹78,000 paid to homes under PM Surya Ghar.
+- **Commissioning**: Testing a finished system and officially putting it into service. For grid systems, KSEB issues a commissioning certificate after inspection.
+- **Consumer number**: The 13-digit number on a KSEB bill that identifies your electricity connection. It is needed for solar applications.
+- **Contract demand**: The maximum demand, in kVA or kW, that a larger consumer has agreed with the utility. It affects tariffs and eligibility for some schemes.
+- **DC (direct current)**: Electricity that flows in one direction. Solar panels and batteries produce DC; an inverter converts it to AC.
+- **DC/AC ratio**: Panel capacity in kWp divided by inverter AC rating. A ratio slightly above 1 is common.
+- **DCDB**: The box between panel strings and the inverter that holds DC fuses, the DC isolator and DC surge protection.
+- **DCR (Domestic Content Requirement)**: A requirement that solar cells and modules are made in India. DCR panels are needed for the PM Surya Ghar home subsidy.
+- **Depth of discharge (DoD)**: How much of a battery's capacity is used before recharging. Using less of it each day usually means a longer battery life.
+- **DISCOM**: The electricity distribution utility that supplies your connection. In most of Kerala, that's KSEB.
+- **Distribution transformer (DTR)**: The local transformer that steps down line voltage for a group of consumers. Kerala limits rooftop solar on each transformer to 90% of its capacity.
+- **Earth pit**: An electrode buried in the ground, usually with a chamber for testing, that gives faults and surges a safe path to earth.
+- **Efficiency (panel)**: The share of sunlight hitting a panel that comes out as electricity. Mainstream panels are roughly 20% to 23% efficient.
+- **Elevated structure**: A mounting structure that raises panels well above the roof, keeping the terrace usable and lifting panels clear of parapet shade.
+- **Export**: Solar units sent from your building to the grid, recorded by the net meter.
+- **Export limitation**: An inverter setting that limits or blocks power flowing to the grid, used where export is not allowed or not wanted.
+- **Feasibility**: KSEB's technical check that your connection and local transformer can take a proposed rooftop system.
+- **Generation meter**: A meter on the inverter output that records the total energy your solar system produces.
+- **Grid support charge**: A charge for using the grid to balance a prosumer's solar. In Kerala it doesn't apply to systems up to 10 kW.
+- **Gross metering**: An arrangement where all the energy a system generates is sold to the utility at an agreed tariff.
+- **Group net metering**: An arrangement where surplus from one of a consumer's connections offsets consumption at their other connections served by the same utility.
+- **Half-cut cells**: Solar cells cut in two to lower resistive losses and improve shade tolerance. A 144 half-cell panel is a 72-cell design.
+- **Heterojunction (HJT)**: A high-efficiency cell that combines crystalline silicon with thin amorphous silicon layers, known for good performance in heat.
+- **Hot spot**: A cell that overheats because it is shaded, cracked or faulty, forcing it to absorb power instead of producing it. It can damage the panel.
+- **Hybrid inverter**: An inverter that manages panels, a battery and the grid together, and can supply backup power in an outage.
+- **Import**: Units drawn from the grid into your building, recorded by the net meter.
+- **Insulation resistance test**: A test at commissioning or maintenance that checks cable insulation is sound and no current is leaking to earth.
+- **Inverter**: The device that turns the panels' DC power into AC for your home and the grid, and controls and protects the system.
+- **Irradiance**: The power of sunlight falling on a surface, in watts per square metre. Full midday sun is about 1,000 W/m².
+- **Isolator**: A switch that safely disconnects part of the system, such as the panels from the inverter, for maintenance.
+- **KSEB**: Kerala State Electricity Board Ltd, the main electricity utility in Kerala, which approves and meters rooftop solar connections.
+- **KSERC**: The Kerala State Electricity Regulatory Commission, which sets tariffs and the rules for rooftop solar and net metering in Kerala.
+- **kVA**: Kilovolt-ampere, a measure of apparent power. It is used for transformers, contract demand and some inverters.
+- **kW (kilowatt)**: A unit of power, the rate of energy flow, equal to 1,000 watts.
+- **kWh (kilowatt-hour)**: A unit of energy. One kWh is one "unit" on your electricity bill.
+- **kWp (kilowatt-peak)**: The rated DC power of solar panels under standard test conditions. It is used to state system size.
+- **LCOE (levelised cost of energy)**: The lifetime cost of a system divided by the units it produces over its life, giving a cost per unit to compare with the grid tariff.
+- **LFP (lithium iron phosphate)**: A lithium battery chemistry valued for safety and long cycle life, now common in solar storage.
+- **LID (light-induced degradation)**: A small loss of panel output in the first months of exposure to sunlight, more noticeable in some p-type cells.
+- **Lightning arrester**: A rod above the array connected to its own earth pit, giving lightning a safe path to ground.
+- **MC4 connector**: The standard weatherproof plug and socket used to join solar panels and string cables. Both halves should be the same make and type.
+- **MCB**: An automatic switch that trips on overload or short circuit. It is used in the ACDB and home distribution boards.
+- **Microinverter**: A small inverter fitted to each panel, so every panel works independently. Useful on shaded or complex roofs.
+- **MNRE**: The Ministry of New and Renewable Energy, the Government of India ministry responsible for solar schemes such as PM Surya Ghar and the ALMM.
+- **Monocrystalline**: Silicon cut from a single crystal. It gives higher efficiency and a uniform dark look, and is the standard for rooftop panels today.
+- **MPPT (maximum power point tracking)**: The inverter function that keeps adjusting the panels' operating voltage to draw the maximum power as light and temperature change.
+- **N-type / P-type**: The two kinds of doped silicon wafer. TOPCon and HJT cells usually use n-type wafers, while PERC has mostly used p-type.
+- **Net billing**: An arrangement where exported units are credited at a set rate and imported units are billed at the normal tariff, separately.
+- **Net meter**: A meter that records units imported from and exported to the grid. It is installed by KSEB for grid-connected solar.
+- **Net metering**: An arrangement where exported solar units are set off against imported units, so you pay for the net difference.
+- **NOCT**: Nominal operating cell temperature, a panel rating under conditions closer to real life than STC: lower sunlight and some wind.
+- **Off-grid system**: A solar system with batteries and no connection to the electricity grid.
+- **On-grid system**: A solar system connected to the grid without a battery. It gives the lowest cost but no backup in a power cut.
+- **Open access**: Using the grid to buy power from a generator of your choice. Green energy open access is available to consumers of 100 kW and above.
+- **Optimiser**: A DC device on each panel that tracks that panel's maximum power and reduces losses from shade or mismatch.
+- **Peak sun hours**: A day's total sunlight expressed as hours of full-strength sun at 1,000 W/m². One peak sun hour = 1 kWh/m².
+- **PERC**: Passivated Emitter and Rear Cell, a cell design with a reflective rear layer that was the mainstream technology for several years.
+- **Performance ratio (PR)**: The share of the ideal solar energy that actually reaches your meter after all losses. It is typically about 75% to 85% for good systems.
+- **Photovoltaic effect**: The generation of an electric current in a material when light falls on it. It is the principle behind every solar panel.
+- **PID (potential-induced degradation)**: Power loss caused by voltage stress between cells and the panel frame. Modern panels are tested to resist it.
+- **PM Surya Ghar**: The central scheme launched in 2024 that gives homes a subsidy of up to ₹78,000 for rooftop solar.
+- **PM-KUSUM**: A central scheme supporting solar pumps and solar power for farmers.
+- **Polycrystalline**: Silicon cast from many crystals, with a blue, speckled look. It is less efficient than monocrystalline and now largely phased out for rooftops.
+- **PPA (power purchase agreement)**: A long-term contract to buy electricity from a solar plant at an agreed price per unit.
+- **Prosumer**: A consumer who also produces electricity, for example from rooftop solar, and exchanges it with the grid.
+- **PV module**: A solar panel, a sealed unit of solar cells behind glass with a frame and junction box. PV stands for photovoltaic.
+- **reCap portal**: KSEB's online tool showing how much rooftop solar capacity is used and available on each distribution transformer.
+- **RESCO**: A renewable energy service company that owns a solar plant on your roof and sells you the power under a PPA.
+- **RWA / GHS**: Housing associations that can get ₹18,000 per kW under PM Surya Ghar for solar on common facilities.
+- **Sanctioned load**: The connected load the utility has approved for your connection, in kW. It can limit the size of solar you may connect.
+- **Settlement period**: The period at the end of which banked surplus units under net metering are settled, usually paid at a rate set by the regulator.
+- **Shadow analysis**: A study of how shade from nearby objects falls on a roof through the day and the year, used to place panels.
+- **Solar cell**: The basic unit that turns light into electricity, usually a thin slice of treated silicon producing about half a volt.
+- **SPD (surge protective device)**: A device that diverts voltage surges, for example from lightning, safely to earth to protect equipment.
+- **Specific yield**: Energy produced per kWp of panels per year, in kWh/kWp, a simple way to compare system performance.
+- **STC (standard test conditions)**: The lab conditions used to rate panels, which are 1,000 W/m² of light, 25 °C cell temperature and a set light spectrum (AM1.5).
+- **String**: A group of panels wired in series so their voltages add up, connected to one inverter input.
+- **Temperature coefficient**: How much a panel's power drops for each degree Celsius above 25 °C, often around −0.3% to −0.4% per °C. Lower is better in hot climates.
+- **Tilt angle**: The angle between a panel and the horizontal. Flat roofs in Kerala typically use about 10° to 12°.
+- **Time of Day (ToD) tariff**: A tariff where the price of electricity depends on the time it is used, for example higher in the evening peak.
+- **TOPCon**: Tunnel Oxide Passivated Contact, an n-type cell design with higher efficiency and lower degradation than PERC, now mainstream.
+- **Virtual net metering**: An arrangement where energy from one shared solar system is credited across several consumers' bills, such as flats in a building.

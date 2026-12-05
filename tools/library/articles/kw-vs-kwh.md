@@ -1,6 +1,17 @@
 ---
 title: kW vs kWh, and what a “unit” is
 summary: Kilowatts (kW) measure power, the rate of energy flow. Kilowatt-hours (kWh) measure energy, the amount used over time. One kWh is the "unit" on your KSEB bill.
+seo_title: "kW vs kWh: What Is a Unit of Electricity? | Suryavamshi"
+description: "kW measures power and kWh measures energy. One kWh is one unit on your KSEB bill. Learn what kWp means for solar and how system size relates to units."
+question: "What is the difference between kW and kWh?"
+answer: "A kilowatt (kW) measures power, the rate at which energy flows. A kilowatt-hour (kWh) measures energy, the amount used over time. Running a 1 kW appliance for one hour uses 1 kWh, which is exactly one unit on a KSEB electricity bill. Solar systems are sized in kWp and save money in kWh."
+faq:
+  - q: "Is one unit of electricity equal to 1 kWh?"
+    a: "Yes. One unit on an Indian electricity bill is one kilowatt-hour (kWh) of energy."
+  - q: "What does kWp mean in solar?"
+    a: "kWp (kilowatt-peak) is the rated DC power of the solar panels under standard test conditions of 1,000 W/m² of sunlight at 25 °C. Six 550 W panels make a 3.3 kWp system."
+  - q: "How many units does a 1 kW solar system produce in Kerala?"
+    a: "As a rough guide, about 3.5 to 4 units a day averaged over the year, or about 105 to 120 units a month, depending on the site and weather."
 category: basics
 order: 2
 audience: everyone

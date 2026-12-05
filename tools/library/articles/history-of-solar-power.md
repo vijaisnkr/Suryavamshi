@@ -1,6 +1,17 @@
 ---
 title: A short history of solar power
 summary: From a 19-year-old's experiment in 1839 to rooftops across India, how the solar cell went from laboratory curiosity to the cheapest new electricity in much of the world.
+seo_title: "History of Solar Power: 1839 to India Today | Suryavamshi"
+description: "From Becquerel's 1839 discovery and the 1954 Bell Labs cell to India's National Solar Mission and PM Surya Ghar: a short history of solar power."
+question: "Who invented solar panels?"
+answer: "No single person invented solar panels. Edmond Becquerel observed the photovoltaic effect in 1839, and in 1954 researchers at Bell Labs demonstrated the first practical silicon solar cell, which converted about 6% of sunlight into electricity. Decades of research and mass manufacturing then made solar panels cheap enough for rooftops."
+faq:
+  - q: "When did solar power start in India?"
+    a: "India launched the Jawaharlal Nehru National Solar Mission in 2010 with a target of 20 GW by 2022, later raised to 100 GW including 40 GW of rooftop solar."
+  - q: "Which was the first fully solar-powered airport?"
+    a: "Cochin International Airport in Kerala became widely known in 2015 as the world's first airport to run fully on solar power."
+  - q: "When was PM Surya Ghar launched?"
+    a: "The Union Cabinet approved PM Surya Ghar: Muft Bijli Yojana on 29 February 2024, with a subsidy of up to ₹78,000 for rooftop solar on homes."
 category: basics
 order: 5
 audience: everyone

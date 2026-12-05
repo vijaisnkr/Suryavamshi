@@ -1,6 +1,17 @@
 ---
 title: Net meter and solar monitoring
 summary: The net meter records units you import from and export to the grid. The inverter's monitoring app shows what your panels produce. Together they tell you how well the system is working.
+seo_title: "Solar Net Meter Readings and Monitoring Apps | Suryavamshi"
+description: "How a bi-directional net meter records import and export, how to read it with your inverter app, and how to calculate self-consumption and total use."
+question: "How do I read a solar net meter?"
+answer: "A net meter shows two main readings: import (units drawn from the KSEB grid) and export (surplus solar units sent to the grid). It does not show total solar generation, which comes from the inverter app. Solar used directly equals generation minus export, and total home use equals import plus generation minus export."
+faq:
+  - q: "Who installs the net meter in Kerala?"
+    a: "KSEB installs and seals the bi-directional net meter as part of the solar connection process."
+  - q: "Why doesn't my net meter show solar generation?"
+    a: "It only records what crosses the meter. Units you use directly from solar never pass through it."
+  - q: "What should I do if my solar app shows low generation?"
+    a: "Compare with a similar clear day. Common causes are heavy dirt, new shade, a tripped breaker, a loose connector or the inverter losing Wi-Fi."
 category: equipment
 order: 8
 audience: homes and businesses

@@ -1,6 +1,17 @@
 ---
 title: Sunlight, irradiance and peak sun hours
 summary: How much sunlight reaches a roof, why it is measured in "peak sun hours", and what that means for solar generation in Kerala.
+seo_title: "Peak Sun Hours & Solar Irradiance in Kerala | Suryavamshi"
+description: "What peak sun hours and solar irradiance mean, how much sunlight Kerala rooftops get through the year, and how it sets your solar generation."
+question: "What are peak sun hours?"
+answer: "Peak sun hours express a day's total sunlight as the number of hours of full-strength sun at 1,000 watts per square metre. One peak sun hour equals 1 kWh of sunlight per square metre. Kerala rooftops typically receive roughly 4 to 5.5 peak sun hours a day, lower during the monsoon."
+faq:
+  - q: "How many peak sun hours does Kerala get?"
+    a: "Roughly 4 to 5.5 peak sun hours a day, varying by place, season and year. The monsoon months are lower and January to May are higher."
+  - q: "What is solar irradiance?"
+    a: "Irradiance is the power of sunlight falling on a surface, measured in W/m². Around noon on a clear day it is about 1,000 W/m² at ground level."
+  - q: "Where can I look up sunlight data for my location?"
+    a: "Free tools such as NREL's PVWatts and the Global Solar Atlas estimate sunlight and solar generation for any location from satellite data."
 category: basics
 order: 3
 audience: everyone

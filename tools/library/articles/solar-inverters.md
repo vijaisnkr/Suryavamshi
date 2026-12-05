@@ -1,6 +1,17 @@
 ---
 title: Solar inverters
 summary: The inverter turns the panels' DC power into AC for your home, squeezes the most out of the panels with MPPT, and keeps the system safe and in step with the grid.
+seo_title: "Solar Inverters: Types, Sizing and How to Choose | Suryavamshi"
+description: "String, micro, hybrid and off-grid solar inverters explained: MPPT, DC/AC ratio, efficiency, warranty and how to choose the right inverter for your roof."
+question: "What does a solar inverter do?"
+answer: "A solar inverter converts the panels' direct current (DC) into alternating current (AC) for your home and the grid. It also tracks the panels' maximum power point (MPPT), synchronises with the grid, shuts down during power cuts for safety, and reports generation to a monitoring app. Most homes use a string inverter."
+faq:
+  - q: "Which type of solar inverter is best for homes?"
+    a: "A string inverter suits most homes with unshaded roofs. Microinverters or optimisers help on shaded or complex roofs, and hybrid inverters are needed for battery backup."
+  - q: "How long do solar inverters last?"
+    a: "Usually less than the panels. Inverter warranties are typically 5 to 10 years, so plan for at least one replacement over the panels' life."
+  - q: "What is MPPT in a solar inverter?"
+    a: "Maximum power point tracking continuously adjusts the panels' operating voltage to extract the most power as light and temperature change."
 category: equipment
 order: 3
 audience: homes and businesses

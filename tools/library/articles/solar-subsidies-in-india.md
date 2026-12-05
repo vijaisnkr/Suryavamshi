@@ -1,6 +1,17 @@
 ---
 title: Solar subsidies and schemes in India
 summary: The main government support for rooftop solar is PM Surya Ghar, with up to ₹78,000 for homes and ₹18,000 per kW for housing societies. Businesses don't get this subsidy but have other benefits.
+seo_title: "Solar Subsidy in India 2026: PM Surya Ghar & More | Suryavamshi"
+description: "PM Surya Ghar gives homes up to ₹78,000 and housing societies ₹18,000 per kW for rooftop solar. Amounts, conditions, loans, PM-KUSUM, and what businesses get."
+question: "How much solar subsidy can I get in India?"
+answer: "Under PM Surya Ghar: Muft Bijli Yojana, homes get ₹30,000 per kW for the first 2 kW and ₹18,000 for the third kW, up to a maximum of ₹78,000 for systems of 3 kW or more. Housing societies get ₹18,000 per kW for common facilities. The system must use DCR panels and a registered vendor."
+faq:
+  - q: "Is there a solar subsidy for systems above 3 kW?"
+    a: "No additional central subsidy. A 5 kW home system gets the same ₹78,000 as a 3 kW system."
+  - q: "Do businesses get the PM Surya Ghar subsidy?"
+    a: "No. The subsidy is for residential consumers. Businesses benefit from bill savings, tax depreciation and RESCO models instead."
+  - q: "How is the solar subsidy paid?"
+    a: "Directly to the homeowner's bank account after KSEB issues the commissioning certificate and the bank details are accepted on the national portal."
 category: policy
 order: 3
 audience: homes, societies and businesses

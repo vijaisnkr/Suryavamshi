@@ -1,6 +1,17 @@
 ---
 title: Off-grid solar system
 summary: An off-grid system is not connected to the electricity grid at all. Panels and batteries supply all the power, which makes it essential in remote places and expensive almost everywhere else.
+seo_title: "Off-Grid Solar System: When Does It Make Sense? | Suryavamshi"
+description: "An off-grid solar system runs on panels and batteries with no grid connection. Where it makes sense, how it is sized for the monsoon, and its limits."
+question: "What is an off-grid solar system?"
+answer: "An off-grid solar system powers a building with no connection to the electricity grid. Panels charge batteries that supply power at night and in cloudy weather. It suits remote farms, estates and sites without a grid line, but costs more per unit than grid-connected solar and is not covered by the PM Surya Ghar subsidy."
+faq:
+  - q: "Is off-grid solar good for a home in Kerala?"
+    a: "Usually not if you already have a KSEB connection. On-grid or hybrid systems are better value. Off-grid suits places without a grid connection."
+  - q: "How long do off-grid batteries need to last?"
+    a: "Designers typically size batteries for two to three cloudy days of autonomy, and size panels for monsoon sunlight, not for sunny months."
+  - q: "Does off-grid solar get a subsidy?"
+    a: "Not under PM Surya Ghar, which is for grid-connected rooftop systems on homes."
 category: design
 order: 3
 audience: homes, farms and remote sites

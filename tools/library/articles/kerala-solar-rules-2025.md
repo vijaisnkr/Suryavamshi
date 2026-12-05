@@ -1,6 +1,17 @@
 ---
 title: Kerala's rooftop solar rules (KSERC 2025)
 summary: A plain-language overview of the KSERC (Renewable Energy and Related Matters) Regulations, 2025, which set how rooftop solar connects to the grid in Kerala, and what changed from the draft.
+seo_title: "KSERC 2025 Rooftop Solar Rules for Kerala | Suryavamshi"
+description: "Kerala's KSERC 2025 regulations: net metering up to 20 kW for homes, no grid support charge up to 10 kW, the 90% transformer limit, and changes from the draft."
+question: "What are Kerala's new rooftop solar rules?"
+answer: "Kerala's rooftop solar rules are the KSERC (Renewable Energy and Related Matters) Regulations, 2025, in force from 6 November 2025. As reported at notification, they allow net metering for homes up to 20 kW and industries up to 500 kW, exempt systems up to 10 kW from grid support charges, and limit rooftop solar to 90% of a transformer's capacity."
+faq:
+  - q: "Is there a grid support charge on rooftop solar in Kerala?"
+    a: "Not for systems up to and including 10 kW. Larger systems pay 50 paise per unit for the first 300 units and ₹1 per unit beyond, on non-solar-hour drawal adjusted against banked energy."
+  - q: "Did Kerala limit net metering to 3 kW?"
+    a: "That was in the May 2025 draft. The final regulations relaxed it, allowing domestic net metering up to 20 kW."
+  - q: "When did the KSERC 2025 regulations take effect?"
+    a: "They were reported to be in force from 6 November 2025 until 31 March 2030, with new billing arrangements from 1 January 2026."
 category: policy
 order: 2
 audience: homes and businesses

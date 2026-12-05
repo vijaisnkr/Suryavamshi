@@ -1,6 +1,17 @@
 ---
 title: Cleaning and maintaining solar panels
 summary: Solar systems need little maintenance, but regular cleaning and a yearly check keep output high and catch small problems before they become big ones.
+seo_title: "How to Clean and Maintain Solar Panels | Suryavamshi"
+description: "Clean solar panels with plain water and a soft brush in the early morning or evening. Cleaning frequency in Kerala, what to avoid, and a yearly checklist."
+question: "How should I clean solar panels?"
+answer: "Clean solar panels with plain water and a soft brush, sponge or squeegee, in the early morning or evening when the glass is cool. Avoid pressure washers, harsh detergents, abrasive pads and walking on panels. In Kerala's dry months panels often need cleaning every few weeks, while monsoon rain helps keep them clean."
+faq:
+  - q: "How often should solar panels be cleaned in Kerala?"
+    a: "It depends on dust, birds and trees. Dry months, roughly December to May, usually need cleaning every few weeks. Watch your monitoring app for steady drops."
+  - q: "Can I use soap to clean solar panels?"
+    a: "Plain water is best. If needed, use a very mild soap and rinse thoroughly. Harsh detergents can damage anti-reflective coatings."
+  - q: "What does annual solar maintenance include?"
+    a: "Checking connectors, cables, structure, earthing, distribution boxes, inverter logs and comparing generation with expected values."
 category: care
 order: 2
 audience: homes and businesses

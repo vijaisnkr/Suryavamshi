@@ -1,6 +1,17 @@
 ---
 title: How much electricity does a solar system produce?
 summary: Generation depends on sunlight, panel temperature, shade, dust and equipment losses. Engineers bundle these into a "performance ratio" to turn system size into units per day.
+seo_title: "How Many Units Does a Solar System Produce? | Suryavamshi"
+description: "Estimate solar generation with kWp × peak sun hours × performance ratio. Typical units per kW per day in Kerala, the main losses and how to check output."
+question: "How many units does a solar system produce per day in Kerala?"
+answer: "A well-installed rooftop solar system in Kerala typically produces about 3.5 to 4 units (kWh) per kW per day averaged over the year. A 3 kW system therefore makes around 11 to 12 units a day, or roughly 350 units a month, with more on clear days and less in the monsoon."
+faq:
+  - q: "What is performance ratio in solar?"
+    a: "Performance ratio is the share of the ideal solar energy that actually reaches your meter after losses from heat, inverter conversion, dust, wiring and shade. Good rooftop systems typically achieve about 75% to 85%."
+  - q: "How much does a 5 kW solar system produce in Kerala?"
+    a: "At about 3.5 to 4 units per kW per day, a 5 kW system produces roughly 17 to 20 units a day averaged over the year, or around 520 to 600 units a month."
+  - q: "Why is my solar output lower than the system size?"
+    a: "Panels are rated under lab conditions of strong sunlight and 25 °C cells. Real sunlight is usually weaker and rooftop panels run hotter, so output below the rating is normal."
 category: basics
 order: 4
 audience: homes and businesses

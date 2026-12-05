@@ -1,6 +1,17 @@
 ---
 title: Solar batteries
 summary: Batteries store solar energy for use at night or in power cuts. Lithium iron phosphate (LFP) has become the common choice for new home systems, while lead-acid is cheaper upfront but wears out sooner.
+seo_title: "Solar Batteries: Lithium (LFP) vs Lead-Acid | Suryavamshi"
+description: "Compare lithium (LFP) and lead-acid solar batteries on usable capacity, cycle life, cost and maintenance, and learn how to size a battery for backup."
+question: "Which battery is best for a solar system, lithium or lead-acid?"
+answer: "Lithium iron phosphate (LFP) batteries have become the common choice for new solar systems because they allow deeper use, last several thousand cycles, need little maintenance and are compact. Lead-acid batteries cost less upfront but give shallower usable capacity, wear out sooner and need more care. The right choice depends on budget and how often you use backup."
+faq:
+  - q: "How big a solar battery do I need?"
+    a: "Add up the watts of the loads you want to back up, multiply by the hours of backup, then allow for usable depth of discharge and inverter losses. For example, 400 W for 4 hours needs roughly a 2 kWh LFP battery."
+  - q: "Do I need a battery for solar?"
+    a: "Not for an on-grid system. Batteries are needed for hybrid systems with backup and for off-grid systems."
+  - q: "Is a solar battery covered by the PM Surya Ghar subsidy?"
+    a: "No. The subsidy is linked to panel capacity, not the battery."
 category: equipment
 order: 4
 audience: homes and businesses

@@ -1,6 +1,17 @@
 ---
 title: Solar for apartments and housing societies
 summary: Flats share one roof, so solar in apartments usually powers common areas such as lifts, pumps and corridor lights. Housing societies can qualify for central support and special metering arrangements.
+seo_title: "Solar for Apartments & Housing Societies in Kerala | Suryavamshi"
+description: "How flats and RWAs use rooftop solar for common areas, the ₹18,000 per kW PM Surya Ghar support, net metering up to 500 kW and virtual net metering."
+question: "Can apartments install rooftop solar?"
+answer: "Yes. Apartments usually connect rooftop solar to the common service connection that powers lifts, pumps and common lighting, lowering maintenance charges. Housing societies and RWAs can get ₹18,000 per kW under PM Surya Ghar for common facilities, and Kerala's 2025 rules allow net metering up to 500 kW for apartment common service connections."
+faq:
+  - q: "What subsidy do housing societies get for solar?"
+    a: "Under PM Surya Ghar, Group Housing Societies and Residents' Welfare Associations can get ₹18,000 per kW for common facilities, including EV charging, up to 500 kW at up to 3 kW per house."
+  - q: "What is virtual net metering?"
+    a: "Virtual net metering credits the energy from one shared solar system across several consumers' bills according to an agreed share, such as flats in one building."
+  - q: "Can individual flat owners use apartment rooftop solar?"
+    a: "It depends on the metering arrangement. Common-area systems are simplest. Virtual or group net metering can share benefits, subject to KSERC and KSEB rules."
 category: design
 order: 7
 audience: apartments, villas and housing societies

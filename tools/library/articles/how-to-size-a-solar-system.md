@@ -1,6 +1,17 @@
 ---
 title: How to size a rooftop solar system
 summary: The right system size comes from your electricity use, your roof and the rules for your connection. Here is the method installers use, step by step.
+seo_title: "What Size Solar System Do I Need? Kerala Guide | Suryavamshi"
+description: "Size a rooftop solar system from your KSEB bill: about 1 kW per 100–120 units a month and 100 sq ft of roof per kW. Step-by-step method with a table."
+question: "What size solar system do I need for my home?"
+answer: "Divide your average monthly electricity use by the units 1 kW of solar produces in a month, about 105 to 120 units in Kerala. A home using 300 to 400 units a month usually needs about 3 kW. Then check roof space (about 100 sq ft per kW), shade, your connection and KSEB rules."
+faq:
+  - q: "How much roof space does a 3 kW solar system need?"
+    a: "About 300 square feet of shade-free roof, at roughly 100 square feet per kW including walking space."
+  - q: "How many solar panels are needed for 3 kW?"
+    a: "About six panels of 540 to 600 W each, roughly two panels per kW."
+  - q: "Should I install a bigger solar system than I need?"
+    a: "Usually not. Surplus beyond your consumption over the settlement period is typically paid at a much lower rate than your tariff, so oversizing lengthens payback."
 category: design
 order: 4
 featured: true

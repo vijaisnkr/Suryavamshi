@@ -1,6 +1,17 @@
 ---
 title: Commercial and industrial rooftop solar
 summary: Shops, offices, hospitals, schools and factories use most of their electricity in daylight hours, which makes rooftop solar a natural fit. Here is how businesses evaluate it.
+seo_title: "Commercial & Industrial Rooftop Solar in Kerala | Suryavamshi"
+description: "How businesses evaluate rooftop solar: daytime load, tariffs, net metering up to 500 kW for industries in Kerala, CAPEX vs RESCO, and approvals."
+question: "Is rooftop solar worth it for a business?"
+answer: "For many businesses, yes. Offices, shops, schools and factories use most of their electricity in daylight, when panels produce, and commercial tariffs are generally higher, so each solar unit saves more. The case depends on load profile, tariff, roof condition, metering rules and whether the business buys the plant (CAPEX) or the power (RESCO)."
+faq:
+  - q: "Do businesses get a solar subsidy?"
+    a: "Not under PM Surya Ghar, which is for homes. Businesses may claim tax depreciation on the plant and can use third-party ownership models."
+  - q: "What is the net metering limit for industries in Kerala?"
+    a: "KSERC's 2025 regulations allow net metering for industrial consumers up to 500 kW."
+  - q: "Does solar reduce demand charges?"
+    a: "Solar mainly reduces energy (kWh) charges. It may do little for demand (kVA) charges if the peak occurs at night or on cloudy days."
 category: business
 order: 1
 featured: true

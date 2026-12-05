@@ -1,6 +1,17 @@
 ---
 title: How to get rooftop solar connected (application process)
 summary: "From application to subsidy: the steps for connecting a home rooftop system in Kerala through the PM Surya Ghar national portal and KSEB, and what you need ready."
+seo_title: "How to Apply for Rooftop Solar in Kerala (KSEB) | Suryavamshi"
+description: "Step-by-step process to connect home rooftop solar in Kerala: national portal registration, KSEB feasibility, installation, net meter and subsidy."
+question: "How do I apply for rooftop solar in Kerala?"
+answer: "Register on the PM Surya Ghar national portal with your KSEB consumer number, apply and choose a registered vendor, get technical feasibility from KSEB, install the system, submit the installation details, get KSEB's inspection and net meter, receive the commissioning certificate, then submit bank details for the subsidy."
+faq:
+  - q: "What documents do I need for rooftop solar in Kerala?"
+    a: "Your KSEB bill with the 13-digit consumer number, Aadhaar, a mobile number and bank account details in the consumer's name."
+  - q: "How long does the subsidy take to arrive?"
+    a: "It usually arrives about 30 days after the commissioning certificate is issued and your bank details are accepted on the portal."
+  - q: "Should I share my KSEB password or OTP with the installer?"
+    a: "No. Never share your KSEB login password, OTPs or banking passwords. They are not needed for a solar application."
 category: policy
 order: 4
 audience: homes

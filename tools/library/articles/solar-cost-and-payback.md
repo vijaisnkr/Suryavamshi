@@ -1,6 +1,17 @@
 ---
 title: Solar cost, savings and payback
 summary: What makes up the price of a rooftop system, how savings are calculated, and how to work out payback and cost per unit for yourself, without relying on anyone's promises.
+seo_title: "Solar Panel Cost and Payback Period in Kerala | Suryavamshi"
+description: "What rooftop solar costs in Kerala, how savings and payback are calculated, cost per unit over the system's life, and what lengthens payback."
+question: "How long does it take for solar panels to pay for themselves?"
+answer: "Simple payback is the net cost after subsidy divided by annual savings. As an illustration only, a 3 kW home system costing about ₹1,27,000 after the ₹78,000 subsidy and offsetting about 4,200 units a year at ₹7.20 a unit pays back in a little over four years. Your result depends on tariff slab, use, roof and export."
+faq:
+  - q: "How much does a 3 kW solar system cost in Kerala?"
+    a: "Our standard proposal lists an indicative ₹2,05,000 for design, supply, installation and commissioning, about ₹1,27,000 after the ₹78,000 PM Surya Ghar subsidy. KSEB fees are extra."
+  - q: "What is LCOE in solar?"
+    a: "The levelised cost of energy is the system's lifetime cost divided by its lifetime units, giving a cost per unit to compare with the grid tariff."
+  - q: "Can solar guarantee a zero electricity bill?"
+    a: "No honest installer can guarantee it. Savings depend on weather, usage, tariffs and metering rules."
 category: finance
 order: 1
 featured: true

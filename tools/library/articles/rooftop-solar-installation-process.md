@@ -1,6 +1,17 @@
 ---
 title: What happens during a rooftop solar installation
 summary: From the site survey to switching on, the stages of a professional rooftop solar installation and what you can expect on each day.
+seo_title: "Rooftop Solar Installation Process: Step by Step | Suryavamshi"
+description: "What happens from site assessment to handover: design, approvals, structure, panels, earthing, wiring, testing, KSEB inspection and commissioning."
+question: "How long does a rooftop solar installation take?"
+answer: "The physical installation of a home rooftop system usually takes one to two days on site. The full process, from site assessment, design and KSEB feasibility to installation, testing, KSEB inspection, net meter and commissioning, takes longer, mainly because of approvals and inspection."
+faq:
+  - q: "What tests are done when solar is commissioned?"
+    a: "String voltages and polarity, insulation resistance of DC cables, earth resistance of each pit, operation of breakers and surge protectors, and inverter grid settings."
+  - q: "What documents should I get at handover?"
+    a: "Datasheets and warranty cards, the single-line diagram, test results, monitoring app setup and maintenance guidance."
+  - q: "What happens during a solar site assessment?"
+    a: "An engineer measures usable roof area, checks shade and structure, reviews your connection and bills, and plans cable routes and the inverter location."
 category: care
 order: 1
 audience: homes and businesses

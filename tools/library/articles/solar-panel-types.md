@@ -1,6 +1,17 @@
 ---
 title: Types of solar panels
 summary: Monocrystalline, polycrystalline and thin-film; PERC, TOPCon and heterojunction; bifacial, half-cut and glass-glass. What the names on a spec sheet actually mean.
+seo_title: "Types of Solar Panels: TOPCon vs PERC vs HJT | Suryavamshi"
+description: "Mono vs poly, PERC vs TOPCon vs HJT, bifacial, half-cut and glass-glass solar panels explained, with what to check on a datasheet before you buy."
+question: "What are the main types of solar panels?"
+answer: "Most rooftop panels today are monocrystalline silicon. By cell technology, the main types are PERC (p-type), TOPCon and heterojunction (HJT), which are usually n-type and slightly more efficient with better heat performance. Datasheets also list features such as bifacial, half-cut cells and glass-glass construction. Mainstream panels are about 20% to 23% efficient."
+faq:
+  - q: "Which is better, TOPCon or PERC?"
+    a: "TOPCon usually has slightly higher efficiency, a better temperature coefficient and lower first-year degradation than PERC, and has become the mainstream technology. Price and warranty also matter."
+  - q: "Are bifacial solar panels worth it?"
+    a: "They collect light on the back too. Gain depends on the surface underneath and mounting height. Light roofs and elevated structures help most."
+  - q: "Are polycrystalline panels still used?"
+    a: "They are largely phased out for rooftops in favour of more efficient monocrystalline panels."
 category: equipment
 order: 1
 featured: true

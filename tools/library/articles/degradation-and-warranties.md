@@ -1,6 +1,17 @@
 ---
 title: Panel degradation, lifespan and warranties
 summary: Solar panels slowly lose a little output each year. Warranties describe how much, and for how long. Understanding the fine print helps you compare panels and plan for the long run.
+seo_title: "How Long Do Solar Panels Last? Warranty Guide | Suryavamshi"
+description: "Solar panels last 25 years or more, losing about 0.4% to 0.7% a year. Product vs performance warranties, inverter warranties, and the fine print."
+question: "How long do solar panels last?"
+answer: "Good solar panels typically last 25 years or more. They lose a little output each year, around 1% to 2% in the first year and then about 0.4% to 0.7% a year. Performance warranties often run 25 to 30 years and guarantee roughly 80% to 87% of original output at the end, depending on the product."
+faq:
+  - q: "What is the difference between product and performance warranty?"
+    a: "A product warranty covers defects in the panel, often 10 to 15 years. A performance warranty guarantees minimum output over time, often 25 to 30 years."
+  - q: "How long is a solar inverter warranty?"
+    a: "Typically 5 to 10 years, sometimes extendable."
+  - q: "What causes solar panel degradation?"
+    a: "Light-induced degradation, normal ageing from heat, UV and humidity, potential-induced degradation, and damage such as micro-cracks."
 category: care
 order: 3
 audience: homes and businesses
