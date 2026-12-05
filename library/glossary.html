@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Solar Glossary A to Z | Solar Library | Suryavamshi</title>
+  <meta name="description" content="Plain-English definitions of 95 solar terms: kWp, MPPT, net metering, DCR, TOPCon, DoD, performance ratio and more.">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://suryavamshi.com/library/glossary.html">
+
+  <!-- Open Graph / Social Sharing Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Suryavamshi Solar Projects LLP">
+  <meta property="og:url" content="https://suryavamshi.com/library/glossary.html">
+  <meta property="og:title" content="Solar Glossary A to Z | Solar Library | Suryavamshi">
+  <meta property="og:description" content="Plain-English definitions of 95 solar terms: kWp, MPPT, net metering, DCR, TOPCon, DoD, performance ratio and more.">
+  <meta property="og:image" content="https://suryavamshi.com/assets/images/og-share.jpg">
+
+  <!-- Twitter Meta -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://suryavamshi.com/library/glossary.html">
+  <meta name="twitter:title" content="Solar Glossary A to Z | Solar Library | Suryavamshi">
+  <meta name="twitter:description" content="Plain-English definitions of 95 solar terms: kWp, MPPT, net metering, DCR, TOPCon, DoD, performance ratio and more.">
+  <meta name="twitter:image" content="https://suryavamshi.com/assets/images/og-share.jpg">
+
+  <!-- Fonts -->
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/figtree-latin.woff2" crossorigin>
+
+  <!-- Settings: apply saved theme, text size, animations and sun cursor choices before first paint -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+      function mq(q) { return !!(window.matchMedia && matchMedia(q).matches); }
+      var pref = get('sv-theme') || 'light';
+      var dark = pref === 'dark' || (pref === 'system' && mq('(prefers-color-scheme: dark)'));
+      d.setAttribute('data-sv-theme', dark ? 'dark' : 'light');
+      d.setAttribute('data-sv-pref', pref);
+      var text = get('sv-text');
+      d.setAttribute('data-sv-text', text === 'large' || text === 'larger' ? text : 'normal');
+      var motion = get('sv-motion');
+      d.setAttribute('data-sv-motion', motion === 'on' || motion === 'off' ? motion : (mq('(prefers-reduced-motion: reduce)') ? 'off' : 'on'));
+      d.setAttribute('data-sv-cursor', get('sv-sun-cursor') === 'off' ? 'off' : 'on');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../css/daylight.css?v=13.8">
+  <link rel="stylesheet" href="../css/seo-pages.css?v=1.4">
+  <link rel="stylesheet" href="../css/library.css?v=1.0">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://suryavamshi.com/library/glossary.html#terms",
+      "name": "Solar glossary",
+      "url": "https://suryavamshi.com/library/glossary.html",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://suryavamshi.com/#organization"
+      },
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "name": "AC (alternating current)",
+          "url": "https://suryavamshi.com/library/glossary.html#ac",
+          "description": "Electricity that reverses direction many times a second, 50 times a second (50 Hz) in India. Grid supply and home appliances use AC."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "ACDB",
+          "url": "https://suryavamshi.com/library/glossary.html#acdb",
+          "description": "The box between the inverter and the building's supply that holds the AC breaker, surge protector and isolator."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "ALMM",
+          "url": "https://suryavamshi.com/library/glossary.html#almm",
+          "description": "MNRE's approved list of solar module (List-I) and cell (List-II) makers and models. Many projects in India must use listed products."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "ANERT",
+          "url": "https://suryavamshi.com/library/glossary.html#anert",
+          "description": "The Agency for New and Renewable Energy Research and Technology, Kerala's state nodal agency for renewable energy programmes."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Anti-islanding",
+          "url": "https://suryavamshi.com/library/glossary.html#anti-islanding",
+          "description": "A safety feature that makes a grid-connected inverter shut down when grid supply fails, so it never powers lines that workers think are dead."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Azimuth",
+          "url": "https://suryavamshi.com/library/glossary.html#azimuth",
+          "description": "The compass direction a panel faces. In Kerala, a south-facing azimuth usually gives the most energy."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Balance of system (BOS)",
+          "url": "https://suryavamshi.com/library/glossary.html#bos",
+          "description": "Everything in a solar system apart from the panels, such as the inverter, structure, cables, protection and earthing."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Banking",
+          "url": "https://suryavamshi.com/library/glossary.html#banking",
+          "description": "Storing surplus exported units with the utility as a credit, to be adjusted against later consumption under the metering rules."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Battery management system (BMS)",
+          "url": "https://suryavamshi.com/library/glossary.html#bms",
+          "description": "The electronics inside a lithium battery that monitor and protect each cell and communicate with the inverter."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Bifacial panel",
+          "url": "https://suryavamshi.com/library/glossary.html#bifacial",
+          "description": "A panel that collects light on both front and back, gaining extra energy from light reflected off the roof or ground."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Bypass diode",
+          "url": "https://suryavamshi.com/library/glossary.html#bypass-diode",
+          "description": "A component in a panel's junction box that lets current skip a shaded group of cells, limiting the loss and preventing hot spots."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Capacity utilisation factor (CUF)",
+          "url": "https://suryavamshi.com/library/glossary.html#cuf",
+          "description": "A plant's actual yearly energy divided by what it would make running at full rated power all year. Rooftop solar in India is typically in the mid-teens of percent."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "CAPEX model",
+          "url": "https://suryavamshi.com/library/glossary.html#capex",
+          "description": "Buying a solar system outright, with cash or a loan, so you own it and keep all the savings."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "CFA (central financial assistance)",
+          "url": "https://suryavamshi.com/library/glossary.html#cfa",
+          "description": "The government term for a subsidy, such as the up to ₹78,000 paid to homes under PM Surya Ghar."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Commissioning",
+          "url": "https://suryavamshi.com/library/glossary.html#commissioning",
+          "description": "Testing a finished system and officially putting it into service. For grid systems, KSEB issues a commissioning certificate after inspection."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Consumer number",
+          "url": "https://suryavamshi.com/library/glossary.html#consumer-number",
+          "description": "The 13-digit number on a KSEB bill that identifies your electricity connection. It is needed for solar applications."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Contract demand",
+          "url": "https://suryavamshi.com/library/glossary.html#contract-demand",
+          "description": "The maximum demand, in kVA or kW, that a larger consumer has agreed with the utility. It affects tariffs and eligibility for some schemes."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "DC (direct current)",
+          "url": "https://suryavamshi.com/library/glossary.html#dc",
+          "description": "Electricity that flows in one direction. Solar panels and batteries produce DC; an inverter converts it to AC."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "DC/AC ratio",
+          "url": "https://suryavamshi.com/library/glossary.html#dc-ac-ratio",
+          "description": "Panel capacity in kWp divided by inverter AC rating. A ratio slightly above 1 is common."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "DCDB",
+          "url": "https://suryavamshi.com/library/glossary.html#dcdb",
+          "description": "The box between panel strings and the inverter that holds DC fuses, the DC isolator and DC surge protection."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "DCR (Domestic Content Requirement)",
+          "url": "https://suryavamshi.com/library/glossary.html#dcr",
+          "description": "A requirement that solar cells and modules are made in India. DCR panels are needed for the PM Surya Ghar home subsidy."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Depth of discharge (DoD)",
+          "url": "https://suryavamshi.com/library/glossary.html#dod",
+          "description": "How much of a battery's capacity is used before recharging. Using less of it each day usually means a longer battery life."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "DISCOM",
+          "url": "https://suryavamshi.com/library/glossary.html#discom",
+          "description": "The electricity distribution utility that supplies your connection. In most of Kerala, that's KSEB."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Distribution transformer (DTR)",
+          "url": "https://suryavamshi.com/library/glossary.html#dtr",
+          "description": "The local transformer that steps down line voltage for a group of consumers. Kerala limits rooftop solar on each transformer to 90% of its capacity."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Earth pit",
+          "url": "https://suryavamshi.com/library/glossary.html#earth-pit",
+          "description": "An electrode buried in the ground, usually with a chamber for testing, that gives faults and surges a safe path to earth."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Efficiency (panel)",
+          "url": "https://suryavamshi.com/library/glossary.html#efficiency",
+          "description": "The share of sunlight hitting a panel that comes out as electricity. Mainstream panels are roughly 20% to 23% efficient."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Elevated structure",
+          "url": "https://suryavamshi.com/library/glossary.html#elevated-structure",
+          "description": "A mounting structure that raises panels well above the roof, keeping the terrace usable and lifting panels clear of parapet shade."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Export",
+          "url": "https://suryavamshi.com/library/glossary.html#export",
+          "description": "Solar units sent from your building to the grid, recorded by the net meter."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Export limitation",
+          "url": "https://suryavamshi.com/library/glossary.html#export-limitation",
+          "description": "An inverter setting that limits or blocks power flowing to the grid, used where export is not allowed or not wanted."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Feasibility",
+          "url": "https://suryavamshi.com/library/glossary.html#feasibility",
+          "description": "KSEB's technical check that your connection and local transformer can take a proposed rooftop system."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generation meter",
+          "url": "https://suryavamshi.com/library/glossary.html#generation-meter",
+          "description": "A meter on the inverter output that records the total energy your solar system produces."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Grid support charge",
+          "url": "https://suryavamshi.com/library/glossary.html#grid-support-charge",
+          "description": "A charge for using the grid to balance a prosumer's solar. In Kerala it doesn't apply to systems up to 10 kW."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Gross metering",
+          "url": "https://suryavamshi.com/library/glossary.html#gross-metering",
+          "description": "An arrangement where all the energy a system generates is sold to the utility at an agreed tariff."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Group net metering",
+          "url": "https://suryavamshi.com/library/glossary.html#gnm",
+          "description": "An arrangement where surplus from one of a consumer's connections offsets consumption at their other connections served by the same utility."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Half-cut cells",
+          "url": "https://suryavamshi.com/library/glossary.html#half-cut",
+          "description": "Solar cells cut in two to lower resistive losses and improve shade tolerance. A 144 half-cell panel is a 72-cell design."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Heterojunction (HJT)",
+          "url": "https://suryavamshi.com/library/glossary.html#hjt",
+          "description": "A high-efficiency cell that combines crystalline silicon with thin amorphous silicon layers, known for good performance in heat."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hot spot",
+          "url": "https://suryavamshi.com/library/glossary.html#hot-spot",
+          "description": "A cell that overheats because it is shaded, cracked or faulty, forcing it to absorb power instead of producing it. It can damage the panel."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid inverter",
+          "url": "https://suryavamshi.com/library/glossary.html#hybrid-inverter",
+          "description": "An inverter that manages panels, a battery and the grid together, and can supply backup power in an outage."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Import",
+          "url": "https://suryavamshi.com/library/glossary.html#import",
+          "description": "Units drawn from the grid into your building, recorded by the net meter."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Insulation resistance test",
+          "url": "https://suryavamshi.com/library/glossary.html#ir-test",
+          "description": "A test at commissioning or maintenance that checks cable insulation is sound and no current is leaking to earth."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Inverter",
+          "url": "https://suryavamshi.com/library/glossary.html#inverter",
+          "description": "The device that turns the panels' DC power into AC for your home and the grid, and controls and protects the system."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Irradiance",
+          "url": "https://suryavamshi.com/library/glossary.html#irradiance",
+          "description": "The power of sunlight falling on a surface, in watts per square metre. Full midday sun is about 1,000 W/m²."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Isolator",
+          "url": "https://suryavamshi.com/library/glossary.html#isolator",
+          "description": "A switch that safely disconnects part of the system, such as the panels from the inverter, for maintenance."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "KSEB",
+          "url": "https://suryavamshi.com/library/glossary.html#kseb",
+          "description": "Kerala State Electricity Board Ltd, the main electricity utility in Kerala, which approves and meters rooftop solar connections."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "KSERC",
+          "url": "https://suryavamshi.com/library/glossary.html#kserc",
+          "description": "The Kerala State Electricity Regulatory Commission, which sets tariffs and the rules for rooftop solar and net metering in Kerala."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "kVA",
+          "url": "https://suryavamshi.com/library/glossary.html#kva",
+          "description": "Kilovolt-ampere, a measure of apparent power. It is used for transformers, contract demand and some inverters."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "kW (kilowatt)",
+          "url": "https://suryavamshi.com/library/glossary.html#kw",
+          "description": "A unit of power, the rate of energy flow, equal to 1,000 watts."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "kWh (kilowatt-hour)",
+          "url": "https://suryavamshi.com/library/glossary.html#kwh",
+          "description": "A unit of energy. One kWh is one \"unit\" on your electricity bill."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "kWp (kilowatt-peak)",
+          "url": "https://suryavamshi.com/library/glossary.html#kwp",
+          "description": "The rated DC power of solar panels under standard test conditions. It is used to state system size."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "LCOE (levelised cost of energy)",
+          "url": "https://suryavamshi.com/library/glossary.html#lcoe",
+          "description": "The lifetime cost of a system divided by the units it produces over its life, giving a cost per unit to compare with the grid tariff."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "LFP (lithium iron phosphate)",
+          "url": "https://suryavamshi.com/library/glossary.html#lfp",
+          "description": "A lithium battery chemistry valued for safety and long cycle life, now common in solar storage."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "LID (light-induced degradation)",
+          "url": "https://suryavamshi.com/library/glossary.html#lid",
+          "description": "A small loss of panel output in the first months of exposure to sunlight, more noticeable in some p-type cells."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Lightning arrester",
+          "url": "https://suryavamshi.com/library/glossary.html#lightning-arrester",
+          "description": "A rod above the array connected to its own earth pit, giving lightning a safe path to ground."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "MC4 connector",
+          "url": "https://suryavamshi.com/library/glossary.html#mc4",
+          "description": "The standard weatherproof plug and socket used to join solar panels and string cables. Both halves should be the same make and type."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "MCB",
+          "url": "https://suryavamshi.com/library/glossary.html#mcb",
+          "description": "An automatic switch that trips on overload or short circuit. It is used in the ACDB and home distribution boards."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Microinverter",
+          "url": "https://suryavamshi.com/library/glossary.html#microinverter",
+          "description": "A small inverter fitted to each panel, so every panel works independently. Useful on shaded or complex roofs."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "MNRE",
+          "url": "https://suryavamshi.com/library/glossary.html#mnre",
+          "description": "The Ministry of New and Renewable Energy, the Government of India ministry responsible for solar schemes such as PM Surya Ghar and the ALMM."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Monocrystalline",
+          "url": "https://suryavamshi.com/library/glossary.html#monocrystalline",
+          "description": "Silicon cut from a single crystal. It gives higher efficiency and a uniform dark look, and is the standard for rooftop panels today."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "MPPT (maximum power point tracking)",
+          "url": "https://suryavamshi.com/library/glossary.html#mppt",
+          "description": "The inverter function that keeps adjusting the panels' operating voltage to draw the maximum power as light and temperature change."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "N-type / P-type",
+          "url": "https://suryavamshi.com/library/glossary.html#n-type",
+          "description": "The two kinds of doped silicon wafer. TOPCon and HJT cells usually use n-type wafers, while PERC has mostly used p-type."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Net billing",
+          "url": "https://suryavamshi.com/library/glossary.html#net-billing",
+          "description": "An arrangement where exported units are credited at a set rate and imported units are billed at the normal tariff, separately."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Net meter",
+          "url": "https://suryavamshi.com/library/glossary.html#net-meter",
+          "description": "A meter that records units imported from and exported to the grid. It is installed by KSEB for grid-connected solar."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Net metering",
+          "url": "https://suryavamshi.com/library/glossary.html#net-metering",
+          "description": "An arrangement where exported solar units are set off against imported units, so you pay for the net difference."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "NOCT",
+          "url": "https://suryavamshi.com/library/glossary.html#noct",
+          "description": "Nominal operating cell temperature, a panel rating under conditions closer to real life than STC: lower sunlight and some wind."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Off-grid system",
+          "url": "https://suryavamshi.com/library/glossary.html#off-grid",
+          "description": "A solar system with batteries and no connection to the electricity grid."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "On-grid system",
+          "url": "https://suryavamshi.com/library/glossary.html#on-grid",
+          "description": "A solar system connected to the grid without a battery. It gives the lowest cost but no backup in a power cut."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Open access",
+          "url": "https://suryavamshi.com/library/glossary.html#open-access",
+          "description": "Using the grid to buy power from a generator of your choice. Green energy open access is available to consumers of 100 kW and above."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Optimiser",
+          "url": "https://suryavamshi.com/library/glossary.html#optimiser",
+          "description": "A DC device on each panel that tracks that panel's maximum power and reduces losses from shade or mismatch."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Peak sun hours",
+          "url": "https://suryavamshi.com/library/glossary.html#psh",
+          "description": "A day's total sunlight expressed as hours of full-strength sun at 1,000 W/m². One peak sun hour = 1 kWh/m²."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "PERC",
+          "url": "https://suryavamshi.com/library/glossary.html#perc",
+          "description": "Passivated Emitter and Rear Cell, a cell design with a reflective rear layer that was the mainstream technology for several years."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Performance ratio (PR)",
+          "url": "https://suryavamshi.com/library/glossary.html#pr",
+          "description": "The share of the ideal solar energy that actually reaches your meter after all losses. It is typically about 75% to 85% for good systems."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Photovoltaic effect",
+          "url": "https://suryavamshi.com/library/glossary.html#photovoltaic-effect",
+          "description": "The generation of an electric current in a material when light falls on it. It is the principle behind every solar panel."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "PID (potential-induced degradation)",
+          "url": "https://suryavamshi.com/library/glossary.html#pid",
+          "description": "Power loss caused by voltage stress between cells and the panel frame. Modern panels are tested to resist it."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "PM Surya Ghar",
+          "url": "https://suryavamshi.com/library/glossary.html#pm-surya-ghar",
+          "description": "The central scheme launched in 2024 that gives homes a subsidy of up to ₹78,000 for rooftop solar."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "PM-KUSUM",
+          "url": "https://suryavamshi.com/library/glossary.html#pm-kusum",
+          "description": "A central scheme supporting solar pumps and solar power for farmers."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Polycrystalline",
+          "url": "https://suryavamshi.com/library/glossary.html#polycrystalline",
+          "description": "Silicon cast from many crystals, with a blue, speckled look. It is less efficient than monocrystalline and now largely phased out for rooftops."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "PPA (power purchase agreement)",
+          "url": "https://suryavamshi.com/library/glossary.html#ppa",
+          "description": "A long-term contract to buy electricity from a solar plant at an agreed price per unit."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Prosumer",
+          "url": "https://suryavamshi.com/library/glossary.html#prosumer",
+          "description": "A consumer who also produces electricity, for example from rooftop solar, and exchanges it with the grid."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "PV module",
+          "url": "https://suryavamshi.com/library/glossary.html#pv-module",
+          "description": "A solar panel, a sealed unit of solar cells behind glass with a frame and junction box. PV stands for photovoltaic."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "reCap portal",
+          "url": "https://suryavamshi.com/library/glossary.html#recap",
+          "description": "KSEB's online tool showing how much rooftop solar capacity is used and available on each distribution transformer."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "RESCO",
+          "url": "https://suryavamshi.com/library/glossary.html#resco",
+          "description": "A renewable energy service company that owns a solar plant on your roof and sells you the power under a PPA."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "RWA / GHS",
+          "url": "https://suryavamshi.com/library/glossary.html#rwa",
+          "description": "Housing associations that can get ₹18,000 per kW under PM Surya Ghar for solar on common facilities."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Sanctioned load",
+          "url": "https://suryavamshi.com/library/glossary.html#sanctioned-load",
+          "description": "The connected load the utility has approved for your connection, in kW. It can limit the size of solar you may connect."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Settlement period",
+          "url": "https://suryavamshi.com/library/glossary.html#settlement-period",
+          "description": "The period at the end of which banked surplus units under net metering are settled, usually paid at a rate set by the regulator."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Shadow analysis",
+          "url": "https://suryavamshi.com/library/glossary.html#shadow-analysis",
+          "description": "A study of how shade from nearby objects falls on a roof through the day and the year, used to place panels."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Solar cell",
+          "url": "https://suryavamshi.com/library/glossary.html#solar-cell",
+          "description": "The basic unit that turns light into electricity, usually a thin slice of treated silicon producing about half a volt."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "SPD (surge protective device)",
+          "url": "https://suryavamshi.com/library/glossary.html#spd",
+          "description": "A device that diverts voltage surges, for example from lightning, safely to earth to protect equipment."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Specific yield",
+          "url": "https://suryavamshi.com/library/glossary.html#specific-yield",
+          "description": "Energy produced per kWp of panels per year, in kWh/kWp, a simple way to compare system performance."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "STC (standard test conditions)",
+          "url": "https://suryavamshi.com/library/glossary.html#stc",
+          "description": "The lab conditions used to rate panels, which are 1,000 W/m² of light, 25 °C cell temperature and a set light spectrum (AM1.5)."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "String",
+          "url": "https://suryavamshi.com/library/glossary.html#string",
+          "description": "A group of panels wired in series so their voltages add up, connected to one inverter input."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Temperature coefficient",
+          "url": "https://suryavamshi.com/library/glossary.html#temperature-coefficient",
+          "description": "How much a panel's power drops for each degree Celsius above 25 °C, often around −0.3% to −0.4% per °C. Lower is better in hot climates."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Tilt angle",
+          "url": "https://suryavamshi.com/library/glossary.html#tilt",
+          "description": "The angle between a panel and the horizontal. Flat roofs in Kerala typically use about 10° to 12°."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Time of Day (ToD) tariff",
+          "url": "https://suryavamshi.com/library/glossary.html#tod",
+          "description": "A tariff where the price of electricity depends on the time it is used, for example higher in the evening peak."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "TOPCon",
+          "url": "https://suryavamshi.com/library/glossary.html#topcon",
+          "description": "Tunnel Oxide Passivated Contact, an n-type cell design with higher efficiency and lower degradation than PERC, now mainstream."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Virtual net metering",
+          "url": "https://suryavamshi.com/library/glossary.html#vnm",
+          "description": "An arrangement where energy from one shared solar system is credited across several consumers' bills, such as flats in a building."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://suryavamshi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Solar Library",
+          "item": "https://suryavamshi.com/library/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Glossary",
+          "item": "https://suryavamshi.com/library/glossary.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2.8h10A4.2 4.2 0 0 1 21.2 7v10a4.2 4.2 0 0 1-4.2 4.2H7A4.2 4.2 0 0 1 2.8 17V7A4.2 4.2 0 0 1 7 2.8z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21.5v-8h2.7l.4-3.2h-3.1V8.3c0-.9.3-1.6 1.6-1.6h1.7V3.9a22 22 0 0 0-2.5-.13c-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4v3.2h2.7v8z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06c0 1.21.88 2.38 1 2.55.13.16 1.74 2.66 4.22 3.73 1.57.68 2.18.74 2.97.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.17-.47-.29z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></symbol>
+      <symbol id="i-checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m7.5 12.5 3 3 6-6.5"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+      <symbol id="i-panel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16l-2 10H6zM9.3 5l-.8 10M14.7 5l.8 10M5 10h14M12 15v5M8 20h8"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></g></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 4.5 6v6c0 4.4 3.2 8 7.5 9 4.3-1 7.5-4.6 7.5-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8.8 12 2.2 2.2 4.3-4.4"/></symbol>
+      <symbol id="i-meter" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><rect x="7" y="6" width="10" height="5" rx="1"/><path d="M8 15h.01M12 15h.01M16 15h.01M8 18h8"/></g></symbol>
+      <symbol id="i-cable" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 3v4M11 3v4M5 7h8v3a4 4 0 0 1-8 0zM9 14v2a5 5 0 0 0 5 5h1a4 4 0 0 0 4-4V8"/></symbol>
+      <symbol id="i-ground" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 3v10M5 13h14M7.5 16.5h9M10 20h4"/></symbol>
+      <symbol id="i-frame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 20 12 6l9 14M7 13.7h10M5 17h14M12 6V3"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h3v4H8zM13 8h3v4h-3zM8 16h8"/></g></symbol>
+      <symbol id="i-tool" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3zM14.7 6.3 17 4l3 3-2.3 2.3"/></symbol>
+      <symbol id="i-calc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h3.5"/></g></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 11 12 3.5 21 11v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+      <symbol id="i-clip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 12.5l2.2 2.2 4.8-4.7"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></g></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+      <symbol id="i-rupee" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 4h12M6 9h12M14.5 20 7 13h2.5a4.5 4.5 0 0 0 0-9"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15M5 19l7-7"/></symbol>
+      <symbol id="i-team" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></g></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-2.5 5 2.5-1.5-7"/></g></symbol>
+      <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></symbol>
+      <symbol id="i-batt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="17" height="10" rx="2"/><path d="M22 10.5v3M7 10.5v3M11 10.5v3M15 10.5v3"/></g></symbol>
+      <symbol id="i-pylon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2.5 7 21.5M12 2.5l5 19M9.2 7.5h5.6M8 12h8M3.5 7.5h17M8.6 16.5l6.8-4.5M15.4 16.5 8.6 12"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header-nav on-hero">
+    <div class="wrap header-inner">
+      <a href="../" class="brand" aria-label="Suryavamshi Solar Projects LLP, home">
+        <img class="logo-on-dark" src="../assets/images/suryavamshi-logo-reversed-320.png" alt="Suryavamshi Solar Projects LLP" width="320" height="132">
+        <img class="logo-on-light" src="../assets/images/suryavamshi-logo-light-320.png" alt="Suryavamshi Solar Projects LLP" width="320" height="132">
+      </a>
+      <nav class="nav-main" aria-label="Main">
+        <a href="../" class="nav-item-link">Home</a>
+        <a href="../library/" class="nav-item-link current" aria-current="page">Solar Library</a>
+        <a href="../calculator.html" class="nav-item-link">Solar Calculator</a>
+        <a href="../equipment.html" class="nav-item-link">Equipment</a>
+        <a href="../#kseb-section" class="nav-item-link">KSEB Feasibility</a>
+        <a href="../projects.html" class="nav-item-link">Projects</a>
+        <a href="../contact.html" class="nav-item-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="settingsBtn" type="button" aria-label="Settings" aria-haspopup="dialog"><svg class="ic"><use href="#i-gear"/></svg></button>
+        <a class="btn btn-sun header-cta" href="../contact.html"><span>Free Site Assessment</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+        <button class="icon-btn mobile-nav-toggle" type="button" aria-label="Open menu"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer" aria-label="Menu">
+    <div class="drawer-head">
+      <img class="logo-on-dark" src="../assets/images/suryavamshi-logo-reversed-320.png" alt="Suryavamshi Solar Projects LLP" width="320" height="132">
+      <img class="logo-on-light" src="../assets/images/suryavamshi-logo-light-320.png" alt="Suryavamshi Solar Projects LLP" width="320" height="132">
+      <button class="icon-btn" type="button" id="drawerClose" aria-label="Close menu"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="drawer-badge"><svg class="ic" style="color:var(--accent-ink)"><use href="#i-rupee"/></svg><div><strong>Up to ₹78,000 subsidy</strong>PM Surya Ghar paperwork handled for you</div></div>
+    <nav class="drawer-links">
+      <a class="mobile-nav-link" href="../"><svg class="ic"><use href="#i-home"/></svg>Home</a>
+      <a class="mobile-nav-link" href="../library/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>Solar Library</a>
+      <a class="mobile-nav-link" href="../calculator.html"><svg class="ic"><use href="#i-calc"/></svg>Solar Calculator</a>
+      <a class="mobile-nav-link" href="../pm-surya-ghar-subsidy-kerala.html"><svg class="ic"><use href="#i-rupee"/></svg>PM Surya Ghar Subsidy</a>
+      <a class="mobile-nav-link" href="../#kseb-section"><svg class="ic"><use href="#i-bolt"/></svg>Check KSEB Feasibility</a>
+      <a class="mobile-nav-link" href="../equipment.html"><svg class="ic"><use href="#i-chip"/></svg>Equipment Specs</a>
+      <a class="mobile-nav-link" href="../projects.html"><svg class="ic"><use href="#i-grid"/></svg>Projects</a>
+      <a class="mobile-nav-link" href="../#why-section"><svg class="ic"><use href="#i-team"/></svg>About Us</a>
+      <button class="mobile-nav-link" type="button" data-open-settings style="border:0;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer;text-align:left"><svg class="ic"><use href="#i-gear"/></svg>Settings &amp; theme</button>
+    </nav>
+    <div class="drawer-foot">
+      <a class="btn btn-sun btn-block mobile-nav-link" href="../contact.html" style="color:#fff;justify-content:center">Free Site Assessment</a>
+      <a class="btn btn-line btn-block" href="tel:+919061626868"><svg class="ic"><use href="#i-phone"/></svg>+91 9061626868</a>
+      <div class="drawer-socials">
+        <a class="soc wa" href="https://wa.me/919061626868" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+        <a class="soc ig" href="https://www.instagram.com/suryavamshi_solarprojects" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
+        <a class="soc fb" href="https://www.facebook.com/share/1YduBSschB/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="lib lib-glossary" data-lib-base="">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="lib-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Zm5.3-2.2L21 21"/></symbol>
+    <symbol id="lib-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5"/></symbol>
+    <symbol id="lib-dice" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="8.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="lib-bulb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3Z"/></symbol>
+    <symbol id="lib-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+  </svg>
+    <header class="lib-hero lib-hero-sm">
+      <div class="lib-hero-sun" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><a href="./">Solar Library</a><span aria-hidden="true">/</span><span aria-current="page">Glossary</span></nav>
+        <h1>Solar glossary, <span class="sun">A to Z.</span></h1>
+        <p class="lede">95 terms from solar quotes, KSEB forms, inverter apps and spec sheets, each explained in plain words.</p>
+        <div class="g-filter"><label class="sr-only" for="gfilter">Filter the glossary</label><svg class="ic" aria-hidden="true"><use href="#lib-search"/></svg><input id="gfilter" type="search" placeholder="Filter terms, e.g. “MPPT”" autocomplete="off" data-g-filter></div>
+      </div>
+    </header>
+    <nav class="lib-az lib-az-sticky" aria-label="Glossary letters"><div class="wrap"><a href="#letter-A">A</a><a href="#letter-B">B</a><a href="#letter-C">C</a><a href="#letter-D">D</a><a href="#letter-E">E</a><a href="#letter-F">F</a><a href="#letter-G">G</a><a href="#letter-H">H</a><a href="#letter-I">I</a><a href="#letter-K">K</a><a href="#letter-L">L</a><a href="#letter-M">M</a><a href="#letter-N">N</a><a href="#letter-O">O</a><a href="#letter-P">P</a><a href="#letter-R">R</a><a href="#letter-S">S</a><a href="#letter-T">T</a><a href="#letter-V">V</a></div></nav>
+    <div class="wrap lib-glo">
+      <section class="g-letter" id="letter-A" aria-labelledby="gl-A"><h2 id="gl-A">A</h2><dl><div class="g-item" id="ac"><dt><a class="g-anchor" href="#ac" aria-label="Link to AC (alternating current)">#</a>AC (alternating current)</dt><dd>Electricity that reverses direction many times a second, 50 times a second (50 Hz) in India. Grid supply and home appliances use AC.</dd></div><div class="g-item" id="acdb"><dt><a class="g-anchor" href="#acdb" aria-label="Link to ACDB">#</a>ACDB<span class="g-aka">Also: AC distribution box</span></dt><dd>The box between the inverter and the building's supply that holds the AC breaker, surge protector and isolator. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div><div class="g-item" id="almm"><dt><a class="g-anchor" href="#almm" aria-label="Link to ALMM">#</a>ALMM<span class="g-aka">Also: Approved List of Models and Manufacturers</span></dt><dd>MNRE's approved list of solar module (List-I) and cell (List-II) makers and models. Many projects in India must use listed products. <a class="g-more" href="dcr-panels-and-almm.html">Read: DCR panels and the ALMM list</a></dd></div><div class="g-item" id="anert"><dt><a class="g-anchor" href="#anert" aria-label="Link to ANERT">#</a>ANERT</dt><dd>The Agency for New and Renewable Energy Research and Technology, Kerala's state nodal agency for renewable energy programmes.</dd></div><div class="g-item" id="anti-islanding"><dt><a class="g-anchor" href="#anti-islanding" aria-label="Link to Anti-islanding">#</a>Anti-islanding</dt><dd>A safety feature that makes a grid-connected inverter shut down when grid supply fails, so it never powers lines that workers think are dead. <a class="g-more" href="solar-safety.html">Read: Solar safety</a></dd></div><div class="g-item" id="azimuth"><dt><a class="g-anchor" href="#azimuth" aria-label="Link to Azimuth">#</a>Azimuth</dt><dd>The compass direction a panel faces. In Kerala, a south-facing azimuth usually gives the most energy. <a class="g-more" href="roof-orientation-tilt-and-shading.html">Read: Roof orientation, tilt and shading</a></dd></div></dl></section><section class="g-letter" id="letter-B" aria-labelledby="gl-B"><h2 id="gl-B">B</h2><dl><div class="g-item" id="bos"><dt><a class="g-anchor" href="#bos" aria-label="Link to Balance of system (BOS)">#</a>Balance of system (BOS)</dt><dd>Everything in a solar system apart from the panels, such as the inverter, structure, cables, protection and earthing. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div><div class="g-item" id="banking"><dt><a class="g-anchor" href="#banking" aria-label="Link to Banking">#</a>Banking</dt><dd>Storing surplus exported units with the utility as a credit, to be adjusted against later consumption under the metering rules. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="bms"><dt><a class="g-anchor" href="#bms" aria-label="Link to Battery management system (BMS)">#</a>Battery management system (BMS)</dt><dd>The electronics inside a lithium battery that monitor and protect each cell and communicate with the inverter. <a class="g-more" href="solar-batteries.html">Read: Solar batteries</a></dd></div><div class="g-item" id="bifacial"><dt><a class="g-anchor" href="#bifacial" aria-label="Link to Bifacial panel">#</a>Bifacial panel</dt><dd>A panel that collects light on both front and back, gaining extra energy from light reflected off the roof or ground. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="bypass-diode"><dt><a class="g-anchor" href="#bypass-diode" aria-label="Link to Bypass diode">#</a>Bypass diode</dt><dd>A component in a panel's junction box that lets current skip a shaded group of cells, limiting the loss and preventing hot spots. <a class="g-more" href="roof-orientation-tilt-and-shading.html">Read: Roof orientation, tilt and shading</a></dd></div></dl></section><section class="g-letter" id="letter-C" aria-labelledby="gl-C"><h2 id="gl-C">C</h2><dl><div class="g-item" id="cuf"><dt><a class="g-anchor" href="#cuf" aria-label="Link to Capacity utilisation factor (CUF)">#</a>Capacity utilisation factor (CUF)</dt><dd>A plant's actual yearly energy divided by what it would make running at full rated power all year. Rooftop solar in India is typically in the mid-teens of percent. <a class="g-more" href="how-much-power-does-solar-produce.html">Read: How much electricity does a solar system produce?</a></dd></div><div class="g-item" id="capex"><dt><a class="g-anchor" href="#capex" aria-label="Link to CAPEX model">#</a>CAPEX model</dt><dd>Buying a solar system outright, with cash or a loan, so you own it and keep all the savings. <a class="g-more" href="capex-opex-and-resco-models.html">Read: CAPEX, OPEX and RESCO solar models</a></dd></div><div class="g-item" id="cfa"><dt><a class="g-anchor" href="#cfa" aria-label="Link to CFA (central financial assistance)">#</a>CFA (central financial assistance)</dt><dd>The government term for a subsidy, such as the up to ₹78,000 paid to homes under PM Surya Ghar. <a class="g-more" href="solar-subsidies-in-india.html">Read: Solar subsidies and schemes in India</a></dd></div><div class="g-item" id="commissioning"><dt><a class="g-anchor" href="#commissioning" aria-label="Link to Commissioning">#</a>Commissioning</dt><dd>Testing a finished system and officially putting it into service. For grid systems, KSEB issues a commissioning certificate after inspection. <a class="g-more" href="rooftop-solar-installation-process.html">Read: What happens during a rooftop solar installation</a></dd></div><div class="g-item" id="consumer-number"><dt><a class="g-anchor" href="#consumer-number" aria-label="Link to Consumer number">#</a>Consumer number</dt><dd>The 13-digit number on a KSEB bill that identifies your electricity connection. It is needed for solar applications. <a class="g-more" href="rooftop-solar-application-process.html">Read: How to get rooftop solar connected (application process)</a></dd></div><div class="g-item" id="contract-demand"><dt><a class="g-anchor" href="#contract-demand" aria-label="Link to Contract demand">#</a>Contract demand</dt><dd>The maximum demand, in kVA or kW, that a larger consumer has agreed with the utility. It affects tariffs and eligibility for some schemes. <a class="g-more" href="green-energy-open-access.html">Read: Green energy open access</a></dd></div></dl></section><section class="g-letter" id="letter-D" aria-labelledby="gl-D"><h2 id="gl-D">D</h2><dl><div class="g-item" id="dc"><dt><a class="g-anchor" href="#dc" aria-label="Link to DC (direct current)">#</a>DC (direct current)</dt><dd>Electricity that flows in one direction. Solar panels and batteries produce DC; an inverter converts it to AC.</dd></div><div class="g-item" id="dc-ac-ratio"><dt><a class="g-anchor" href="#dc-ac-ratio" aria-label="Link to DC/AC ratio">#</a>DC/AC ratio<span class="g-aka">Also: inverter loading ratio</span></dt><dd>Panel capacity in kWp divided by inverter AC rating. A ratio slightly above 1 is common. <a class="g-more" href="solar-inverters.html">Read: Solar inverters</a></dd></div><div class="g-item" id="dcdb"><dt><a class="g-anchor" href="#dcdb" aria-label="Link to DCDB">#</a>DCDB<span class="g-aka">Also: DC distribution box</span></dt><dd>The box between panel strings and the inverter that holds DC fuses, the DC isolator and DC surge protection. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div><div class="g-item" id="dcr"><dt><a class="g-anchor" href="#dcr" aria-label="Link to DCR (Domestic Content Requirement)">#</a>DCR (Domestic Content Requirement)</dt><dd>A requirement that solar cells and modules are made in India. DCR panels are needed for the PM Surya Ghar home subsidy. <a class="g-more" href="dcr-panels-and-almm.html">Read: DCR panels and the ALMM list</a></dd></div><div class="g-item" id="dod"><dt><a class="g-anchor" href="#dod" aria-label="Link to Depth of discharge (DoD)">#</a>Depth of discharge (DoD)</dt><dd>How much of a battery's capacity is used before recharging. Using less of it each day usually means a longer battery life. <a class="g-more" href="solar-batteries.html">Read: Solar batteries</a></dd></div><div class="g-item" id="discom"><dt><a class="g-anchor" href="#discom" aria-label="Link to DISCOM">#</a>DISCOM<span class="g-aka">Also: distribution company, distribution licensee</span></dt><dd>The electricity distribution utility that supplies your connection. In most of Kerala, that's KSEB.</dd></div><div class="g-item" id="dtr"><dt><a class="g-anchor" href="#dtr" aria-label="Link to Distribution transformer (DTR)">#</a>Distribution transformer (DTR)</dt><dd>The local transformer that steps down line voltage for a group of consumers. Kerala limits rooftop solar on each transformer to 90% of its capacity. <a class="g-more" href="../kseb-solar-feasibility-check.html">Read: KSEB solar feasibility check</a></dd></div></dl></section><section class="g-letter" id="letter-E" aria-labelledby="gl-E"><h2 id="gl-E">E</h2><dl><div class="g-item" id="earth-pit"><dt><a class="g-anchor" href="#earth-pit" aria-label="Link to Earth pit">#</a>Earth pit</dt><dd>An electrode buried in the ground, usually with a chamber for testing, that gives faults and surges a safe path to earth. <a class="g-more" href="earthing-and-lightning-protection.html">Read: Earthing and lightning protection</a></dd></div><div class="g-item" id="efficiency"><dt><a class="g-anchor" href="#efficiency" aria-label="Link to Efficiency (panel)">#</a>Efficiency (panel)</dt><dd>The share of sunlight hitting a panel that comes out as electricity. Mainstream panels are roughly 20% to 23% efficient. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="elevated-structure"><dt><a class="g-anchor" href="#elevated-structure" aria-label="Link to Elevated structure">#</a>Elevated structure</dt><dd>A mounting structure that raises panels well above the roof, keeping the terrace usable and lifting panels clear of parapet shade. <a class="g-more" href="mounting-structures.html">Read: Mounting structures</a></dd></div><div class="g-item" id="export"><dt><a class="g-anchor" href="#export" aria-label="Link to Export">#</a>Export</dt><dd>Solar units sent from your building to the grid, recorded by the net meter. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="export-limitation"><dt><a class="g-anchor" href="#export-limitation" aria-label="Link to Export limitation">#</a>Export limitation<span class="g-aka">Also: zero export</span></dt><dd>An inverter setting that limits or blocks power flowing to the grid, used where export is not allowed or not wanted.</dd></div></dl></section><section class="g-letter" id="letter-F" aria-labelledby="gl-F"><h2 id="gl-F">F</h2><dl><div class="g-item" id="feasibility"><dt><a class="g-anchor" href="#feasibility" aria-label="Link to Feasibility">#</a>Feasibility</dt><dd>KSEB's technical check that your connection and local transformer can take a proposed rooftop system. <a class="g-more" href="../kseb-solar-feasibility-check.html">Read: KSEB solar feasibility check</a></dd></div></dl></section><section class="g-letter" id="letter-G" aria-labelledby="gl-G"><h2 id="gl-G">G</h2><dl><div class="g-item" id="generation-meter"><dt><a class="g-anchor" href="#generation-meter" aria-label="Link to Generation meter">#</a>Generation meter</dt><dd>A meter on the inverter output that records the total energy your solar system produces. <a class="g-more" href="net-meter-and-monitoring.html">Read: Net meter and solar monitoring</a></dd></div><div class="g-item" id="grid-support-charge"><dt><a class="g-anchor" href="#grid-support-charge" aria-label="Link to Grid support charge">#</a>Grid support charge</dt><dd>A charge for using the grid to balance a prosumer's solar. In Kerala it doesn't apply to systems up to 10 kW. <a class="g-more" href="kerala-solar-rules-2025.html">Read: Kerala&#x27;s rooftop solar rules (KSERC 2025)</a></dd></div><div class="g-item" id="gross-metering"><dt><a class="g-anchor" href="#gross-metering" aria-label="Link to Gross metering">#</a>Gross metering</dt><dd>An arrangement where all the energy a system generates is sold to the utility at an agreed tariff. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="gnm"><dt><a class="g-anchor" href="#gnm" aria-label="Link to Group net metering">#</a>Group net metering</dt><dd>An arrangement where surplus from one of a consumer's connections offsets consumption at their other connections served by the same utility. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div></dl></section><section class="g-letter" id="letter-H" aria-labelledby="gl-H"><h2 id="gl-H">H</h2><dl><div class="g-item" id="half-cut"><dt><a class="g-anchor" href="#half-cut" aria-label="Link to Half-cut cells">#</a>Half-cut cells</dt><dd>Solar cells cut in two to lower resistive losses and improve shade tolerance. A 144 half-cell panel is a 72-cell design. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="hjt"><dt><a class="g-anchor" href="#hjt" aria-label="Link to Heterojunction (HJT)">#</a>Heterojunction (HJT)</dt><dd>A high-efficiency cell that combines crystalline silicon with thin amorphous silicon layers, known for good performance in heat. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="hot-spot"><dt><a class="g-anchor" href="#hot-spot" aria-label="Link to Hot spot">#</a>Hot spot</dt><dd>A cell that overheats because it is shaded, cracked or faulty, forcing it to absorb power instead of producing it. It can damage the panel.</dd></div><div class="g-item" id="hybrid-inverter"><dt><a class="g-anchor" href="#hybrid-inverter" aria-label="Link to Hybrid inverter">#</a>Hybrid inverter</dt><dd>An inverter that manages panels, a battery and the grid together, and can supply backup power in an outage. <a class="g-more" href="hybrid-solar-system.html">Read: Hybrid solar system</a></dd></div></dl></section><section class="g-letter" id="letter-I" aria-labelledby="gl-I"><h2 id="gl-I">I</h2><dl><div class="g-item" id="import"><dt><a class="g-anchor" href="#import" aria-label="Link to Import">#</a>Import</dt><dd>Units drawn from the grid into your building, recorded by the net meter. <a class="g-more" href="net-meter-and-monitoring.html">Read: Net meter and solar monitoring</a></dd></div><div class="g-item" id="ir-test"><dt><a class="g-anchor" href="#ir-test" aria-label="Link to Insulation resistance test">#</a>Insulation resistance test<span class="g-aka">Also: megger test</span></dt><dd>A test at commissioning or maintenance that checks cable insulation is sound and no current is leaking to earth. <a class="g-more" href="rooftop-solar-installation-process.html">Read: What happens during a rooftop solar installation</a></dd></div><div class="g-item" id="inverter"><dt><a class="g-anchor" href="#inverter" aria-label="Link to Inverter">#</a>Inverter</dt><dd>The device that turns the panels' DC power into AC for your home and the grid, and controls and protects the system. <a class="g-more" href="solar-inverters.html">Read: Solar inverters</a></dd></div><div class="g-item" id="irradiance"><dt><a class="g-anchor" href="#irradiance" aria-label="Link to Irradiance">#</a>Irradiance</dt><dd>The power of sunlight falling on a surface, in watts per square metre. Full midday sun is about 1,000 W/m². <a class="g-more" href="sunlight-and-peak-sun-hours.html">Read: Sunlight, irradiance and peak sun hours</a></dd></div><div class="g-item" id="isolator"><dt><a class="g-anchor" href="#isolator" aria-label="Link to Isolator">#</a>Isolator</dt><dd>A switch that safely disconnects part of the system, such as the panels from the inverter, for maintenance. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div></dl></section><section class="g-letter" id="letter-K" aria-labelledby="gl-K"><h2 id="gl-K">K</h2><dl><div class="g-item" id="kseb"><dt><a class="g-anchor" href="#kseb" aria-label="Link to KSEB">#</a>KSEB</dt><dd>Kerala State Electricity Board Ltd, the main electricity utility in Kerala, which approves and meters rooftop solar connections.</dd></div><div class="g-item" id="kserc"><dt><a class="g-anchor" href="#kserc" aria-label="Link to KSERC">#</a>KSERC</dt><dd>The Kerala State Electricity Regulatory Commission, which sets tariffs and the rules for rooftop solar and net metering in Kerala. <a class="g-more" href="kerala-solar-rules-2025.html">Read: Kerala&#x27;s rooftop solar rules (KSERC 2025)</a></dd></div><div class="g-item" id="kva"><dt><a class="g-anchor" href="#kva" aria-label="Link to kVA">#</a>kVA</dt><dd>Kilovolt-ampere, a measure of apparent power. It is used for transformers, contract demand and some inverters. <a class="g-more" href="kw-vs-kwh.html">Read: kW vs kWh, and what a “unit” is</a></dd></div><div class="g-item" id="kw"><dt><a class="g-anchor" href="#kw" aria-label="Link to kW (kilowatt)">#</a>kW (kilowatt)</dt><dd>A unit of power, the rate of energy flow, equal to 1,000 watts. <a class="g-more" href="kw-vs-kwh.html">Read: kW vs kWh, and what a “unit” is</a></dd></div><div class="g-item" id="kwh"><dt><a class="g-anchor" href="#kwh" aria-label="Link to kWh (kilowatt-hour)">#</a>kWh (kilowatt-hour)<span class="g-aka">Also: unit</span></dt><dd>A unit of energy. One kWh is one "unit" on your electricity bill. <a class="g-more" href="kw-vs-kwh.html">Read: kW vs kWh, and what a “unit” is</a></dd></div><div class="g-item" id="kwp"><dt><a class="g-anchor" href="#kwp" aria-label="Link to kWp (kilowatt-peak)">#</a>kWp (kilowatt-peak)</dt><dd>The rated DC power of solar panels under standard test conditions. It is used to state system size. <a class="g-more" href="kw-vs-kwh.html">Read: kW vs kWh, and what a “unit” is</a></dd></div></dl></section><section class="g-letter" id="letter-L" aria-labelledby="gl-L"><h2 id="gl-L">L</h2><dl><div class="g-item" id="lcoe"><dt><a class="g-anchor" href="#lcoe" aria-label="Link to LCOE (levelised cost of energy)">#</a>LCOE (levelised cost of energy)</dt><dd>The lifetime cost of a system divided by the units it produces over its life, giving a cost per unit to compare with the grid tariff. <a class="g-more" href="solar-cost-and-payback.html">Read: Solar cost, savings and payback</a></dd></div><div class="g-item" id="lfp"><dt><a class="g-anchor" href="#lfp" aria-label="Link to LFP (lithium iron phosphate)">#</a>LFP (lithium iron phosphate)<span class="g-aka">Also: LiFePO4</span></dt><dd>A lithium battery chemistry valued for safety and long cycle life, now common in solar storage. <a class="g-more" href="solar-batteries.html">Read: Solar batteries</a></dd></div><div class="g-item" id="lid"><dt><a class="g-anchor" href="#lid" aria-label="Link to LID (light-induced degradation)">#</a>LID (light-induced degradation)</dt><dd>A small loss of panel output in the first months of exposure to sunlight, more noticeable in some p-type cells. <a class="g-more" href="degradation-and-warranties.html">Read: Panel degradation, lifespan and warranties</a></dd></div><div class="g-item" id="lightning-arrester"><dt><a class="g-anchor" href="#lightning-arrester" aria-label="Link to Lightning arrester">#</a>Lightning arrester<span class="g-aka">Also: air terminal</span></dt><dd>A rod above the array connected to its own earth pit, giving lightning a safe path to ground. <a class="g-more" href="earthing-and-lightning-protection.html">Read: Earthing and lightning protection</a></dd></div></dl></section><section class="g-letter" id="letter-M" aria-labelledby="gl-M"><h2 id="gl-M">M</h2><dl><div class="g-item" id="mc4"><dt><a class="g-anchor" href="#mc4" aria-label="Link to MC4 connector">#</a>MC4 connector</dt><dd>The standard weatherproof plug and socket used to join solar panels and string cables. Both halves should be the same make and type. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div><div class="g-item" id="mcb"><dt><a class="g-anchor" href="#mcb" aria-label="Link to MCB">#</a>MCB<span class="g-aka">Also: miniature circuit breaker</span></dt><dd>An automatic switch that trips on overload or short circuit. It is used in the ACDB and home distribution boards. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div><div class="g-item" id="microinverter"><dt><a class="g-anchor" href="#microinverter" aria-label="Link to Microinverter">#</a>Microinverter</dt><dd>A small inverter fitted to each panel, so every panel works independently. Useful on shaded or complex roofs. <a class="g-more" href="solar-inverters.html">Read: Solar inverters</a></dd></div><div class="g-item" id="mnre"><dt><a class="g-anchor" href="#mnre" aria-label="Link to MNRE">#</a>MNRE</dt><dd>The Ministry of New and Renewable Energy, the Government of India ministry responsible for solar schemes such as PM Surya Ghar and the ALMM.</dd></div><div class="g-item" id="monocrystalline"><dt><a class="g-anchor" href="#monocrystalline" aria-label="Link to Monocrystalline">#</a>Monocrystalline</dt><dd>Silicon cut from a single crystal. It gives higher efficiency and a uniform dark look, and is the standard for rooftop panels today. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="mppt"><dt><a class="g-anchor" href="#mppt" aria-label="Link to MPPT (maximum power point tracking)">#</a>MPPT (maximum power point tracking)</dt><dd>The inverter function that keeps adjusting the panels' operating voltage to draw the maximum power as light and temperature change. <a class="g-more" href="solar-inverters.html">Read: Solar inverters</a></dd></div></dl></section><section class="g-letter" id="letter-N" aria-labelledby="gl-N"><h2 id="gl-N">N</h2><dl><div class="g-item" id="n-type"><dt><a class="g-anchor" href="#n-type" aria-label="Link to N-type / P-type">#</a>N-type / P-type</dt><dd>The two kinds of doped silicon wafer. TOPCon and HJT cells usually use n-type wafers, while PERC has mostly used p-type. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="net-billing"><dt><a class="g-anchor" href="#net-billing" aria-label="Link to Net billing">#</a>Net billing</dt><dd>An arrangement where exported units are credited at a set rate and imported units are billed at the normal tariff, separately. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="net-meter"><dt><a class="g-anchor" href="#net-meter" aria-label="Link to Net meter">#</a>Net meter<span class="g-aka">Also: bi-directional meter</span></dt><dd>A meter that records units imported from and exported to the grid. It is installed by KSEB for grid-connected solar. <a class="g-more" href="net-meter-and-monitoring.html">Read: Net meter and solar monitoring</a></dd></div><div class="g-item" id="net-metering"><dt><a class="g-anchor" href="#net-metering" aria-label="Link to Net metering">#</a>Net metering</dt><dd>An arrangement where exported solar units are set off against imported units, so you pay for the net difference. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="noct"><dt><a class="g-anchor" href="#noct" aria-label="Link to NOCT">#</a>NOCT<span class="g-aka">Also: NMOT</span></dt><dd>Nominal operating cell temperature, a panel rating under conditions closer to real life than STC: lower sunlight and some wind.</dd></div></dl></section><section class="g-letter" id="letter-O" aria-labelledby="gl-O"><h2 id="gl-O">O</h2><dl><div class="g-item" id="off-grid"><dt><a class="g-anchor" href="#off-grid" aria-label="Link to Off-grid system">#</a>Off-grid system</dt><dd>A solar system with batteries and no connection to the electricity grid. <a class="g-more" href="off-grid-solar-system.html">Read: Off-grid solar system</a></dd></div><div class="g-item" id="on-grid"><dt><a class="g-anchor" href="#on-grid" aria-label="Link to On-grid system">#</a>On-grid system<span class="g-aka">Also: grid-tied</span></dt><dd>A solar system connected to the grid without a battery. It gives the lowest cost but no backup in a power cut. <a class="g-more" href="on-grid-solar-system.html">Read: On-grid solar system</a></dd></div><div class="g-item" id="open-access"><dt><a class="g-anchor" href="#open-access" aria-label="Link to Open access">#</a>Open access</dt><dd>Using the grid to buy power from a generator of your choice. Green energy open access is available to consumers of 100 kW and above. <a class="g-more" href="green-energy-open-access.html">Read: Green energy open access</a></dd></div><div class="g-item" id="optimiser"><dt><a class="g-anchor" href="#optimiser" aria-label="Link to Optimiser">#</a>Optimiser<span class="g-aka">Also: power optimiser</span></dt><dd>A DC device on each panel that tracks that panel's maximum power and reduces losses from shade or mismatch. <a class="g-more" href="solar-inverters.html">Read: Solar inverters</a></dd></div></dl></section><section class="g-letter" id="letter-P" aria-labelledby="gl-P"><h2 id="gl-P">P</h2><dl><div class="g-item" id="psh"><dt><a class="g-anchor" href="#psh" aria-label="Link to Peak sun hours">#</a>Peak sun hours</dt><dd>A day's total sunlight expressed as hours of full-strength sun at 1,000 W/m². One peak sun hour = 1 kWh/m². <a class="g-more" href="sunlight-and-peak-sun-hours.html">Read: Sunlight, irradiance and peak sun hours</a></dd></div><div class="g-item" id="perc"><dt><a class="g-anchor" href="#perc" aria-label="Link to PERC">#</a>PERC</dt><dd>Passivated Emitter and Rear Cell, a cell design with a reflective rear layer that was the mainstream technology for several years. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="pr"><dt><a class="g-anchor" href="#pr" aria-label="Link to Performance ratio (PR)">#</a>Performance ratio (PR)</dt><dd>The share of the ideal solar energy that actually reaches your meter after all losses. It is typically about 75% to 85% for good systems. <a class="g-more" href="how-much-power-does-solar-produce.html">Read: How much electricity does a solar system produce?</a></dd></div><div class="g-item" id="photovoltaic-effect"><dt><a class="g-anchor" href="#photovoltaic-effect" aria-label="Link to Photovoltaic effect">#</a>Photovoltaic effect</dt><dd>The generation of an electric current in a material when light falls on it. It is the principle behind every solar panel. <a class="g-more" href="how-solar-panels-work.html">Read: How solar panels work</a></dd></div><div class="g-item" id="pid"><dt><a class="g-anchor" href="#pid" aria-label="Link to PID (potential-induced degradation)">#</a>PID (potential-induced degradation)</dt><dd>Power loss caused by voltage stress between cells and the panel frame. Modern panels are tested to resist it. <a class="g-more" href="degradation-and-warranties.html">Read: Panel degradation, lifespan and warranties</a></dd></div><div class="g-item" id="pm-surya-ghar"><dt><a class="g-anchor" href="#pm-surya-ghar" aria-label="Link to PM Surya Ghar">#</a>PM Surya Ghar<span class="g-aka">Also: PM Surya Ghar Muft Bijli Yojana</span></dt><dd>The central scheme launched in 2024 that gives homes a subsidy of up to ₹78,000 for rooftop solar. <a class="g-more" href="../pm-surya-ghar-subsidy-kerala.html">Read: PM Surya Ghar subsidy in Kerala</a></dd></div><div class="g-item" id="pm-kusum"><dt><a class="g-anchor" href="#pm-kusum" aria-label="Link to PM-KUSUM">#</a>PM-KUSUM</dt><dd>A central scheme supporting solar pumps and solar power for farmers. <a class="g-more" href="solar-subsidies-in-india.html">Read: Solar subsidies and schemes in India</a></dd></div><div class="g-item" id="polycrystalline"><dt><a class="g-anchor" href="#polycrystalline" aria-label="Link to Polycrystalline">#</a>Polycrystalline</dt><dd>Silicon cast from many crystals, with a blue, speckled look. It is less efficient than monocrystalline and now largely phased out for rooftops. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="ppa"><dt><a class="g-anchor" href="#ppa" aria-label="Link to PPA (power purchase agreement)">#</a>PPA (power purchase agreement)</dt><dd>A long-term contract to buy electricity from a solar plant at an agreed price per unit. <a class="g-more" href="capex-opex-and-resco-models.html">Read: CAPEX, OPEX and RESCO solar models</a></dd></div><div class="g-item" id="prosumer"><dt><a class="g-anchor" href="#prosumer" aria-label="Link to Prosumer">#</a>Prosumer</dt><dd>A consumer who also produces electricity, for example from rooftop solar, and exchanges it with the grid. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="pv-module"><dt><a class="g-anchor" href="#pv-module" aria-label="Link to PV module">#</a>PV module<span class="g-aka">Also: solar panel, module</span></dt><dd>A solar panel, a sealed unit of solar cells behind glass with a frame and junction box. PV stands for photovoltaic. <a class="g-more" href="how-solar-panels-work.html">Read: How solar panels work</a></dd></div></dl></section><section class="g-letter" id="letter-R" aria-labelledby="gl-R"><h2 id="gl-R">R</h2><dl><div class="g-item" id="recap"><dt><a class="g-anchor" href="#recap" aria-label="Link to reCap portal">#</a>reCap portal</dt><dd>KSEB's online tool showing how much rooftop solar capacity is used and available on each distribution transformer. <a class="g-more" href="../kseb-solar-feasibility-check.html">Read: KSEB solar feasibility check</a></dd></div><div class="g-item" id="resco"><dt><a class="g-anchor" href="#resco" aria-label="Link to RESCO">#</a>RESCO<span class="g-aka">Also: OPEX model</span></dt><dd>A renewable energy service company that owns a solar plant on your roof and sells you the power under a PPA. <a class="g-more" href="capex-opex-and-resco-models.html">Read: CAPEX, OPEX and RESCO solar models</a></dd></div><div class="g-item" id="rwa"><dt><a class="g-anchor" href="#rwa" aria-label="Link to RWA / GHS">#</a>RWA / GHS<span class="g-aka">Also: Residents&#x27; Welfare Association, Group Housing Society</span></dt><dd>Housing associations that can get ₹18,000 per kW under PM Surya Ghar for solar on common facilities. <a class="g-more" href="solar-for-apartments-and-housing-societies.html">Read: Solar for apartments and housing societies</a></dd></div></dl></section><section class="g-letter" id="letter-S" aria-labelledby="gl-S"><h2 id="gl-S">S</h2><dl><div class="g-item" id="sanctioned-load"><dt><a class="g-anchor" href="#sanctioned-load" aria-label="Link to Sanctioned load">#</a>Sanctioned load</dt><dd>The connected load the utility has approved for your connection, in kW. It can limit the size of solar you may connect. <a class="g-more" href="single-phase-vs-three-phase-solar.html">Read: Single-phase vs three-phase solar</a></dd></div><div class="g-item" id="settlement-period"><dt><a class="g-anchor" href="#settlement-period" aria-label="Link to Settlement period">#</a>Settlement period</dt><dd>The period at the end of which banked surplus units under net metering are settled, usually paid at a rate set by the regulator. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="shadow-analysis"><dt><a class="g-anchor" href="#shadow-analysis" aria-label="Link to Shadow analysis">#</a>Shadow analysis</dt><dd>A study of how shade from nearby objects falls on a roof through the day and the year, used to place panels. <a class="g-more" href="roof-orientation-tilt-and-shading.html">Read: Roof orientation, tilt and shading</a></dd></div><div class="g-item" id="solar-cell"><dt><a class="g-anchor" href="#solar-cell" aria-label="Link to Solar cell">#</a>Solar cell<span class="g-aka">Also: PV cell</span></dt><dd>The basic unit that turns light into electricity, usually a thin slice of treated silicon producing about half a volt. <a class="g-more" href="how-solar-panels-work.html">Read: How solar panels work</a></dd></div><div class="g-item" id="spd"><dt><a class="g-anchor" href="#spd" aria-label="Link to SPD (surge protective device)">#</a>SPD (surge protective device)</dt><dd>A device that diverts voltage surges, for example from lightning, safely to earth to protect equipment. <a class="g-more" href="protection-and-wiring.html">Read: Protection and wiring (DCDB, ACDB, cables, MC4)</a></dd></div><div class="g-item" id="specific-yield"><dt><a class="g-anchor" href="#specific-yield" aria-label="Link to Specific yield">#</a>Specific yield</dt><dd>Energy produced per kWp of panels per year, in kWh/kWp, a simple way to compare system performance. <a class="g-more" href="how-much-power-does-solar-produce.html">Read: How much electricity does a solar system produce?</a></dd></div><div class="g-item" id="stc"><dt><a class="g-anchor" href="#stc" aria-label="Link to STC (standard test conditions)">#</a>STC (standard test conditions)</dt><dd>The lab conditions used to rate panels, which are 1,000 W/m² of light, 25 °C cell temperature and a set light spectrum (AM1.5). <a class="g-more" href="kw-vs-kwh.html">Read: kW vs kWh, and what a “unit” is</a></dd></div><div class="g-item" id="string"><dt><a class="g-anchor" href="#string" aria-label="Link to String">#</a>String</dt><dd>A group of panels wired in series so their voltages add up, connected to one inverter input. <a class="g-more" href="how-solar-panels-work.html">Read: How solar panels work</a></dd></div></dl></section><section class="g-letter" id="letter-T" aria-labelledby="gl-T"><h2 id="gl-T">T</h2><dl><div class="g-item" id="temperature-coefficient"><dt><a class="g-anchor" href="#temperature-coefficient" aria-label="Link to Temperature coefficient">#</a>Temperature coefficient</dt><dd>How much a panel's power drops for each degree Celsius above 25 °C, often around −0.3% to −0.4% per °C. Lower is better in hot climates. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div><div class="g-item" id="tilt"><dt><a class="g-anchor" href="#tilt" aria-label="Link to Tilt angle">#</a>Tilt angle</dt><dd>The angle between a panel and the horizontal. Flat roofs in Kerala typically use about 10° to 12°. <a class="g-more" href="roof-orientation-tilt-and-shading.html">Read: Roof orientation, tilt and shading</a></dd></div><div class="g-item" id="tod"><dt><a class="g-anchor" href="#tod" aria-label="Link to Time of Day (ToD) tariff">#</a>Time of Day (ToD) tariff</dt><dd>A tariff where the price of electricity depends on the time it is used, for example higher in the evening peak. <a class="g-more" href="net-metering.html">Read: Net metering, net billing and gross metering</a></dd></div><div class="g-item" id="topcon"><dt><a class="g-anchor" href="#topcon" aria-label="Link to TOPCon">#</a>TOPCon</dt><dd>Tunnel Oxide Passivated Contact, an n-type cell design with higher efficiency and lower degradation than PERC, now mainstream. <a class="g-more" href="solar-panel-types.html">Read: Types of solar panels</a></dd></div></dl></section><section class="g-letter" id="letter-V" aria-labelledby="gl-V"><h2 id="gl-V">V</h2><dl><div class="g-item" id="vnm"><dt><a class="g-anchor" href="#vnm" aria-label="Link to Virtual net metering">#</a>Virtual net metering</dt><dd>An arrangement where energy from one shared solar system is credited across several consumers' bills, such as flats in a building. <a class="g-more" href="solar-for-apartments-and-housing-societies.html">Read: Solar for apartments and housing societies</a></dd></div></dl></section>
+      <p class="g-empty" hidden>No terms match. Try the <a href="./">library search</a>.</p>
+    </div>
+    <section class="lib-band">
+      <div class="wrap">
+        <div><span class="eyebrow">Keep exploring</span><p class="lib-band-t">Go deeper with 34 full articles.</p></div>
+        <div class="lib-band-a"><a class="btn btn-sun" href="./"><svg class="ic" aria-hidden="true"><use href="#lib-book"/></svg>Browse the library</a><a class="btn btn-line" href="../calculator.html"><svg class="ic"><use href="#i-calc"/></svg>Calculate my solar requirement</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <div class="foot-badge"><svg class="ic"><use href="#i-award"/></svg><span>Govt. Empanelled · PM Surya Ghar Muft Bijli Yojana Approved</span></div>
+        <p><strong style="color:#fff">Suryavamshi Solar Projects LLP</strong><br>Door No.414, Chithira, Muttathiparamb P.O, Cherthala, Kerala 688527</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919061626868">+91 9061626868</a></li>
+          <li><a href="mailto:suryavamshisolarprojects@gmail.com">suryavamshisolarprojects@gmail.com</a></li>
+          <li>Mon – Sat, 9:00 AM – 7:30 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="../library/">Solar Library</a></li>
+          <li><a href="../library/glossary.html">Solar glossary</a></li>
+          <li><a href="../calculator.html">Solar Calculator</a></li>
+          <li><a href="../#kseb-section">KSEB Grid Feasibility</a></li>
+          <li><a href="../equipment.html">Equipment</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../#why-section">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Areas &amp; guides</h4>
+        <ul>
+          <li><a href="../solar-panel-installation-cherthala.html">Solar in Cherthala</a></li>
+          <li><a href="../solar-panel-installation-alappuzha.html">Solar in Alappuzha</a></li>
+          <li><a href="../solar-panel-installation-kochi.html">Solar in Kochi</a></li>
+          <li><a href="../solar-panel-installation-kottayam.html">Solar in Kottayam</a></li>
+          <li><a href="../pm-surya-ghar-subsidy-kerala.html">PM Surya Ghar subsidy guide</a></li>
+          <li><a href="../kseb-solar-feasibility-check.html">KSEB feasibility guide</a></li>
+          <li><a href="../3kw-solar-system-kerala.html">3 kW solar system guide</a></li>
+          <li><a href="../5kw-solar-system-kerala.html">5 kW solar system guide</a></li>
+          <li><a href="../8kw-solar-system-kerala.html">8 kW solar system guide</a></li>
+          <li><a href="../on-grid-vs-hybrid-solar-kerala.html">On-grid vs hybrid solar</a></li>
+          <li><a href="../solar-panels-monsoon-kerala.html">Solar in the monsoon</a></li>
+          <li><a href="../malayalam.html" lang="ml">മലയാളം</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom"><div class="wrap"><p>© 2026 Suryavamshi Solar Projects LLP. All rights reserved. <a href="../privacy.html">Privacy notice</a></p><p>Engineered for Clean Energy in India</p></div></div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a class="fab-wa" href="https://wa.me/919061626868?text=Hi%2C%20I%20want%20a%20solar%20quote%20for%20my%20home" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a href="../"><svg class="ic"><use href="#i-home"/></svg>Home</a>
+    <a href="../calculator.html"><svg class="ic"><use href="#i-calc"/></svg>Calculator</a>
+    <a class="primary" href="../contact.html"><svg class="ic"><use href="#i-clip"/></svg>Free Site Visit</a>
+    <a href="../#kseb-section"><svg class="ic"><use href="#i-bolt"/></svg>KSEB</a>
+    <a href="tel:+919061626868"><svg class="ic"><use href="#i-phone"/></svg>Call</a>
+  </nav>
+
+  <!-- SETTINGS -->
+  <div class="settings-backdrop" id="settingsBackdrop">
+    <div class="settings" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="settings-head">
+        <h2 id="settingsTitle">Settings</h2>
+        <button class="icon-btn" type="button" id="settingsClose" aria-label="Close settings"><svg class="ic"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="settings-body">
+        <span class="lbl">Appearance</span>
+        <p class="muted">Choose how the site looks to you.</p>
+        <div class="theme-opts" role="radiogroup" aria-label="Color mode">
+          <button class="theme-opt" type="button" role="radio" data-theme-choice="light" aria-checked="true"><span class="theme-prev"><span class="tp tp-light"><i></i><i></i><i></i></span></span>Light</button>
+          <button class="theme-opt" type="button" role="radio" data-theme-choice="dark" aria-checked="false"><span class="theme-prev"><span class="tp tp-dark"><i></i><i></i><i></i></span></span>Dark</button>
+          <button class="theme-opt" type="button" role="radio" data-theme-choice="system" aria-checked="false"><span class="theme-prev"><span class="tp tp-light"><i></i><i></i><i></i></span><span class="tp tp-dark tp-split"><i></i><i></i><i></i></span></span>System</button>
+        </div>
+        <div class="set-group">
+          <span class="lbl" id="langLbl">Language</span>
+          <p class="muted">മലയാളം opens our Malayalam home page.</p>
+          <div class="set-seg set-seg-2" role="group" aria-labelledby="langLbl">
+            <span aria-current="true">English</span>
+            <a href="../malayalam.html" hreflang="ml" lang="ml">മലയാളം</a>
+          </div>
+        </div>
+        <div class="set-group">
+          <span class="lbl" id="textSizeLbl">Text size</span>
+          <div class="set-seg" role="radiogroup" aria-labelledby="textSizeLbl">
+            <button type="button" role="radio" data-text-choice="normal" aria-checked="true"><b class="aa" aria-hidden="true">A</b>Normal</button>
+            <button type="button" role="radio" data-text-choice="large" aria-checked="false"><b class="aa aa-2" aria-hidden="true">A</b>Large</button>
+            <button type="button" role="radio" data-text-choice="larger" aria-checked="false"><b class="aa aa-3" aria-hidden="true">A</b>Larger</button>
+          </div>
+        </div>
+        <div class="set-row">
+          <div>
+            <span class="lbl" id="motionLbl">Animations</span>
+            <p class="muted" id="motionHint">Scroll effects, the moving sun and click bursts.</p>
+          </div>
+          <button class="switch" type="button" role="switch" id="motionSwitch" aria-checked="true" aria-labelledby="motionLbl" aria-describedby="motionHint"><span></span></button>
+        </div>
+        <div class="set-row set-cursor">
+          <div>
+            <span class="lbl" id="cursorLbl">Sun cursor</span>
+            <p class="muted" id="cursorHint">A glowing sun follows your mouse.</p>
+          </div>
+          <button class="switch" type="button" role="switch" id="cursorSwitch" aria-checked="true" aria-labelledby="cursorLbl" aria-describedby="cursorHint"><span></span></button>
+        </div>
+      </div>
+      <div class="settings-foot">
+        <span>Your choices are saved on this device.</span>
+        <button class="settings-reset" type="button" id="settingsReset">Reset to default</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/library.js?v=1.0"></script>
+  <script src="../js/app.js?v=12.3"></script>
+  <script src="../js/premium.js?v=12.8"></script>
+  <script src="../js/analytics.js?v=1.7"></script>
+</body>
+</html>

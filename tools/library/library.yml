@@ -1,0 +1,57 @@
+# Solar Library settings. Edit, then run: python3 tools/library/build.py
+reviewed: 2026-12-05
+seo_title: "Solar Library: Rooftop Solar Explained for Homes & Businesses | Suryavamshi"
+description: "A free encyclopedia of rooftop solar for homes and businesses in India and Kerala: how panels work, system types, equipment, net metering, subsidies, costs and maintenance, plus an A to Z glossary."
+
+categories:
+  - id: basics
+    name: Solar basics
+    icon: i-sun
+    blurb: How sunlight becomes electricity, and the units everyone uses.
+  - id: design
+    name: Systems & design
+    icon: i-home
+    blurb: Choosing the type of system, sizing it and fitting it to your roof.
+  - id: equipment
+    name: Equipment
+    icon: i-panel
+    blurb: Panels, inverters, batteries, structures and the protection in between.
+  - id: policy
+    name: Grid, rules & subsidies
+    icon: i-meter
+    blurb: Net metering, KSEB and KSERC rules, and government schemes.
+  - id: business
+    name: Commercial & industrial
+    icon: i-chart
+    blurb: Solar for shops, offices, factories, hospitals and institutions.
+  - id: finance
+    name: Cost & finance
+    icon: i-rupee
+    blurb: What solar costs, how savings work, loans and reading a quote.
+  - id: care
+    name: Installation & care
+    icon: i-tool
+    blurb: Installation day, cleaning, warranties, ageing and safety.
+
+paths:
+  - eyebrow: For homeowners
+    title: Going solar at home
+    blurb: Seven short reads, from first principles to a free site assessment.
+    steps: [how-solar-panels-work, how-to-size-a-solar-system, "guide:on-grid-vs-hybrid", net-metering, "guide:pm-surya-ghar", reading-a-solar-quotation, "guide:contact"]
+  - eyebrow: For businesses
+    title: Solar for your business
+    blurb: How commercial and industrial buyers evaluate rooftop solar.
+    steps: [commercial-rooftop-solar, how-much-power-does-solar-produce, kerala-solar-rules-2025, capex-opex-and-resco-models, green-energy-open-access, solar-cost-and-payback, "guide:contact"]
+  - eyebrow: For the curious
+    title: How solar really works
+    blurb: The science and engineering behind the panels on your roof.
+    steps: [history-of-solar-power, how-solar-panels-work, sunlight-and-peak-sun-hours, solar-panel-types, solar-inverters, degradation-and-warranties]
+
+# "Popular" chips under the hub search box and on the home page: [link target, label]
+popular:
+  - [net-metering, Net metering]
+  - ["guide:pm-surya-ghar", PM Surya Ghar subsidy]
+  - [solar-batteries, Batteries]
+  - [solar-panel-types, TOPCon vs PERC]
+  - [how-to-size-a-solar-system, "What size do I need?"]
+  - [commercial-rooftop-solar, Solar for business]
