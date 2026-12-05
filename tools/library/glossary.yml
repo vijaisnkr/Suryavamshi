@@ -1,0 +1,392 @@
+# Solar glossary. Each entry: term, def (one or two sentences), optional id, aka (other names), see (a library link target).
+- term: AC (alternating current)
+  id: ac
+  def: Electricity that reverses direction many times a second, 50 times a second (50 Hz) in India. Grid supply and home appliances use AC.
+- term: ACDB
+  id: acdb
+  aka: [AC distribution box]
+  def: The box between the inverter and the building's supply that holds the AC breaker, surge protector and isolator.
+  see: protection-and-wiring
+- term: ALMM
+  id: almm
+  aka: [Approved List of Models and Manufacturers]
+  def: MNRE's approved list of solar module (List-I) and cell (List-II) makers and models. Many projects in India must use listed products.
+  see: dcr-panels-and-almm
+- term: Anti-islanding
+  id: anti-islanding
+  def: A safety feature that makes a grid-connected inverter shut down when grid supply fails, so it never powers lines that workers think are dead.
+  see: solar-safety
+- term: ANERT
+  id: anert
+  def: The Agency for New and Renewable Energy Research and Technology, Kerala's state nodal agency for renewable energy programmes.
+- term: Azimuth
+  id: azimuth
+  def: The compass direction a panel faces. In Kerala, a south-facing azimuth usually gives the most energy.
+  see: roof-orientation-tilt-and-shading
+- term: Balance of system (BOS)
+  id: bos
+  def: Everything in a solar system apart from the panels, such as the inverter, structure, cables, protection and earthing.
+  see: protection-and-wiring
+- term: Banking
+  id: banking
+  def: Storing surplus exported units with the utility as a credit, to be adjusted against later consumption under the metering rules.
+  see: net-metering
+- term: Battery management system (BMS)
+  id: bms
+  def: The electronics inside a lithium battery that monitor and protect each cell and communicate with the inverter.
+  see: solar-batteries
+- term: Bifacial panel
+  id: bifacial
+  def: A panel that collects light on both front and back, gaining extra energy from light reflected off the roof or ground.
+  see: solar-panel-types
+- term: Bypass diode
+  id: bypass-diode
+  def: A component in a panel's junction box that lets current skip a shaded group of cells, limiting the loss and preventing hot spots.
+  see: roof-orientation-tilt-and-shading
+- term: Capacity utilisation factor (CUF)
+  id: cuf
+  def: A plant's actual yearly energy divided by what it would make running at full rated power all year. Rooftop solar in India is typically in the mid-teens of percent.
+  see: how-much-power-does-solar-produce
+- term: CAPEX model
+  id: capex
+  def: Buying a solar system outright, with cash or a loan, so you own it and keep all the savings.
+  see: capex-opex-and-resco-models
+- term: CFA (central financial assistance)
+  id: cfa
+  def: The government term for a subsidy, such as the up to ₹78,000 paid to homes under PM Surya Ghar.
+  see: solar-subsidies-in-india
+- term: Commissioning
+  id: commissioning
+  def: Testing a finished system and officially putting it into service. For grid systems, KSEB issues a commissioning certificate after inspection.
+  see: rooftop-solar-installation-process
+- term: Consumer number
+  id: consumer-number
+  def: The 13-digit number on a KSEB bill that identifies your electricity connection. It is needed for solar applications.
+  see: rooftop-solar-application-process
+- term: Contract demand
+  id: contract-demand
+  def: The maximum demand, in kVA or kW, that a larger consumer has agreed with the utility. It affects tariffs and eligibility for some schemes.
+  see: green-energy-open-access
+- term: DC (direct current)
+  id: dc
+  def: Electricity that flows in one direction. Solar panels and batteries produce DC; an inverter converts it to AC.
+- term: DC/AC ratio
+  id: dc-ac-ratio
+  aka: [inverter loading ratio]
+  def: Panel capacity in kWp divided by inverter AC rating. A ratio slightly above 1 is common.
+  see: solar-inverters
+- term: DCDB
+  id: dcdb
+  aka: [DC distribution box]
+  def: The box between panel strings and the inverter that holds DC fuses, the DC isolator and DC surge protection.
+  see: protection-and-wiring
+- term: DCR (Domestic Content Requirement)
+  id: dcr
+  def: A requirement that solar cells and modules are made in India. DCR panels are needed for the PM Surya Ghar home subsidy.
+  see: dcr-panels-and-almm
+- term: Depth of discharge (DoD)
+  id: dod
+  def: How much of a battery's capacity is used before recharging. Using less of it each day usually means a longer battery life.
+  see: solar-batteries
+- term: DISCOM
+  id: discom
+  aka: [distribution company, distribution licensee]
+  def: The electricity distribution utility that supplies your connection. In most of Kerala, that's KSEB.
+- term: Distribution transformer (DTR)
+  id: dtr
+  def: The local transformer that steps down line voltage for a group of consumers. Kerala limits rooftop solar on each transformer to 90% of its capacity.
+  see: "guide:kseb-feasibility"
+- term: Earth pit
+  id: earth-pit
+  def: An electrode buried in the ground, usually with a chamber for testing, that gives faults and surges a safe path to earth.
+  see: earthing-and-lightning-protection
+- term: Efficiency (panel)
+  id: efficiency
+  def: The share of sunlight hitting a panel that comes out as electricity. Mainstream panels are roughly 20% to 23% efficient.
+  see: solar-panel-types
+- term: Elevated structure
+  id: elevated-structure
+  def: A mounting structure that raises panels well above the roof, keeping the terrace usable and lifting panels clear of parapet shade.
+  see: mounting-structures
+- term: Export
+  id: export
+  def: Solar units sent from your building to the grid, recorded by the net meter.
+  see: net-metering
+- term: Export limitation
+  id: export-limitation
+  aka: [zero export]
+  def: An inverter setting that limits or blocks power flowing to the grid, used where export is not allowed or not wanted.
+- term: Feasibility
+  id: feasibility
+  def: KSEB's technical check that your connection and local transformer can take a proposed rooftop system.
+  see: "guide:kseb-feasibility"
+- term: Generation meter
+  id: generation-meter
+  def: A meter on the inverter output that records the total energy your solar system produces.
+  see: net-meter-and-monitoring
+- term: Grid support charge
+  id: grid-support-charge
+  def: A charge for using the grid to balance a prosumer's solar. In Kerala it doesn't apply to systems up to 10 kW.
+  see: kerala-solar-rules-2025
+- term: Gross metering
+  id: gross-metering
+  def: An arrangement where all the energy a system generates is sold to the utility at an agreed tariff.
+  see: net-metering
+- term: Group net metering
+  id: gnm
+  def: An arrangement where surplus from one of a consumer's connections offsets consumption at their other connections served by the same utility.
+  see: net-metering
+- term: Half-cut cells
+  id: half-cut
+  def: Solar cells cut in two to lower resistive losses and improve shade tolerance. A 144 half-cell panel is a 72-cell design.
+  see: solar-panel-types
+- term: Heterojunction (HJT)
+  id: hjt
+  def: A high-efficiency cell that combines crystalline silicon with thin amorphous silicon layers, known for good performance in heat.
+  see: solar-panel-types
+- term: Hot spot
+  id: hot-spot
+  def: A cell that overheats because it is shaded, cracked or faulty, forcing it to absorb power instead of producing it. It can damage the panel.
+- term: Hybrid inverter
+  id: hybrid-inverter
+  def: An inverter that manages panels, a battery and the grid together, and can supply backup power in an outage.
+  see: hybrid-solar-system
+- term: Import
+  id: import
+  def: Units drawn from the grid into your building, recorded by the net meter.
+  see: net-meter-and-monitoring
+- term: Insulation resistance test
+  id: ir-test
+  aka: [megger test]
+  def: A test at commissioning or maintenance that checks cable insulation is sound and no current is leaking to earth.
+  see: rooftop-solar-installation-process
+- term: Inverter
+  id: inverter
+  def: The device that turns the panels' DC power into AC for your home and the grid, and controls and protects the system.
+  see: solar-inverters
+- term: Irradiance
+  id: irradiance
+  def: The power of sunlight falling on a surface, in watts per square metre. Full midday sun is about 1,000 W/m².
+  see: sunlight-and-peak-sun-hours
+- term: Isolator
+  id: isolator
+  def: A switch that safely disconnects part of the system, such as the panels from the inverter, for maintenance.
+  see: protection-and-wiring
+- term: KSEB
+  id: kseb
+  def: Kerala State Electricity Board Ltd, the main electricity utility in Kerala, which approves and meters rooftop solar connections.
+- term: KSERC
+  id: kserc
+  def: The Kerala State Electricity Regulatory Commission, which sets tariffs and the rules for rooftop solar and net metering in Kerala.
+  see: kerala-solar-rules-2025
+- term: kVA
+  id: kva
+  def: Kilovolt-ampere, a measure of apparent power. It is used for transformers, contract demand and some inverters.
+  see: kw-vs-kwh
+- term: kW (kilowatt)
+  id: kw
+  def: A unit of power, the rate of energy flow, equal to 1,000 watts.
+  see: kw-vs-kwh
+- term: kWh (kilowatt-hour)
+  id: kwh
+  aka: [unit]
+  def: A unit of energy. One kWh is one "unit" on your electricity bill.
+  see: kw-vs-kwh
+- term: kWp (kilowatt-peak)
+  id: kwp
+  def: The rated DC power of solar panels under standard test conditions. It is used to state system size.
+  see: kw-vs-kwh
+- term: LCOE (levelised cost of energy)
+  id: lcoe
+  def: The lifetime cost of a system divided by the units it produces over its life, giving a cost per unit to compare with the grid tariff.
+  see: solar-cost-and-payback
+- term: LFP (lithium iron phosphate)
+  id: lfp
+  aka: [LiFePO4]
+  def: A lithium battery chemistry valued for safety and long cycle life, now common in solar storage.
+  see: solar-batteries
+- term: Lightning arrester
+  id: lightning-arrester
+  aka: [air terminal]
+  def: A rod above the array connected to its own earth pit, giving lightning a safe path to ground.
+  see: earthing-and-lightning-protection
+- term: LID (light-induced degradation)
+  id: lid
+  def: A small loss of panel output in the first months of exposure to sunlight, more noticeable in some p-type cells.
+  see: degradation-and-warranties
+- term: MC4 connector
+  id: mc4
+  def: The standard weatherproof plug and socket used to join solar panels and string cables. Both halves should be the same make and type.
+  see: protection-and-wiring
+- term: MCB
+  id: mcb
+  aka: [miniature circuit breaker]
+  def: An automatic switch that trips on overload or short circuit. It is used in the ACDB and home distribution boards.
+  see: protection-and-wiring
+- term: Microinverter
+  id: microinverter
+  def: A small inverter fitted to each panel, so every panel works independently. Useful on shaded or complex roofs.
+  see: solar-inverters
+- term: MNRE
+  id: mnre
+  def: The Ministry of New and Renewable Energy, the Government of India ministry responsible for solar schemes such as PM Surya Ghar and the ALMM.
+- term: Monocrystalline
+  id: monocrystalline
+  def: Silicon cut from a single crystal. It gives higher efficiency and a uniform dark look, and is the standard for rooftop panels today.
+  see: solar-panel-types
+- term: MPPT (maximum power point tracking)
+  id: mppt
+  def: The inverter function that keeps adjusting the panels' operating voltage to draw the maximum power as light and temperature change.
+  see: solar-inverters
+- term: Net billing
+  id: net-billing
+  def: An arrangement where exported units are credited at a set rate and imported units are billed at the normal tariff, separately.
+  see: net-metering
+- term: Net meter
+  id: net-meter
+  aka: [bi-directional meter]
+  def: A meter that records units imported from and exported to the grid. It is installed by KSEB for grid-connected solar.
+  see: net-meter-and-monitoring
+- term: Net metering
+  id: net-metering
+  def: An arrangement where exported solar units are set off against imported units, so you pay for the net difference.
+  see: net-metering
+- term: NOCT
+  id: noct
+  aka: [NMOT]
+  def: "Nominal operating cell temperature, a panel rating under conditions closer to real life than STC: lower sunlight and some wind."
+- term: N-type / P-type
+  id: n-type
+  def: The two kinds of doped silicon wafer. TOPCon and HJT cells usually use n-type wafers, while PERC has mostly used p-type.
+  see: solar-panel-types
+- term: Off-grid system
+  id: off-grid
+  def: A solar system with batteries and no connection to the electricity grid.
+  see: off-grid-solar-system
+- term: On-grid system
+  id: on-grid
+  aka: [grid-tied]
+  def: A solar system connected to the grid without a battery. It gives the lowest cost but no backup in a power cut.
+  see: on-grid-solar-system
+- term: Open access
+  id: open-access
+  def: Using the grid to buy power from a generator of your choice. Green energy open access is available to consumers of 100 kW and above.
+  see: green-energy-open-access
+- term: Optimiser
+  id: optimiser
+  aka: [power optimiser]
+  def: A DC device on each panel that tracks that panel's maximum power and reduces losses from shade or mismatch.
+  see: solar-inverters
+- term: Peak sun hours
+  id: psh
+  def: A day's total sunlight expressed as hours of full-strength sun at 1,000 W/m². One peak sun hour = 1 kWh/m².
+  see: sunlight-and-peak-sun-hours
+- term: PERC
+  id: perc
+  def: Passivated Emitter and Rear Cell, a cell design with a reflective rear layer that was the mainstream technology for several years.
+  see: solar-panel-types
+- term: Performance ratio (PR)
+  id: pr
+  def: The share of the ideal solar energy that actually reaches your meter after all losses. It is typically about 75% to 85% for good systems.
+  see: how-much-power-does-solar-produce
+- term: PID (potential-induced degradation)
+  id: pid
+  def: Power loss caused by voltage stress between cells and the panel frame. Modern panels are tested to resist it.
+  see: degradation-and-warranties
+- term: PM-KUSUM
+  id: pm-kusum
+  def: A central scheme supporting solar pumps and solar power for farmers.
+  see: solar-subsidies-in-india
+- term: PM Surya Ghar
+  id: pm-surya-ghar
+  aka: [PM Surya Ghar Muft Bijli Yojana]
+  def: The central scheme launched in 2024 that gives homes a subsidy of up to ₹78,000 for rooftop solar.
+  see: "guide:pm-surya-ghar"
+- term: Polycrystalline
+  id: polycrystalline
+  def: Silicon cast from many crystals, with a blue, speckled look. It is less efficient than monocrystalline and now largely phased out for rooftops.
+  see: solar-panel-types
+- term: PPA (power purchase agreement)
+  id: ppa
+  def: A long-term contract to buy electricity from a solar plant at an agreed price per unit.
+  see: capex-opex-and-resco-models
+- term: Prosumer
+  id: prosumer
+  def: A consumer who also produces electricity, for example from rooftop solar, and exchanges it with the grid.
+  see: net-metering
+- term: reCap portal
+  id: recap
+  def: KSEB's online tool showing how much rooftop solar capacity is used and available on each distribution transformer.
+  see: "guide:kseb-feasibility"
+- term: RESCO
+  id: resco
+  aka: [OPEX model]
+  def: A renewable energy service company that owns a solar plant on your roof and sells you the power under a PPA.
+  see: capex-opex-and-resco-models
+- term: RWA / GHS
+  id: rwa
+  aka: [Residents' Welfare Association, Group Housing Society]
+  def: Housing associations that can get ₹18,000 per kW under PM Surya Ghar for solar on common facilities.
+  see: solar-for-apartments-and-housing-societies
+- term: Sanctioned load
+  id: sanctioned-load
+  def: The connected load the utility has approved for your connection, in kW. It can limit the size of solar you may connect.
+  see: single-phase-vs-three-phase-solar
+- term: Settlement period
+  id: settlement-period
+  def: The period at the end of which banked surplus units under net metering are settled, usually paid at a rate set by the regulator.
+  see: net-metering
+- term: Shadow analysis
+  id: shadow-analysis
+  def: A study of how shade from nearby objects falls on a roof through the day and the year, used to place panels.
+  see: roof-orientation-tilt-and-shading
+- term: Specific yield
+  id: specific-yield
+  def: Energy produced per kWp of panels per year, in kWh/kWp, a simple way to compare system performance.
+  see: how-much-power-does-solar-produce
+- term: SPD (surge protective device)
+  id: spd
+  def: A device that diverts voltage surges, for example from lightning, safely to earth to protect equipment.
+  see: protection-and-wiring
+- term: STC (standard test conditions)
+  id: stc
+  def: The lab conditions used to rate panels, which are 1,000 W/m² of light, 25 °C cell temperature and a set light spectrum (AM1.5).
+  see: kw-vs-kwh
+- term: String
+  id: string
+  def: A group of panels wired in series so their voltages add up, connected to one inverter input.
+  see: how-solar-panels-work
+- term: Temperature coefficient
+  id: temperature-coefficient
+  def: How much a panel's power drops for each degree Celsius above 25 °C, often around −0.3% to −0.4% per °C. Lower is better in hot climates.
+  see: solar-panel-types
+- term: Tilt angle
+  id: tilt
+  def: The angle between a panel and the horizontal. Flat roofs in Kerala typically use about 10° to 12°.
+  see: roof-orientation-tilt-and-shading
+- term: Time of Day (ToD) tariff
+  id: tod
+  def: A tariff where the price of electricity depends on the time it is used, for example higher in the evening peak.
+  see: net-metering
+- term: TOPCon
+  id: topcon
+  def: Tunnel Oxide Passivated Contact, an n-type cell design with higher efficiency and lower degradation than PERC, now mainstream.
+  see: solar-panel-types
+- term: Virtual net metering
+  id: vnm
+  def: An arrangement where energy from one shared solar system is credited across several consumers' bills, such as flats in a building.
+  see: solar-for-apartments-and-housing-societies
+- term: PV module
+  id: pv-module
+  aka: [solar panel, module]
+  def: A solar panel, a sealed unit of solar cells behind glass with a frame and junction box. PV stands for photovoltaic.
+  see: how-solar-panels-work
+- term: Solar cell
+  id: solar-cell
+  aka: [PV cell]
+  def: The basic unit that turns light into electricity, usually a thin slice of treated silicon producing about half a volt.
+  see: how-solar-panels-work
+- term: Photovoltaic effect
+  id: photovoltaic-effect
+  def: The generation of an electric current in a material when light falls on it. It is the principle behind every solar panel.
+  see: how-solar-panels-work

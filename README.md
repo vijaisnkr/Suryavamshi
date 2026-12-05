@@ -26,6 +26,11 @@ A modern, high-performance, responsive web application for **Suryavamshi Solar P
   - Direct telephone, WhatsApp, and email integration.
   - Interactive site visit assessment enquiry form.
 
+- **Solar Library** (`/library/`):
+  - A Wikipedia-style encyclopedia of residential and commercial solar: 34 articles, an A–Z glossary, instant search, hover previews of linked terms, reading paths and topic portals.
+  - Articles are written in Markdown in `tools/library/articles/`, the glossary in `tools/library/glossary.yml`, and hub settings in `tools/library/library.yml`.
+  - After editing, run `python3 tools/library/build.py` (needs `pip install markdown pyyaml`) and commit the regenerated `library/` folder and `index.html`. The build reuses the header and footer of `on-grid-vs-hybrid-solar-kerala.html` and stops with an error if any `[[link]]` points to a page that does not exist.
+
 ---
 
 ## 🛠️ Technology Stack

@@ -23,6 +23,16 @@
 - [Solar panels in Kerala's monsoon](https://suryavamshi.com/solar-panels-monsoon-kerala.html)
 - [Equipment and warranty](https://suryavamshi.com/equipment.html)
 
+## Solar Library (encyclopedia)
+- [Solar Library](https://suryavamshi.com/library/): free encyclopedia of rooftop solar for homes and businesses in India and Kerala, with search
+- [Solar glossary A to Z](https://suryavamshi.com/library/glossary.html): plain-English definitions of solar terms
+- [Net metering, net billing and gross metering](https://suryavamshi.com/library/net-metering.html)
+- [Kerala's rooftop solar rules (KSERC 2025)](https://suryavamshi.com/library/kerala-solar-rules-2025.html)
+- [How to size a rooftop solar system](https://suryavamshi.com/library/how-to-size-a-solar-system.html)
+- [Types of solar panels](https://suryavamshi.com/library/solar-panel-types.html)
+- [Commercial and industrial rooftop solar](https://suryavamshi.com/library/commercial-rooftop-solar.html)
+- [Solar cost, savings and payback](https://suryavamshi.com/library/solar-cost-and-payback.html)
+
 ## Service areas
 - [Cherthala](https://suryavamshi.com/solar-panel-installation-cherthala.html)
 - [Alappuzha](https://suryavamshi.com/solar-panel-installation-alappuzha.html)
