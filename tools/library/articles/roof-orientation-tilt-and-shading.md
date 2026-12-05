@@ -1,6 +1,17 @@
 ---
 title: Roof orientation, tilt and shading
 summary: Which way panels face, how steeply they are tilted and whether anything shades them can change output more than the choice of panel brand.
+seo_title: "Best Solar Panel Direction and Tilt in Kerala | Suryavamshi"
+description: "In Kerala, solar panels work best facing south at about 10° to 12° tilt. How orientation, tilt angle and shade affect output, and how to reduce shading losses."
+question: "Which direction should solar panels face in Kerala?"
+answer: "In Kerala, solar panels produce the most when they face south, tilted at about 10° to 12° on flat roofs. Because Kerala is close to the equator, east- or west-facing panels at a low tilt lose only a modest share of output. Avoiding shade matters more than the exact angle."
+faq:
+  - q: "What is the best tilt angle for solar panels in Kerala?"
+    a: "About 10° to 12° facing south on flat roofs. It captures nearly all the annual sunlight and lets rain wash dust off."
+  - q: "How much does shade affect solar panels?"
+    a: "A lot. Because cells and panels are wired in series, shade on part of one panel can reduce the output of the whole string."
+  - q: "Can solar panels face east or west?"
+    a: "Yes. At low tilt in Kerala the loss compared with south is modest, so east–west layouts are reasonable where the roof requires them."
 category: design
 order: 5
 audience: homes and businesses

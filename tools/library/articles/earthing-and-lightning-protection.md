@@ -1,6 +1,17 @@
 ---
 title: Earthing and lightning protection
 summary: Proper earthing protects people from electric shock and equipment from faults, while a lightning arrester and surge protection guard against Kerala's frequent thunderstorms.
+seo_title: "Solar Earthing and Lightning Protection Guide | Suryavamshi"
+description: "Why rooftop solar needs proper earthing, separate earth pits, a lightning arrester and surge protection, and what earth resistance installers aim for."
+question: "Why is earthing important for solar panels?"
+answer: "Earthing connects the panel frames, structure, inverter and distribution boxes to the ground so that faults and surges flow safely to earth instead of through people or equipment. A typical home system uses separate earth pits for the DC side, the AC side and the lightning arrester, and installers commonly aim for earth resistance below about 5 ohms."
+faq:
+  - q: "How many earth pits does a home solar system need?"
+    a: "Commonly three: one for the DC side, one for the AC side and one for the lightning arrester."
+  - q: "Do solar panels attract lightning?"
+    a: "Panels do not attract lightning in themselves, but an array on the highest point of a building is exposed, so a lightning arrester and surge protection are recommended, especially in Kerala's thunderstorm seasons."
+  - q: "How often should solar earthing be tested?"
+    a: "Earth resistance is measured at commissioning and is worth rechecking every year or two."
 category: equipment
 order: 7
 audience: homes and businesses

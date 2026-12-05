@@ -1,6 +1,17 @@
 ---
 title: How solar panels work
 summary: Solar panels turn sunlight directly into electricity using the photovoltaic effect in thin slices of silicon. No moving parts, no fuel, and no noise.
+seo_title: "How Do Solar Panels Work? Explained Simply | Suryavamshi"
+description: "Solar panels turn sunlight into electricity through the photovoltaic effect in silicon cells. How cells, panels, strings and inverters work together."
+question: "How do solar panels work?"
+answer: "Solar panels work through the photovoltaic effect. Light knocks electrons loose in treated silicon cells, and an electric field inside each cell pushes them into a current. The panels produce direct current (DC), which an inverter converts into the 230 V alternating current (AC) your home and the KSEB grid use."
+faq:
+  - q: "Do solar panels work on cloudy days?"
+    a: "Yes. Panels use daylight, not heat, so they keep producing under cloud, but at lower output. On heavy-overcast monsoon days a good panel still produces roughly 25% to 40% of its rated output."
+  - q: "Do solar panels work at night?"
+    a: "No. Panels need light to produce electricity. At night a grid-connected home draws power from KSEB, or from a battery in a hybrid system."
+  - q: "How efficient are solar panels today?"
+    a: "Mainstream panels sold in India today are roughly 20% to 23% efficient. Higher efficiency mainly means you need less roof area for the same power."
 category: basics
 order: 1
 featured: true

@@ -350,3 +350,18 @@ html[data-sv-text="large"] .lib-layout, html[data-sv-text="larger"] .lib-layout 
 }
 .g-item[hidden], .g-letter[hidden], .lib-results-sec[hidden] { display: none !important; }
 @media (max-width: 720px) { .lib-hero-sm .lib-hero-sun { display: none; } }
+
+/* ---------- Answer-first blocks (quick answer, FAQ) ---------- */
+.lib-answer { margin: 0 0 2em; padding: 20px 22px; border-radius: var(--r); background: linear-gradient(135deg, color-mix(in srgb, var(--sun) 12%, var(--surface)), var(--surface) 70%); border: 1px solid color-mix(in srgb, var(--sun) 35%, var(--line)); }
+.lib-answer .eyebrow { margin-bottom: 6px; }
+.lib-prose .lib-answer h2 { margin: 0 0 .45em; padding: 0; border: 0; font-size: clamp(1.25rem, 2vw, 1.5rem); scroll-margin-top: 96px; }
+.lib-prose .lib-answer p { margin: 0; font-size: 1.08rem; color: var(--fg); }
+.lib-faq-item { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.lib-faq-item:last-child { border-bottom: 0; }
+.lib-prose .lib-faq-item h3 { margin: 0 0 .35em; font-size: 1.1rem; }
+.lib-prose .lib-faq-item p { margin: 0; }
+.lib-src-list { font-size: .94rem; }
+.lib-related .lib-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.lib-related-more { margin: 18px 0 0; color: var(--fg-muted); }
+.lib-related-more a { color: var(--accent-ink); font-weight: 600; }
+.lib-glo-teaser .btn + .btn { margin-left: 10px; }

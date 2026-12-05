@@ -1,6 +1,17 @@
 ---
 title: Single-phase vs three-phase solar
 summary: Your electricity connection type decides which inverter you need and can limit how large a system you can connect. Larger home systems and most businesses use three-phase.
+seo_title: "Single-Phase vs Three-Phase Solar Inverter | Suryavamshi"
+description: "Your connection type decides the inverter and can limit system size. When homes need three-phase solar, and what to check with KSEB before you buy."
+question: "Do I need a single-phase or three-phase solar inverter?"
+answer: "Match the inverter to your electricity connection. A single-phase connection (230 V) needs a single-phase inverter, and a three-phase connection (415 V between phases) normally uses a three-phase inverter that feeds all phases equally. Larger home systems and most businesses use three-phase. KSEB rules and your sanctioned load can limit system size."
+faq:
+  - q: "How do I know if my home has single-phase or three-phase supply?"
+    a: "Your KSEB bill and meter show the connection type. Three-phase connections have three live wires and a neutral."
+  - q: "Can I install a large solar system on single-phase supply?"
+    a: "There are limits set by KSEB and KSERC rules and your sanctioned load. Larger systems are generally connected on three-phase supply."
+  - q: "Do I need to upgrade to three-phase for solar?"
+    a: "Possibly, if you want a system larger than your connection allows. Upgrading needs an application to KSEB and fees."
 category: design
 order: 6
 audience: homes and businesses

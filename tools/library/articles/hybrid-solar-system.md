@@ -1,6 +1,17 @@
 ---
 title: Hybrid solar system
 summary: A hybrid system is connected to the grid and also has a battery. It saves money like an on-grid system and keeps selected loads running during power cuts.
+seo_title: "Hybrid Solar System with Battery Backup | Suryavamshi"
+description: "A hybrid solar system uses the grid and a battery, cutting bills and keeping essential loads running in power cuts. How it works, sizing and costs."
+question: "What is a hybrid solar system?"
+answer: "A hybrid solar system is connected to the electricity grid and also has a battery. A hybrid inverter manages panels, battery and grid together, so the system saves money through net metering like an on-grid system, and keeps selected essential loads running from the battery during a power cut."
+faq:
+  - q: "Is the battery in a hybrid system subsidised?"
+    a: "No. Under PM Surya Ghar the subsidy is linked to panel capacity. The battery is not subsidised."
+  - q: "Can a hybrid system run my whole house in a power cut?"
+    a: "It can, but that needs a large battery and inverter. Most homes back up only essential loads such as lights, fans, the fridge, Wi-Fi and a pump."
+  - q: "Should I choose hybrid or on-grid?"
+    a: "Choose hybrid if power cuts are frequent or long, or you run critical loads. Choose on-grid if supply is reliable and lowest cost and fastest payback matter most."
 category: design
 order: 2
 audience: homes and businesses

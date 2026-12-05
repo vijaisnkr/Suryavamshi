@@ -1,6 +1,17 @@
 ---
 title: Solar safety
 summary: A properly designed and installed solar system is safe. Knowing a few basics, about DC voltage, isolation, fire and roof work, keeps it that way for you, your family and anyone working on the roof.
+seo_title: "Is Rooftop Solar Safe? DC, Fire & Grid Safety | Suryavamshi"
+description: "Rooftop solar is safe when built to standard. Why panels stay live in daylight, how anti-islanding protects line workers, and fire and roof safety tips."
+question: "Is rooftop solar safe?"
+answer: "Yes, when it is designed and installed to standard. The key facts are that panels stay live whenever light falls on them, even with the inverter off, and that on-grid inverters shut down in a power cut to protect line workers. DC-rated protection, quality connectors, proper earthing and trained technicians keep a system safe."
+faq:
+  - q: "Are solar panels live when the inverter is off?"
+    a: "Yes. Panels produce voltage whenever light falls on them, so DC cables on the roof can be live in daylight."
+  - q: "Can rooftop solar cause a fire?"
+    a: "The risk is low with quality, correctly installed parts. Most problems trace back to poor connectors, undersized cables or poor workmanship."
+  - q: "What is anti-islanding?"
+    a: "A safety feature that makes grid-connected inverters shut down when the grid fails, so they never power lines that workers think are dead."
 category: care
 order: 4
 audience: homes and businesses

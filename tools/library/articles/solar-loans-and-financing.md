@@ -1,6 +1,17 @@
 ---
 title: Solar loans and financing
 summary: Rooftop solar can be financed through bank loans, including collateral-free loans linked to PM Surya Ghar for homes, as well as business loans and third-party ownership.
+seo_title: "Solar Loans in India: PM Surya Ghar Financing | Suryavamshi"
+description: "Finance rooftop solar with collateral-free PM Surya Ghar loans, business loans or RESCO. What to check with your bank and how EMI compares with savings."
+question: "Can I get a loan for rooftop solar in India?"
+answer: "Yes. Under PM Surya Ghar, public sector banks offer collateral-free loans for home rooftop solar, announced at about 7% interest for systems up to 3 kW at launch. Businesses can use term loans or equipment finance, or avoid borrowing with a RESCO model. Terms change, so confirm current rates with your bank."
+faq:
+  - q: "What is the interest rate on PM Surya Ghar solar loans?"
+    a: "At launch the government announced collateral-free loans at about 7% for home systems up to 3 kW. Check current terms with your bank."
+  - q: "Can I use the subsidy to repay my solar loan?"
+    a: "The subsidy is paid to your account after commissioning, and you may choose to use it to prepay the loan."
+  - q: "Is a solar loan worth it?"
+    a: "If the monthly EMI is lower than the expected monthly savings, the system pays for itself from the first month."
 category: finance
 order: 2
 audience: homes and businesses

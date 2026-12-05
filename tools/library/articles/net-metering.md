@@ -1,6 +1,17 @@
 ---
 title: Net metering, net billing and gross metering
 summary: When your panels make more than you use, the surplus goes to the grid. How it is credited depends on the metering arrangement, the most important rule in rooftop solar economics.
+seo_title: "Net Metering in Kerala vs Net Billing & Gross | Suryavamshi"
+description: "How net metering, net billing and gross metering credit your solar exports, and the KSERC 2025 limits for Kerala homes and businesses."
+question: "What is net metering?"
+answer: "Net metering is a billing arrangement in which the solar units you export to the grid are set off against the units you import, and you pay only for the net difference. A bi-directional net meter records both. Surplus is carried forward to later bills, and any remainder at the end of the settlement period is usually paid at a lower, regulated rate."
+faq:
+  - q: "What is the difference between net metering and net billing?"
+    a: "Net metering sets exported units off against imported units. Net billing values them separately: imports at the normal tariff and exports at a set, usually lower, rate."
+  - q: "What is the net metering limit in Kerala?"
+    a: "Under the final KSERC 2025 regulations, net metering is allowed for domestic consumers up to 20 kW, industrial consumers up to 500 kW and apartment common service connections up to 500 kW."
+  - q: "What is gross metering?"
+    a: "Gross metering sells all the energy a system generates to the utility at an agreed tariff, while your own consumption is billed separately."
 category: policy
 order: 1
 featured: true

@@ -1,6 +1,17 @@
 ---
 title: DCR panels and the ALMM list
 summary: India keeps an approved list of solar module and cell makers (ALMM), and some schemes require Domestic Content Requirement (DCR) panels made with Indian cells. Here is what that means for your purchase.
+seo_title: "DCR vs Non-DCR Solar Panels and the ALMM List | Suryavamshi"
+description: "DCR panels use Indian-made cells and modules and are required for the PM Surya Ghar subsidy. What ALMM List-I and List-II mean for your solar purchase."
+question: "What is the difference between DCR and non-DCR solar panels?"
+answer: "DCR (Domestic Content Requirement) panels use solar cells and modules made in India. Non-DCR panels may use imported cells. DCR panels usually cost more but are required for the PM Surya Ghar home subsidy of up to ₹78,000. Businesses without subsidy commonly use non-DCR panels, subject to ALMM rules."
+faq:
+  - q: "Are DCR panels mandatory for the PM Surya Ghar subsidy?"
+    a: "Yes. Any non-DCR panel makes a home system ineligible for the PM Surya Ghar subsidy."
+  - q: "What is ALMM List-II?"
+    a: "ALMM List-II is MNRE's approved list of solar cell manufacturers, effective from 1 June 2026, with exemptions and transition dates notified by MNRE."
+  - q: "How can I check if a panel is DCR?"
+    a: "Ask for the exact panel model and the DCR certificate, and check the manufacturer's ALMM listing. Serial numbers are part of the subsidy paperwork."
 category: equipment
 order: 2
 audience: homes and businesses

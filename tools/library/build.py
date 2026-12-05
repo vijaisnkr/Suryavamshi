@@ -321,7 +321,24 @@ def article_page(a, idx_in_cat, cat_list):
             <dl>{facts}</dl>
           </aside>''' if facts else ""
 
+    faqs = a.get("faq", [])
+    if faqs:
+        toc.append(("faq", "Frequently asked questions"))
     toc_html = "".join(f'<li><a href="#{hid}">{esc(t)}</a></li>' for hid, t in toc)
+    answer_html = (f'''<section class="lib-answer" aria-labelledby="quick-answer">
+          <span class="eyebrow">Quick answer</span>
+          <h2 id="quick-answer">{esc(a["question"])}</h2>
+          <p>{esc(a["answer"])}</p>
+        </section>''') if a.get("answer") else ""
+    faq_html = ""
+    if faqs:
+        items = "".join(f'<div class="lib-faq-item"><h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p></div>' for f in faqs)
+        faq_html = f'''<section class="lib-faq" aria-labelledby="faq">
+          <h2 id="faq">Frequently asked questions</h2>
+          {items}
+        </section>'''
+    reviewer = site_cfg.get("reviewer") or {}
+    reviewed_line = f"Reviewed by {esc(reviewer['name'])}, {esc(reviewer['role'])}, on {fmt_date(REVIEWED)}" if reviewer.get("name") else f"Reviewed {fmt_date(REVIEWED)}"
     toc_block = f'''<nav class="lib-toc" aria-label="Contents">
             <details open><summary><svg class="ic" aria-hidden="true"><use href="#lib-list"/></svg>Contents</summary>
               <ol>{toc_html}</ol>
@@ -367,7 +384,7 @@ def article_page(a, idx_in_cat, cat_list):
         <ul class="lib-meta" aria-label="About this article">
           <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>{mins} min read</li>
           <li><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>For {esc(audience)}</li>
-          <li><svg class="ic" aria-hidden="true"><use href="#i-checkc"/></svg>Reviewed {fmt_date(REVIEWED)}</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-checkc"/></svg>{reviewed_line}</li>
         </ul>
       </div>
     </header>
@@ -379,8 +396,10 @@ def article_page(a, idx_in_cat, cat_list):
       </div>
       {infobox}
       <article class="lib-prose" id="article">
+        {answer_html}
         {body}
-        <aside class="lib-disclaimer">General information, last reviewed {fmt_date(REVIEWED)}. Rules, subsidies and prices change, and every roof is different. Final system capacity may vary based on location, roof orientation, shading, equipment efficiency, roof area and site conditions.</aside>
+        {faq_html}
+        <aside class="lib-disclaimer">General information from the <a href="about.html">Solar Library</a>, written by Suryavamshi Solar Projects LLP and last reviewed {fmt_date(REVIEWED)}. Rules, subsidies and prices change, and every roof is different. Final system capacity may vary based on location, roof orientation, shading, equipment efficiency, roof area and site conditions.</aside>
         {see_html}
         {refs_html}
         {pn}
@@ -410,14 +429,30 @@ def article_page(a, idx_in_cat, cat_list):
     </section>
   </main>'''
 
-    ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Article", "@id": url + "#article", "headline": a["title"], "description": a["summary"],
-         "url": url, "inLanguage": "en-IN", "datePublished": REVIEWED, "dateModified": REVIEWED,
+    person = ({"@type": "Person", "name": reviewer["name"], "jobTitle": reviewer["role"], "worksFor": ORG}
+              if reviewer.get("name") else ORG)
+    graph = [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": a.get("seo_title") or a["title"],
+         "description": a.get("description") or a["summary"], "inLanguage": "en-IN",
+         "isPartOf": {"@id": f"{SITE}/#website"}, "lastReviewed": REVIEWED, "reviewedBy": person,
+         "breadcrumb": {"@id": url + "#breadcrumb"}, "mainEntity": {"@id": url + "#article"},
+         "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".lib-answer h2", ".lib-answer p"]}},
+        {"@type": "Article", "@id": url + "#article", "headline": a["title"], "description": a.get("answer") or a["summary"],
+         "abstract": a["summary"], "url": url, "mainEntityOfPage": {"@id": url + "#webpage"}, "inLanguage": "en-IN",
+         "datePublished": REVIEWED, "dateModified": REVIEWED, "wordCount": words,
          "isPartOf": {"@id": f"{SITE}/library/#collection"}, "publisher": ORG, "author": ORG,
          "image": f"{SITE}/assets/images/og-share.jpg", "articleSection": cat["name"],
+         "keywords": ", ".join([a["title"]] + a.get("aliases", [])),
+         "about": {"@type": "Thing", "name": a["title"]},
+         "audience": {"@type": "Audience", "audienceType": audience, "geographicArea": {"@type": "State", "name": "Kerala, India"}},
          **({"citation": [{"@type": "CreativeWork", "name": r["title"], "url": r["url"]} for r in refs]} if refs else {})},
-        crumbs_ld([("Home", f"{SITE}/"), ("Solar Library", f"{SITE}/library/"), (a["title"], url)]),
-    ]}
+        {**crumbs_ld([("Home", f"{SITE}/"), ("Solar Library", f"{SITE}/library/"), (cat["name"], f"{SITE}/library/#{cat['id']}"), (a["title"], url)]), "@id": url + "#breadcrumb"},
+    ]
+    qas = ([{"q": a["question"], "a": a["answer"]}] if a.get("answer") else []) + faqs
+    if qas:
+        graph.append({"@type": "FAQPage", "@id": url + "#faq", "url": url, "isPartOf": {"@id": url + "#webpage"},
+                      "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in qas]})
+    ld = {"@context": "https://schema.org", "@graph": graph}
     title = a.get("seo_title") or f"{a['title']} | Solar Library | Suryavamshi"
     page(path, title, a.get("description") or a["summary"], ld, main)
 
@@ -535,6 +570,7 @@ def hub_page(by_cat, idx):
         <div class="section-head"><span class="eyebrow">A to Z</span><h2>Solar glossary.</h2><p class="lib-sub">{len(glossary)} terms you will meet in a quote, a KSEB form or an inverter app, each explained in a sentence or two.</p></div>
         <nav class="lib-az" aria-label="Glossary letters">{"".join(f'<a href="glossary.html#letter-{l}">{l}</a>' for l in letters)}</nav>
         <a class="btn btn-sun" href="glossary.html">Open the glossary<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="about.html">How the library is written</a>
       </div>
     </section>
 
@@ -557,6 +593,9 @@ def hub_page(by_cat, idx):
          "isPartOf": {"@id": f"{SITE}/#website"}, "publisher": ORG,
          "hasPart": [{"@type": "Article", "headline": a["title"], "url": f"{SITE}/library/{a['slug']}.html"} for a in articles]},
         crumbs_ld([("Home", f"{SITE}/"), ("Solar Library", f"{SITE}/library/")]),
+        {"@type": "ItemList", "name": "Solar Library articles", "numberOfItems": len(articles),
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/library/{x['slug']}.html", "name": x["title"]}
+                             for i, x in enumerate(x for c in site_cfg["categories"] for x in by_cat.get(c["id"], []))]},
         {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/",
          "potentialAction": {"@type": "SearchAction", "target": f"{SITE}/library/?q={{search_term_string}}", "query-input": "required name=search_term_string"}},
     ]}
@@ -619,6 +658,147 @@ def glossary_page():
 
 
 # ---------------------------------------------------------------------------
+# Related-article links on the existing guide pages (SEO internal linking)
+# ---------------------------------------------------------------------------
+def guide_links():
+    for file, slugs in (site_cfg.get("guide_links") or {}).items():
+        path = ROOT / file
+        s = path.read_text(encoding="utf-8")
+        cards = []
+        for t in slugs:
+            href, title, prev, kind = resolve(t, "library/")
+            cards.append(f'<a class="card lib-card" href="{esc(href)}"><span class="lc-k">{esc(kind)}</span><strong>{esc(title)}</strong><span>{esc(prev)}</span></a>')
+        block = ("<!-- SOLAR LIBRARY LINKS:START (generated by tools/library/build.py) -->\n"
+                 '    <section class="section lib-related" aria-labelledby="lib-related-h">\n'
+                 '      <div class="wrap">\n'
+                 '        <div class="section-head"><span class="eyebrow">From the Solar Library</span><h2 id="lib-related-h">Learn more about <span class="serif">solar.</span></h2></div>\n'
+                 f'        <div class="lib-cards">{"".join(cards)}</div>\n'
+                 f'        <p class="lib-related-more"><a href="library/">Browse all {len(articles)} articles</a> · <a href="library/glossary.html">Solar glossary A to Z</a></p>\n'
+                 "      </div>\n    </section>\n    <!-- SOLAR LIBRARY LINKS:END -->")
+        if "SOLAR LIBRARY LINKS:START" in s:
+            s = re.sub(r"<!-- SOLAR LIBRARY LINKS:START.*?<!-- SOLAR LIBRARY LINKS:END -->", lambda m: block, s, flags=re.S)
+        else:
+            if s.count("</main>") != 1:
+                die(f"{file}: expected one </main>")
+            s = s.replace("  </main>", "    " + block + "\n  </main>", 1)
+        if "css/library.css" not in s:
+            s = re.sub(r'(<link rel="stylesheet" href="css/daylight.css[^"]*">)', r'\1\n  <link rel="stylesheet" href="css/library.css?v=' + CSS_VER + '">', s, count=1)
+            if "css/library.css" not in s:
+                die(f"{file}: could not add library.css")
+        path.write_text(s, encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
+# About / editorial policy page (trust signals for search engines and AI)
+# ---------------------------------------------------------------------------
+def about_page():
+    reviewer = site_cfg.get("reviewer") or {}
+    rev = (f"<p>Articles are reviewed by <strong>{esc(reviewer['name'])}</strong>, {esc(reviewer['role'])} at Suryavamshi Solar Projects LLP.</p>"
+           if reviewer.get("name") else "")
+    srcs = sorted({(r["title"], r["url"]) for a in articles for r in a.get("sources", [])})
+    src_html = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t, u in srcs)
+    main = f"""<main class="lib lib-article lib-about" data-lib-base="">
+    {SPRITE}
+    <header class="lib-hero lib-hero-sm">
+      <div class="lib-hero-sun" aria-hidden="true"></div>
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><a href="./">Solar Library</a><span aria-hidden="true">/</span><span aria-current="page">About</span></nav>
+        <h1>About the <span class="sun">Solar Library.</span></h1>
+        <p class="lede">Who writes the library, where its facts come from, and how it is kept up to date.</p>
+      </div>
+    </header>
+    <div class="wrap lib-glo">
+      <article class="lib-prose">
+        <section class="lib-answer"><span class="eyebrow">In short</span><h2 id="what">What is the Solar Library?</h2><p>The Solar Library is a free, plain-English encyclopedia of rooftop solar for homes and businesses in India, with a focus on Kerala. It is written and maintained by Suryavamshi Solar Projects LLP, a rooftop solar installer in Cherthala, Kerala. It has {len(articles)} articles and a glossary of {len(glossary)} terms.</p></section>
+        <h2 id="who">Who writes it</h2>
+        <p>The library is published by <strong>Suryavamshi Solar Projects LLP</strong>, Door No. 414, Chithira, Muttathiparamb P.O, Cherthala, Kerala 688527. We design and install rooftop solar systems and handle KSEB feasibility, net metering and PM Surya Ghar paperwork for our customers, so the articles draw on that day-to-day work.</p>
+        {rev}
+        <h2 id="how">How articles are written</h2>
+        <ul>
+          <li><strong>Plain language first.</strong> Each article opens with a short, direct answer, then explains the detail.</li>
+          <li><strong>Sources for rules and numbers.</strong> Government schemes, regulations and policy figures are checked against official or published sources such as MNRE, PIB, KSERC and KSEB, and the sources are listed at the end of each article.</li>
+          <li><strong>Our own figures are labelled.</strong> Where we quote prices, generation or warranty terms from our own proposals, the article says so. They are indicative, not guaranteed.</li>
+          <li><strong>No promises we can't keep.</strong> We avoid guaranteed-savings and zero-bill claims. Final system capacity and savings depend on location, roof orientation, shading, equipment efficiency, roof area and site conditions.</li>
+        </ul>
+        <h2 id="updates">How it is kept up to date</h2>
+        <p>Every article shows the date it was last reviewed. The whole library was last reviewed on <strong>{fmt_date(REVIEWED)}</strong>. Solar rules, subsidies and prices in India change often, so we review the library when KSERC, KSEB or MNRE issue new rules.</p>
+        <h2 id="corrections">Corrections and questions</h2>
+        <p>If you spot an error or something out of date, please tell us at <a href="mailto:suryavamshisolarprojects@gmail.com">suryavamshisolarprojects@gmail.com</a> or call <a href="tel:+919061626868">+91 9061626868</a>. For advice on your own home or business, <a href="../contact.html">request a free site assessment</a>.</p>
+        <h2 id="reuse">Quoting the library</h2>
+        <p>You are welcome to quote short passages and link to articles. Please credit the Suryavamshi Solar Library with a link to the article.</p>
+        <h2 id="sources-used">Sources used across the library</h2>
+        <ul class="lib-src-list">{src_html}</ul>
+      </article>
+    </div>
+  </main>"""
+    url = f"{SITE}/library/about.html"
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "AboutPage", "@id": url + "#webpage", "url": url, "name": "About the Solar Library", "inLanguage": "en-IN",
+         "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/library/#collection"}, "publisher": ORG, "lastReviewed": REVIEWED},
+        crumbs_ld([("Home", f"{SITE}/"), ("Solar Library", f"{SITE}/library/"), ("About", url)]),
+    ]}
+    page("library/about.html", "About the Solar Library: Sources & Review | Suryavamshi",
+         "Who writes the Suryavamshi Solar Library, where its facts come from, how articles are reviewed and kept up to date, and how to report a correction.", ld, main)
+
+
+# ---------------------------------------------------------------------------
+# llms.txt section and llms-full.txt (plain-text copies for AI assistants)
+# ---------------------------------------------------------------------------
+def plain_links(text):
+    def rep(m):
+        href, title, _, _ = resolve(m.group(1), "library/")
+        label = m.group(2) or title
+        return f"[{label}]({SITE}/{href})"
+    return LINK_RE.sub(rep, text)
+
+
+def llms_files(by_cat):
+    lines = ["## Solar Library (encyclopedia of rooftop solar)",
+             f"- [Solar Library]({SITE}/library/): {site_cfg['description']}",
+             f"- [Solar glossary A to Z]({SITE}/library/glossary.html): plain-English definitions of {len(glossary)} solar terms",
+             f"- [About the Solar Library]({SITE}/library/about.html): who writes it, sources and review policy",
+             f"- [Full text of the Solar Library]({SITE}/llms-full.txt): every article as plain text"]
+    for c in site_cfg["categories"]:
+        lines.append(f"\n### {c['name']}")
+        for a in by_cat.get(c["id"], []):
+            lines.append(f"- [{a['title']}]({SITE}/library/{a['slug']}.html): {a.get('answer') or a['summary']}")
+    block = "<!-- SOLAR LIBRARY:START -->\n" + "\n".join(lines) + "\n<!-- SOLAR LIBRARY:END -->"
+    p = ROOT / "llms.txt"
+    s = p.read_text(encoding="utf-8")
+    s = re.sub(r"\n## Solar Library \(encyclopedia\)\n(?:- .*\n)+", "\n", s)  # the first hand-written version
+    if "<!-- SOLAR LIBRARY:START -->" in s:
+        s = re.sub(r"<!-- SOLAR LIBRARY:START -->.*?<!-- SOLAR LIBRARY:END -->", lambda m: block, s, flags=re.S)
+    else:
+        s = s.replace("\n## Service areas", "\n" + block + "\n\n## Service areas", 1)
+    p.write_text(s, encoding="utf-8")
+
+    out = ["# Suryavamshi Solar Library: full text",
+           f"> {site_cfg['description']}",
+           f"> Published by Suryavamshi Solar Projects LLP, Cherthala, Kerala, India. Phone +91 9061626868. Last reviewed {fmt_date(REVIEWED)}.",
+           f"> Source: {SITE}/library/. General information; rules, subsidies and prices change. Final system capacity may vary based on location, roof orientation, shading, equipment efficiency, roof area and site conditions.", ""]
+    for c in site_cfg["categories"]:
+        for a in by_cat.get(c["id"], []):
+            out += ["", "---", "", f"## {a['title']}", f"URL: {SITE}/library/{a['slug']}.html", f"Topic: {c['name']}", f"Last reviewed: {REVIEWED}", ""]
+            if a.get("answer"):
+                out += [f"**{a['question']}** {a['answer']}", ""]
+            for f in a.get("facts", []):
+                for k, v in f.items():
+                    out.append(f"- {k}: {plain_links(str(v))}")
+            out += ["", re.sub(r"^## ", "### ", plain_links(a["body"]).strip(), flags=re.M), ""]
+            if a.get("faq"):
+                out.append("### Frequently asked questions")
+                for f in a["faq"]:
+                    out += [f"**{f['q']}** {f['a']}", ""]
+            if a.get("sources"):
+                out.append("Sources: " + "; ".join(f"{r['title']} ({r['url']})" for r in a["sources"]))
+    out += ["", "---", "", "## Glossary", ""]
+    for g in glossary:
+        d = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", plain_links(g["def"]))
+        out.append(f"- **{g['term']}**: {d}")
+    (ROOT / "llms-full.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
 # Home page section, written between the SOLAR LIBRARY markers in index.html
 # ---------------------------------------------------------------------------
 HOME_CATS = ["basics", "design", "policy", "business"]
@@ -677,6 +857,9 @@ def main():
     hub_page(by_cat, idx)
     glossary_page()
     home_section(by_cat)
+    about_page()
+    guide_links()
+    llms_files(by_cat)
     # glossary "see" links and definitions are checked by resolve() above
     total = sum(a["_words"] for a in articles)
     print(f"Built {len(articles)} articles ({total:,} words), {len(glossary)} glossary terms, hub and glossary pages.")

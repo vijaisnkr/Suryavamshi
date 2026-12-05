@@ -1,6 +1,17 @@
 ---
 title: CAPEX, OPEX and RESCO solar models
 summary: You can buy a solar plant outright, finance it, or let a developer own it and sell you the power. Each model shifts cost, risk and responsibility differently.
+seo_title: "CAPEX vs OPEX (RESCO) Solar Models Compared | Suryavamshi"
+description: "Buy your solar plant (CAPEX) or buy its power under a PPA (OPEX/RESCO)? Compare upfront cost, savings, risk, maintenance and contract terms."
+question: "What is the difference between CAPEX and RESCO solar?"
+answer: "Under the CAPEX model you pay for and own the solar plant and keep all the savings. Under the OPEX or RESCO model a developer funds, owns and maintains the plant on your roof, and you buy its electricity at an agreed per-unit tariff under a long-term power purchase agreement, with little or no upfront cost."
+faq:
+  - q: "Which gives higher savings, CAPEX or RESCO?"
+    a: "CAPEX usually gives the highest lifetime savings. RESCO avoids upfront cost, but the savings are shared with the developer."
+  - q: "How long is a solar PPA?"
+    a: "Long term, often 15 to 25 years."
+  - q: "Can homes use the RESCO model with PM Surya Ghar?"
+    a: "The PM Surya Ghar residential subsidy is available under the CAPEX model, where the household pays for the system."
 category: business
 order: 2
 audience: businesses, institutions and housing societies

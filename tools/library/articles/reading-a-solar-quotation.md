@@ -1,6 +1,17 @@
 ---
 title: How to read a solar quotation
 summary: Two quotes for "3 kW solar" can describe very different systems. A checklist of what a good quotation should specify, and the questions to ask before you sign.
+seo_title: "How to Compare Solar Quotations: A Checklist | Suryavamshi"
+description: "What a good rooftop solar quotation must specify: panel and inverter models, DCR status, structure, cables, earthing, generation, warranties and fees."
+question: "What should a solar quotation include?"
+answer: "A good solar quotation states the system size in kWp, the exact make and model of panels and inverter, DCR status, structure material and height, cable and protection specifications, earthing and lightning arrester, an expected generation estimate, warranties, who handles KSEB and subsidy paperwork, excluded fees, payment schedule and after-sales service."
+faq:
+  - q: "Why does the panel model number matter on a quote?"
+    a: "It lets you check the datasheet, certification, DCR status and warranty yourself instead of accepting 'Tier-1 or equivalent'."
+  - q: "What questions should I ask a solar installer?"
+    a: "Ask whether they checked shade at different times of day, why they chose the size, who services failures, and whether you can see a similar installation."
+  - q: "Are KSEB fees included in solar quotes?"
+    a: "Often not. KSEB application and meter fees are usually extra, so check the exclusions."
 category: finance
 order: 3
 audience: homes and businesses

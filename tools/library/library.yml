@@ -55,3 +55,28 @@ popular:
   - [solar-panel-types, TOPCon vs PERC]
   - [how-to-size-a-solar-system, "What size do I need?"]
   - [commercial-rooftop-solar, Solar for business]
+
+# Expert reviewer shown on every article ("Reviewed by …") and in structured data.
+# Search engines and AI assistants give more weight to content checked by a named,
+# qualified person. Fill in a real Suryavamshi engineer, then rebuild. Leave empty
+# to show only the review date.
+reviewer:
+  name: ""
+  role: ""
+
+# Related library articles linked from each existing guide page (written between
+# the SOLAR LIBRARY LINKS markers in those pages).
+guide_links:
+  pm-surya-ghar-subsidy-kerala.html: [solar-subsidies-in-india, rooftop-solar-application-process, dcr-panels-and-almm, solar-loans-and-financing]
+  kseb-solar-feasibility-check.html: [kerala-solar-rules-2025, net-metering, rooftop-solar-application-process, single-phase-vs-three-phase-solar]
+  3kw-solar-system-kerala.html: [how-to-size-a-solar-system, how-much-power-does-solar-produce, solar-cost-and-payback, reading-a-solar-quotation]
+  5kw-solar-system-kerala.html: [how-to-size-a-solar-system, how-much-power-does-solar-produce, solar-cost-and-payback, solar-panel-types]
+  8kw-solar-system-kerala.html: [single-phase-vs-three-phase-solar, solar-inverters, kerala-solar-rules-2025, commercial-rooftop-solar]
+  on-grid-vs-hybrid-solar-kerala.html: [on-grid-solar-system, hybrid-solar-system, solar-batteries, off-grid-solar-system]
+  solar-panels-monsoon-kerala.html: [sunlight-and-peak-sun-hours, cleaning-and-maintenance, earthing-and-lightning-protection, mounting-structures]
+  solar-panel-installation-cherthala.html: [how-solar-panels-work, how-to-size-a-solar-system, net-metering, rooftop-solar-installation-process]
+  solar-panel-installation-alappuzha.html: [how-solar-panels-work, how-to-size-a-solar-system, net-metering, mounting-structures]
+  solar-panel-installation-kochi.html: [solar-for-apartments-and-housing-societies, commercial-rooftop-solar, net-metering, how-to-size-a-solar-system]
+  solar-panel-installation-kottayam.html: [how-solar-panels-work, how-to-size-a-solar-system, net-metering, solar-cost-and-payback]
+  equipment.html: [solar-panel-types, solar-inverters, protection-and-wiring, earthing-and-lightning-protection]
+  calculator.html: [how-to-size-a-solar-system, how-much-power-does-solar-produce, solar-cost-and-payback, kw-vs-kwh]

@@ -1,6 +1,17 @@
 ---
 title: Mounting structures
 summary: The structure holds the panels at the right angle for 25 years or more, through monsoon storms and coastal salt air, without leaking or damaging your roof.
+seo_title: "Solar Mounting Structures for Kerala Roofs | Suryavamshi"
+description: "Solar mounting structures for RCC, sheet and tiled roofs, elevated structures, and why corrosion protection, wind design and waterproofing matter in Kerala."
+question: "What is a solar mounting structure?"
+answer: "A solar mounting structure is the frame that holds panels at the right angle on a roof or the ground. In Kerala it must resist monsoon winds and coastal corrosion and keep the roof watertight. Common types are tilted frames on flat RCC terraces, elevated structures, rails on sheet roofs and hooks on tiled roofs."
+faq:
+  - q: "What is an elevated solar structure?"
+    a: "A structure that raises panels well above the terrace, keeping the space underneath usable and lifting panels clear of parapet shade."
+  - q: "Which material is best for solar structures near the coast?"
+    a: "Hot-dip galvanised steel with an adequate zinc coating, or aluminium, with stainless or properly coated fasteners."
+  - q: "Will solar panels cause roof leaks?"
+    a: "Not if anchoring is properly sealed, drainage is not blocked and an old terrace is treated before installation."
 category: equipment
 order: 5
 audience: homes and businesses

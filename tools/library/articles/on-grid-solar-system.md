@@ -1,6 +1,17 @@
 ---
 title: On-grid solar system
 summary: An on-grid (grid-tied) system connects your panels to the KSEB grid through an inverter. It is the simplest and lowest-cost way to go solar, but it does not give backup during a power cut.
+seo_title: "On-Grid Solar System: How It Works in Kerala | Suryavamshi"
+description: "An on-grid solar system connects to the KSEB grid with net metering. How it works, why it shuts off in a power cut, its costs, benefits and subsidy."
+question: "What is an on-grid solar system?"
+answer: "An on-grid (grid-tied) solar system connects rooftop panels to the electricity grid through an inverter, without a battery. Your home uses solar power first, sends surplus to the grid through a net meter, and draws from the grid when solar isn't enough. It is the lowest-cost option, but gives no backup during a power cut."
+faq:
+  - q: "Does an on-grid solar system work during a power cut?"
+    a: "No. An on-grid inverter shuts down automatically when grid supply fails, for the safety of line workers. For backup you need a hybrid system with a battery."
+  - q: "Is an on-grid system eligible for the PM Surya Ghar subsidy?"
+    a: "Yes. Homes with grid-connected rooftop systems using DCR panels, installed through a registered vendor, can get up to ₹78,000."
+  - q: "What is the difference between on-grid and off-grid solar?"
+    a: "An on-grid system is connected to the grid and needs no battery. An off-grid system has no grid connection and relies on batteries for night and cloudy weather."
 category: design
 order: 1
 audience: homes and businesses

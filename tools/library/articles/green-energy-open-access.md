@@ -1,6 +1,17 @@
 ---
 title: Green energy open access
 summary: Open access lets larger electricity consumers buy renewable power from a generator of their choice and have it delivered through the grid. National rules lowered the entry threshold to 100 kW in 2022.
+seo_title: "Green Energy Open Access Rules 2022 Explained | Suryavamshi"
+description: "Green energy open access lets consumers of 100 kW or more buy renewable power through the grid. Eligibility, captive and third-party models, and charges."
+question: "Who is eligible for green energy open access?"
+answer: "Under India's Green Energy Open Access Rules, 2022, consumers with a contract demand or sanctioned load of 100 kW or more, through one connection or several in the same distribution area, can buy renewable power from a generator of their choice through the grid. Captive consumers face no load limit."
+faq:
+  - q: "What did the 2022 open access rules change?"
+    a: "They reduced the threshold for green energy open access from 1 MW to 100 kW, so smaller consumers can buy green power."
+  - q: "What charges apply to open access power?"
+    a: "Depending on state regulations: transmission and wheeling charges, surcharges, banking and standby charges. Compare the total landed cost with your tariff."
+  - q: "Should a business choose rooftop solar or open access?"
+    a: "Rooftop solar is usually the first step because it avoids most network charges. Open access helps when demand is large and roof space is limited."
 category: business
 order: 3
 audience: larger businesses and institutions
