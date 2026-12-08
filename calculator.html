@@ -240,12 +240,12 @@
                   <span class="unit-tag" id="calcUnitLabel">Units</span>
                 </div>
               </div>
-              <div class="input-hint" id="calcInputHint">Type any amount, or drag the slider.</div>
-              <input type="range" id="calcUnitsSlider" class="calc-range-slider" min="0" max="1000" value="330" step="1" aria-label="Monthly bill">
-              <div class="ticks" id="calcTicks" aria-hidden="true"><span>₹360</span><span>₹3.5k</span><span>₹6.8k</span><span>₹10k</span></div>
+              <div class="input-hint" id="calcInputHint">KSEB bills cover two months: enter half the figure on your bill.</div>
+              <input type="range" id="calcUnitsSlider" class="calc-range-slider" min="0" max="1000" value="385" step="1" aria-label="Monthly bill">
+              <div class="ticks" id="calcTicks" aria-hidden="true"><span>₹230</span><span>₹3.4k</span><span>₹6.9k</span><span>₹10k</span></div>
             </div>
 
-            <p class="calc-region-note"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Sized for Kerala homes on the KSEB tariff, at about ₹7.20 a unit.</p>
+            <p class="calc-region-note"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Bills are worked out on KSEB’s domestic slab tariff (2025–27), with 10% electricity duty and the single-phase fixed charge.</p>
 
             <span class="live"><i></i>Live calculations update instantly as you adjust</span>
           </div>
@@ -263,33 +263,33 @@
               </div>
               <div>
                 <h2 class="result-tag">Recommended system capacity</h2>
-                <div class="result-kw" id="resultHeroKw">3.8 kW</div>
-                <p class="result-sub" id="resultHeroSub">For your ₹2,880 monthly bill (about 400 units a month).</p>
+                <div class="result-kw" id="resultHeroKw">3.3 kW</div>
+                <p class="result-sub" id="resultHeroSub">For your ₹3,758 monthly bill (about 400 units a month).</p>
               </div>
             </div>
 
             <div class="metrics">
-              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-bolt"/></svg></span><span class="ml">Daily use</span><span class="mv" id="resultDailyUnits">13.3 kWh</span><span class="ms">a day</span></div>
-              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-clock"/></svg></span><span class="ml">Solar generation</span><span class="mv" id="resultAnnualGen">4,891 kWh</span><span class="ms">a year</span></div>
-              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-grid"/></svg></span><span class="ml">Panels</span><span class="mv" id="resultPanelCount">7 panels</span><span class="ms">550 W each</span></div>
-              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-home"/></svg></span><span class="ml">Roof space</span><span class="mv" id="resultRoofSpace">380 sq ft</span><span class="ms" id="resultRoofNote">about 35 m², free of shade</span></div>
-              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-chip"/></svg></span><span class="ml">Inverter</span><span class="mv" id="resultInverterCap">5 kW</span><span class="ms" id="resultInverterNote">single or three phase</span></div>
-              <div class="metric good"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-rupee"/></svg></span><span class="ml">Yearly savings</span><span class="mv" id="resultAnnualSavings">₹31,100</span><span class="ms" id="resultSavingsNote">up to 90% of your ₹34,560 bill</span></div>
+              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-bolt"/></svg></span><span class="ml">Daily use</span><span class="mv" id="resultDailyUnits">13.2 kWh</span><span class="ms">a day</span></div>
+              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-clock"/></svg></span><span class="ml">Solar generation</span><span class="mv" id="resultAnnualGen">4,840 kWh</span><span class="ms">a year</span></div>
+              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-grid"/></svg></span><span class="ml">Panels</span><span class="mv" id="resultPanelCount">6 panels</span><span class="ms">550 W each</span></div>
+              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-home"/></svg></span><span class="ml">Roof space</span><span class="mv" id="resultRoofSpace">330 sq ft</span><span class="ms" id="resultRoofNote">about 31 m², free of shade</span></div>
+              <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-chip"/></svg></span><span class="ml">Inverter</span><span class="mv" id="resultInverterCap">3.3 kW</span><span class="ms" id="resultInverterNote">single phase</span></div>
+              <div class="metric good"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-rupee"/></svg></span><span class="ml">Yearly savings</span><span class="mv" id="resultAnnualSavings">₹40,500</span><span class="ms" id="resultSavingsNote">up to 90% of your ₹45,096 bill</span></div>
             </div>
             <p class="calc-note">Solar cuts your KSEB bill by up to 90%. Fixed charges and meter rent stay on it.</p>
 
             <div class="modules">
-              <div class="row"><span>Modules</span><span class="tagp" id="resultPanelCountTag">7 x 550W Modules</span></div>
+              <div class="row"><span>Modules</span><span class="tagp" id="resultPanelCountTag">6 x 550W Modules</span></div>
               <div class="solar-panel-icons-grid" id="resultPanelGrid" aria-hidden="true"></div>
             </div>
 
             <details class="formula">
               <summary>View engineering calculation formula</summary>
               <dl>
-                <dt>Daily consumption</dt><dd id="formulaDaily">13.3 kWh/day</dd>
-                <dt>Peak sun hours</dt><dd id="formulaSunHours">4.3 hrs</dd>
+                <dt>Daily consumption</dt><dd id="formulaDaily">13.2 kWh/day</dd>
+                <dt>Peak sun hours</dt><dd id="formulaSunHours">4.9 hrs</dd>
                 <dt>Performance ratio</dt><dd id="formulaDerate">82%</dd>
-                <dt>Daily ÷ (sun hours × ratio)</dt><dd id="formulaResult">3.8 kWp</dd>
+                <dt>Daily ÷ (sun hours × ratio)</dt><dd id="formulaResult">3.3 kWp</dd>
               </dl>
             </details>
 
@@ -524,14 +524,14 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/config.js?v=12.3"></script>
-  <script src="js/calculator.js?v=12.6"></script>
+  <script src="js/config.js?v=12.4"></script>
+  <script src="js/calculator.js?v=12.7"></script>
   <script src="js/app.js?v=12.3"></script>
-  <script src="js/premium.js?v=12.8"></script>
+  <script src="js/premium.js?v=12.9"></script>
   <script src="js/sv-select.js?v=1.0"></script>
   <script src="js/analytics.js?v=1.7"></script>
   <script src="js/supabase-config.js?v=12.0"></script>
   <script src="js/supabase-client.js?v=12.3"></script>
-  <script src="js/contact-form.js?v=13.1"></script>
+  <script src="js/contact-form.js?v=13.2"></script>
 </body>
 </html>

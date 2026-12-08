@@ -36,13 +36,42 @@ const SOORYAVAMSHI_CONFIG = {
 
   // Solar Calculator baseline engineering parameters
   calculator: {
-    baseDailySunHours: 4.3, // Average Indian peak sun hours (kWh/m2/day)
+    // Kerala peak sun hours on a tilted roof, averaged over the whole year including the monsoon.
+    // 4.9 x 0.82 = about 4.0 units per kW a day, the figure KSEB gives (4 to 6 units per kW a day)
+    // and what our own 3 kW systems make (about 350 units a month).
+    baseDailySunHours: 4.9,
     systemPerformanceRatio: 0.82, // Standard derating factor accounting for temperature & dust
     standardPanelWattage: 550, // Modern Tier-1 Mono PERC / Bi-facial panel wattage
     spaceRequiredPerKwSqFt: 100, // Standard shadow-free rooftop requirement in sq.ft
-    averageTariffPerUnitInr: 7.2, // KSEB residential slab average (Rs/kWh)
-    co2OffsetPerKwhKg: 0.82, // Average grid carbon intensity reduction (kg CO2 per kWh)
-    
+    averageTariffPerUnitInr: 7.2, // Rough average only; bills are worked out on ksebTariff below
+    // India's grid emission factor: CEA CO2 Baseline Database v20.0, weighted average
+    // including renewables, FY 2023-24 = 0.727 t CO2 per MWh
+    co2OffsetPerKwhKg: 0.727,
+
+    // KSEB LT-1A domestic tariff (KSERC schedule of 05.12.2024, rates in force 01.04.2025 to 31.03.2027).
+    // Monthly figures; KSEB bills every two months, so a two-month bill is twice these.
+    // Up to 250 units a month: telescopic (each block at its own rate).
+    // Above 250 units: non-telescopic (every unit at the rate of the band the total falls in).
+    // Fixed charges are single phase. Electricity duty is 10% of the energy charge.
+    ksebTariff: {
+      telescopicLimit: 250,
+      telescopic: [
+        { upTo: 50,  rate: 3.35, fixed: 50 },
+        { upTo: 100, rate: 4.25, fixed: 85 },
+        { upTo: 150, rate: 5.35, fixed: 105 },
+        { upTo: 200, rate: 7.20, fixed: 140 },
+        { upTo: 250, rate: 8.50, fixed: 160 }
+      ],
+      nonTelescopic: [
+        { upTo: 300,      rate: 6.75, fixed: 220 },
+        { upTo: 350,      rate: 7.60, fixed: 240 },
+        { upTo: 400,      rate: 7.95, fixed: 260 },
+        { upTo: 500,      rate: 8.25, fixed: 285 },
+        { upTo: Infinity, rate: 9.20, fixed: 310 }
+      ],
+      electricityDuty: 0.10
+    },
+
     // Regional insolation adjustment factors. We install in Kerala only,
     // so the calculator's region menu lists Kerala only.
     states: [
@@ -766,4 +795,48 @@ const SOORYAVAMSHI_CONFIG = {
 Object.freeze(SOORYAVAMSHI_CONFIG);
 if (typeof window !== 'undefined') {
   window.SOORYAVAMSHI_CONFIG = SOORYAVAMSHI_CONFIG;
+}
+
+/**
+ * KSEB monthly bill <-> units, on the slab tariff above.
+ * Used by the calculator, the home page estimate and the contact form, so all three agree.
+ */
+const SV_KSEB_BILL = (function() {
+  const T = SOORYAVAMSHI_CONFIG.calculator.ksebTariff;
+
+  // Monthly bill in Rs for this many units: energy charge + 10% duty + fixed charge
+  function billForUnits(units) {
+    units = Math.max(0, units || 0);
+    let energy = 0, fixed = 0;
+    if (units <= T.telescopicLimit) {
+      let prev = 0;
+      for (const s of T.telescopic) {
+        if (units > prev) energy += (Math.min(units, s.upTo) - prev) * s.rate;
+        if (units <= s.upTo) { fixed = s.fixed; break; }
+        prev = s.upTo;
+      }
+    } else {
+      const s = T.nonTelescopic.find(b => units <= b.upTo);
+      energy = units * s.rate;
+      fixed = s.fixed;
+    }
+    return energy * (1 + T.electricityDuty) + fixed;
+  }
+
+  // Units a month behind a monthly bill. The bill rises with units (with jumps at 250, 300 ...),
+  // so a binary search finds it; a bill that falls inside a jump maps to the band's edge.
+  function unitsForBill(bill) {
+    if (!(bill > billForUnits(0))) return 0;
+    let lo = 0, hi = 100000;
+    for (let i = 0; i < 60; i++) {
+      const mid = (lo + hi) / 2;
+      if (billForUnits(mid) < bill) lo = mid; else hi = mid;
+    }
+    return hi;
+  }
+
+  return { billForUnits, unitsForBill };
+})();
+if (typeof window !== 'undefined') {
+  window.SvKsebBill = SV_KSEB_BILL;
 }

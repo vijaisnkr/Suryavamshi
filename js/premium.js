@@ -319,12 +319,23 @@
 
 
   /* ---------------- Hero bill estimate (live while typing) ---------------- */
-  // Same sizing as the calculator's bill mode: about 1 kW per Rs 761.6 of monthly bill.
+  // Same sizing as the calculator's bill mode: the bill is turned into units on KSEB's slab tariff,
+  // then sized by the calculator itself, so the two always agree.
   function initQuickEstimate() {
     var input = document.getElementById('quickBill');
     var out = document.getElementById('quickOut');
     if (!input || !out) return;
-    var MAX = 200000, PER_KW = 761.6;
+    var MAX = 200000;
+    function kwForBill(bill) {
+      try {
+        var cfg = window.SOORYAVAMSHI_CONFIG;
+        var units = Math.round(window.SvKsebBill.unitsForBill(bill));
+        return parseFloat(window.SolarCalculator.compute(units, cfg.calculator.states[0]).recommendedKw);
+      } catch (e) {
+        // Fallback: about 1 kW per Rs 1,100 of monthly bill
+        return Math.max(1, Math.ceil(bill / 1100 * 10) / 10);
+      }
+    }
     var idle = out.innerHTML;
     function inr(n) { return Math.round(n).toLocaleString('en-IN'); }
     function update() {
@@ -333,7 +344,7 @@
       if (wrap) wrap.classList.toggle('has-value', bill > 0);
       if (!(bill > 0)) { out.innerHTML = idle; return; }
       var capped = Math.min(bill, MAX);
-      var kw = Math.max(1, Math.round(capped / PER_KW * 10) / 10);
+      var kw = kwForBill(capped);
       var panels = Math.ceil(kw / 0.55);
       // PM Surya Ghar: Rs 30,000 per kW for the first 2 kW, Rs 18,000 per kW for the next 1 kW, Rs 78,000 at most
       var sub = Math.round(Math.min(78000, 30000 * Math.min(kw, 2) + 18000 * Math.max(0, Math.min(kw, 3) - 2)));

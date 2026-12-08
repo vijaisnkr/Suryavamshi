@@ -106,7 +106,7 @@ window.SolarCalculator = (function() {
     if (bill > 0) {
       setMode(true);
       currentBill = Math.round(Math.min(bill, MAX_BILL));
-      currentUnits = currentBill / getTariff();
+      currentUnits = unitsFor(currentBill);
       userSet = true;
       if (bill > MAX_BILL) setHint(`The calculator goes up to ₹${fmt(MAX_BILL)} a month, so we've used ₹${fmt(MAX_BILL)}.`, true);
       else setHint(defaultHint());
@@ -123,18 +123,18 @@ window.SolarCalculator = (function() {
 
   /* ---------- Range helpers ---------- */
 
-  function getTariff() {
-    return getSelectedState().defaultTariff || SOORYAVAMSHI_CONFIG.calculator.averageTariffPerUnitInr;
-  }
+  // Bills follow KSEB's slab tariff (config.js), not a flat rate per unit
+  function billFor(units) { return window.SvKsebBill.billForUnits(units); }
+  function unitsFor(bill) { return window.SvKsebBill.unitsForBill(bill); }
 
   // Highest monthly consumption the calculator covers: a Rs 2,00,000 bill
   function maxUnits() {
-    return Math.round(MAX_BILL / getTariff());
+    return Math.round(unitsFor(MAX_BILL));
   }
 
   // Right end of the slider in units: a Rs 10,000 bill at the selected tariff
   function sliderMaxUnits() {
-    return Math.round(SLIDER_MAX_BILL / getTariff());
+    return Math.round(unitsFor(SLIDER_MAX_BILL));
   }
 
   // Straight-line slider: position 0..SLIDER_STEPS <-> units MIN_UNITS..sliderMaxUnits()
@@ -147,9 +147,9 @@ window.SolarCalculator = (function() {
     return Math.round(Math.max(0, Math.min(1, p)) * SLIDER_STEPS);
   }
 
-  // The monthly bill shown and used for savings: the typed bill, or units x tariff
+  // The monthly bill shown and used for savings: the typed bill, or the KSEB bill for these units
   function monthlyBill() {
-    return isBillMode && currentBill != null ? currentBill : currentUnits * getTariff();
+    return isBillMode && currentBill != null ? currentBill : billFor(currentUnits);
   }
 
   // True when the typed value is beyond the slider's right end
@@ -183,11 +183,10 @@ window.SolarCalculator = (function() {
 
   function updateTicks() {
     if (!elements.ticks) return;
-    const tariff = getTariff();
     const labels = [0, 1 / 3, 2 / 3, 1].map((t, i) => {
       const u = unitsFromPosition(t * SLIDER_STEPS);
       if (isBillMode) {
-        const bill = i === 3 ? SLIDER_MAX_BILL : niceRound(u * tariff);
+        const bill = i === 3 ? SLIDER_MAX_BILL : niceRound(billFor(u));
         return fmtShortInr(bill);
       }
       const val = i === 3 ? sliderMaxUnits() : niceRound(u);
@@ -208,9 +207,10 @@ window.SolarCalculator = (function() {
         ? `Using your typed bill of ₹${fmt(monthlyBill())}. The slider stops at ₹${fmt(SLIDER_MAX_BILL)}; type any bill up to ₹${fmt(MAX_BILL)}.`
         : `Using your typed ${fmt(currentUnits)} units. The slider stops at ${fmt(sliderMaxUnits())} units; type up to ${fmt(maxUnits())}.`;
     }
+    // KSEB bills cover two months, so remind visitors to halve the figure on their bill
     return isBillMode
-      ? `Type any bill up to ₹${fmt(MAX_BILL)} a month, or drag the slider up to ₹${fmt(SLIDER_MAX_BILL)}.`
-      : `Type any amount up to ${fmt(maxUnits())} units a month, or drag the slider.`;
+      ? `KSEB bills cover two months: enter half your bill amount. Drag the slider up to ₹${fmt(SLIDER_MAX_BILL)}, or type up to ₹${fmt(MAX_BILL)}.`
+      : `KSEB bills cover two months: enter half the units on your bill. Type up to ${fmt(maxUnits())}, or drag the slider.`;
   }
 
   // Push currentUnits / currentBill into the slider and the number box
@@ -241,7 +241,7 @@ window.SolarCalculator = (function() {
     SOORYAVAMSHI_CONFIG.calculator.states.forEach((st, idx) => {
       const opt = document.createElement('option');
       opt.value = idx;
-      opt.textContent = `${st.name} (Avg. ₹${st.defaultTariff}/unit)`;
+      opt.textContent = `${st.name} (KSEB domestic tariff)`;
       if (idx === 0) opt.selected = true;
       elements.stateSelect.appendChild(opt);
     });
@@ -260,14 +260,14 @@ window.SolarCalculator = (function() {
       const pos = parseInt(e.target.value, 10);
       const units = niceRound(unitsFromPosition(pos));
       currentUnits = Math.max(MIN_UNITS, Math.min(sliderMaxUnits(), units));
-      currentBill = isBillMode ? Math.min(SLIDER_MAX_BILL, niceRound(currentUnits * getTariff())) : null;
+      currentBill = isBillMode ? Math.min(SLIDER_MAX_BILL, niceRound(billFor(currentUnits))) : null;
       billMemo = null;
       if (pos >= SLIDER_STEPS) {
         // The right end is exactly Rs 10,000 (or its units)
-        if (isBillMode) { currentBill = SLIDER_MAX_BILL; currentUnits = SLIDER_MAX_BILL / getTariff(); }
+        if (isBillMode) { currentBill = SLIDER_MAX_BILL; currentUnits = unitsFor(SLIDER_MAX_BILL); }
         else currentUnits = sliderMaxUnits();
       } else if (isBillMode) {
-        currentUnits = currentBill / getTariff();
+        currentUnits = unitsFor(currentBill);
       }
       setHint(defaultHint());
       syncInputs();
@@ -289,7 +289,7 @@ window.SolarCalculator = (function() {
       billMemo = null;
       if (isBillMode) {
         currentBill = used;
-        currentUnits = used / getTariff();
+        currentUnits = unitsFor(used);
       } else {
         currentBill = null;
         currentUnits = used;
@@ -315,7 +315,7 @@ window.SolarCalculator = (function() {
     if (elements.stateSelect) elements.stateSelect.addEventListener('change', function(e) {
       currentStateIndex = parseInt(e.target.value, 10) || 0;
       if (isBillMode && currentBill != null) {
-        currentUnits = currentBill / getTariff();
+        currentUnits = unitsFor(currentBill);
       }
       currentUnits = Math.min(currentUnits, maxUnits());
       billMemo = null;
@@ -341,8 +341,8 @@ window.SolarCalculator = (function() {
     elements.presetPills.forEach(pill => {
       pill.addEventListener('click', function() {
         currentUnits = parseInt(this.getAttribute('data-units'), 10);
-        currentBill = isBillMode ? Math.round(currentUnits * getTariff()) : null;
-        if (isBillMode) currentUnits = currentBill / getTariff();
+        currentBill = isBillMode ? Math.round(billFor(currentUnits)) : null;
+        if (isBillMode) currentUnits = unitsFor(currentBill);
         billMemo = null;
         setHint(defaultHint());
         syncInputs();
@@ -385,8 +385,8 @@ window.SolarCalculator = (function() {
     if (isBillMode) {
       // Back from Units with the same units: give back the exact bill that was typed (3500, not 3499)
       if (billMemo && Math.round(currentUnits) === billMemo.units) currentBill = billMemo.bill;
-      else currentBill = Math.round(currentUnits * getTariff());
-      currentUnits = currentBill / getTariff();
+      else currentBill = Math.round(billFor(currentUnits));
+      currentUnits = unitsFor(currentBill);
       billMemo = null;
       elements.unitLabel.textContent = "/ month";
       if (elements.fieldLabel) elements.fieldLabel.textContent = "Average Monthly Electricity Bill";
@@ -411,14 +411,17 @@ window.SolarCalculator = (function() {
    */
   function compute(monthlyUnits, stateObj) {
     const config = SOORYAVAMSHI_CONFIG.calculator;
-    const dailyUnits = monthlyUnits / 30;
+    // A year of use spread over 365 days (monthly / 30 overstated the year by 5 days, about 1.4%,
+    // because generation below is counted over 365 days)
+    const dailyUnits = monthlyUnits * 12 / 365;
     const effectiveSunHours = config.baseDailySunHours * stateObj.factor;
     const systemDerate = config.systemPerformanceRatio;
 
     // Required capacity in kWp = Daily Units / (Peak Sun Hours * Derate Factor)
     const rawKw = dailyUnits / (effectiveSunHours * systemDerate);
-    // Round to realistic installer sizing (1 decimal)
-    const recommendedKw = Math.max(1.0, Math.round(rawKw * 10) / 10);
+    // Round UP to the next 0.1 kW: rounding to the nearest could leave the system a little short
+    // of the visitor's use (the small epsilon stops 3.8000000001 becoming 3.9)
+    const recommendedKw = Math.max(1.0, Math.ceil(rawKw * 10 - 1e-9) / 10);
 
     // Generation estimates
     const dailyGen = recommendedKw * effectiveSunHours * systemDerate;
@@ -444,11 +447,13 @@ window.SolarCalculator = (function() {
       inverterCap = `${Math.ceil(recommendedKw)} kW Commercial Array`; inverterKw = Math.ceil(recommendedKw); inverterPhase = "three phase, commercial";
     }
 
-    // Financial & Environmental returns
-    const tariff = stateObj.defaultTariff || config.averageTariffPerUnitInr;
-    // Never more than 90% of the yearly bill for these units: fixed charges and meter rent stay on the bill
-    const generationValue = annualGen * tariff;
-    const annualSavings = Math.floor(Math.min(generationValue, monthlyUnits * 12 * tariff * SAVINGS_SHARE) / 100) * 100;
+    // Financial & Environmental returns, on KSEB's slab tariff.
+    // With net metering the bill after solar is the bill for the units solar doesn't cover (just the
+    // fixed charge when it covers them all). Never more than 90% of the bill: fixed charges and meter rent stay.
+    const yearlyBill = billFor(monthlyUnits) * 12;
+    const residualMonthlyUnits = Math.max(0, monthlyUnits - annualGen / 12);
+    const generationValue = yearlyBill - billFor(residualMonthlyUnits) * 12;
+    const annualSavings = Math.floor(Math.min(generationValue, yearlyBill * SAVINGS_SHARE) / 100) * 100;
     const monthlySavings = Math.round(annualSavings / 12);
     const co2Offset = ((annualGen * config.co2OffsetPerKwhKg) / 1000).toFixed(1);
 
@@ -466,6 +471,7 @@ window.SolarCalculator = (function() {
       inverterKw,
       inverterPhase,
       generationValue,
+      residualMonthlyUnits,
       annualSavingsValue: annualSavings,
       annualSavings: `₹${annualSavings.toLocaleString('en-IN')}`,
       monthlySavings: `₹${monthlySavings.toLocaleString('en-IN')}`,
@@ -478,9 +484,10 @@ window.SolarCalculator = (function() {
     const results = compute(Math.round(currentUnits), getSelectedState());
     const bill = monthlyBill();
     const yearlyBill = Math.round(bill * 12);
-    // Savings: what the panels make at the tariff, but never above 90% of the bill the visitor gave
-    const capped = results.generationValue >= yearlyBill * SAVINGS_SHARE;
-    const savings = Math.floor(Math.min(results.generationValue, yearlyBill * SAVINGS_SHARE) / 100) * 100;
+    // Savings: the bill the visitor gave less the KSEB bill for what solar leaves, never above 90% of it
+    const solarValue = yearlyBill - billFor(results.residualMonthlyUnits) * 12;
+    const capped = solarValue >= yearlyBill * SAVINGS_SHARE;
+    const savings = Math.max(0, Math.floor(Math.min(solarValue, yearlyBill * SAVINGS_SHARE) / 100) * 100);
     // A bill worked out from units is shown to the nearest ₹10 (₹3,500, not ₹3,499)
     const shownBill = isBillMode ? Math.round(bill) : Math.round(bill / 10) * 10;
     return {
