@@ -142,8 +142,8 @@
       rawData.kseb_consumer_number = rawData.kseb_consumer_number.replace(/\D/g, "");
       rawData.pin_code = rawData.pin_code.replace(/\D/g, "");
 
-      // Units: what they typed, or estimated from the bill at the same tariff the calculator uses
-      const numericUnits = usage.mode === "bill" ? Math.round(usage.value / getTariff()) : usage.value;
+      // Units: what they typed, or worked out from the bill on the same KSEB slab tariff the calculator uses
+      const numericUnits = usage.mode === "bill" ? Math.round(unitsForBill(usage.value)) : usage.value;
       const monthlyBill = usage.mode === "bill" && usage.value > 0 ? usage.value : null;
 
       // Estimated system size from this visitor's own usage
@@ -154,7 +154,7 @@
             estCapacity = parseFloat(window.SolarCalculator.compute(numericUnits, window.SOORYAVAMSHI_CONFIG.calculator.states[0]).recommendedKw) || null;
           }
         } catch (err) {}
-        if (!estCapacity) estCapacity = Math.max(1.0, Math.round((numericUnits / (30 * 4.2 * 0.82)) * 10) / 10);
+        if (!estCapacity) estCapacity = Math.max(1.0, Math.ceil((numericUnits * 12 / 365 / (4.9 * 0.82)) * 10) / 10);
       }
       rawData.estimated_solar_capacity = estCapacity;
 
@@ -270,15 +270,13 @@
   }
 
   /**
-   * KSEB tariff used to turn a bill into units (same figure the solar calculator uses)
+   * A monthly bill turned into units on KSEB's slab tariff (the same one the solar calculator uses)
    */
-  function getTariff() {
+  function unitsForBill(bill) {
     try {
-      const st = window.SOORYAVAMSHI_CONFIG.calculator.states[0];
-      return st.defaultTariff || window.SOORYAVAMSHI_CONFIG.calculator.averageTariffPerUnitInr || 7.2;
-    } catch (e) {
-      return 7.2;
-    }
+      if (window.SvKsebBill) return window.SvKsebBill.unitsForBill(bill);
+    } catch (e) {}
+    return bill / 7.2;
   }
 
   function panelWattage() {
