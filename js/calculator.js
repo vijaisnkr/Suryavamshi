@@ -208,9 +208,10 @@ window.SolarCalculator = (function() {
         ? `Using your typed bill of ₹${fmt(monthlyBill())}. The slider stops at ₹${fmt(SLIDER_MAX_BILL)}; type any bill up to ₹${fmt(MAX_BILL)}.`
         : `Using your typed ${fmt(currentUnits)} units. The slider stops at ${fmt(sliderMaxUnits())} units; type up to ${fmt(maxUnits())}.`;
     }
+    // KSEB bills cover two months, so remind visitors to halve the figure on their bill
     return isBillMode
-      ? `Type any bill up to ₹${fmt(MAX_BILL)} a month, or drag the slider up to ₹${fmt(SLIDER_MAX_BILL)}.`
-      : `Type any amount up to ${fmt(maxUnits())} units a month, or drag the slider.`;
+      ? `KSEB bills cover two months: enter half your bill amount. Drag the slider up to ₹${fmt(SLIDER_MAX_BILL)}, or type up to ₹${fmt(MAX_BILL)}.`
+      : `KSEB bills cover two months: enter half the units on your bill. Type up to ${fmt(maxUnits())}, or drag the slider.`;
   }
 
   // Push currentUnits / currentBill into the slider and the number box
@@ -411,14 +412,17 @@ window.SolarCalculator = (function() {
    */
   function compute(monthlyUnits, stateObj) {
     const config = SOORYAVAMSHI_CONFIG.calculator;
-    const dailyUnits = monthlyUnits / 30;
+    // A year of use spread over 365 days (monthly / 30 overstated the year by 5 days, about 1.4%,
+    // because generation below is counted over 365 days)
+    const dailyUnits = monthlyUnits * 12 / 365;
     const effectiveSunHours = config.baseDailySunHours * stateObj.factor;
     const systemDerate = config.systemPerformanceRatio;
 
     // Required capacity in kWp = Daily Units / (Peak Sun Hours * Derate Factor)
     const rawKw = dailyUnits / (effectiveSunHours * systemDerate);
-    // Round to realistic installer sizing (1 decimal)
-    const recommendedKw = Math.max(1.0, Math.round(rawKw * 10) / 10);
+    // Round UP to the next 0.1 kW: rounding to the nearest could leave the system a little short
+    // of the visitor's use (the small epsilon stops 3.8000000001 becoming 3.9)
+    const recommendedKw = Math.max(1.0, Math.ceil(rawKw * 10 - 1e-9) / 10);
 
     // Generation estimates
     const dailyGen = recommendedKw * effectiveSunHours * systemDerate;
