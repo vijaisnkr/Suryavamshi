@@ -33,6 +33,11 @@ A modern, high-performance, responsive web application for **Suryavamshi Solar P
   - To show a named expert reviewer on every article (recommended for E-E-A-T), fill in `reviewer` in `tools/library/library.yml` and rebuild.
   - After editing, run `python3 tools/library/build.py` (needs `pip install markdown pyyaml`) and commit the regenerated `library/` folder and `index.html`. The build reuses the header and footer of `on-grid-vs-hybrid-solar-kerala.html` and stops with an error if any `[[link]]` points to a page that does not exist.
 
+- **KSEB tariff in the calculator**:
+  - Every bill <-> units figure (calculator, home page estimate, enquiry form) uses KSEB's LT-1A domestic tariff in `js/config.js` (`calculator.ksebTariff`): slab energy charges, fixed charge, 10% duty, fuel surcharge and meter rent, for a bill covering 2 months (default) or 1 month.
+  - Yearly savings are the bill before solar minus the bill after solar with net metering, counting solar against at most 90% of the units (`calculator.solarOffsetCap`).
+  - `.github/workflows/kseb-tariff-check.yml` checks KSEB's tariff page on the 3rd of every month (`tools/kseb-tariff/check_tariff.py`). If the rates changed it opens a pull request updating `js/config.js`; if the page can't be read it opens an issue. The fuel surcharge changes monthly by a few paise and is updated by hand.
+
 ---
 
 ## 🛠️ Technology Stack

@@ -139,7 +139,7 @@ Last reviewed: 2026-12-05
 - Insolation: Energy of sunlight over a day, in kWh/m²/day
 - 1 peak sun hour: 1 kWh/m², or one hour at 1,000 W/m²
 - Kerala: Roughly 4 to 5.5 peak sun hours a day, lower in the monsoon
-- Our calculator assumes: 4.3 peak sun hours, before losses
+- Our calculator assumes: 4.9 peak sun hours on a tilted roof, before losses
 
 Every solar estimate starts with one question: how much sunlight reaches the roof? Two related measurements answer it.
 
@@ -167,7 +167,7 @@ Kerala sits between about 8° and 13° north of the equator, so the sun is high 
 - **Monsoon months** bring heavy cloud and lower output, though panels keep producing on overcast days. See our [monsoon guide](https://suryavamshi.com/solar-panels-monsoon-kerala.html).
 - **Year-round**, Kerala rooftops typically receive roughly 4 to 5.5 peak sun hours a day, varying by place, season and year.
 
-**Note:** Our [solar calculator](https://suryavamshi.com/calculator.html) assumes 4.3 peak sun hours and a performance ratio of 82%. That gives about 3.5 kWh per kWp per day, a deliberately careful figure. Actual generation depends on your site.
+**Note:** Our [solar calculator](https://suryavamshi.com/calculator.html) assumes 4.9 peak sun hours on a tilted roof, averaged over the whole year including the monsoon, and a performance ratio of 82%. That gives about 4 kWh per kWp per day, in line with what our own 3 kW systems make (about 350 units a month). Actual generation depends on your site.
 
 ### Where to look up sunlight data
 
@@ -207,7 +207,7 @@ The single most useful number in solar is how many units (kWh) a system will pro
 - **Peak sun hours** is the day's sunlight expressed as hours of full-strength sun. See [Sunlight, irradiance and peak sun hours](https://suryavamshi.com/library/sunlight-and-peak-sun-hours.html).
 - **Performance ratio** (PR) is the share of that ideal energy that actually reaches your meter after all losses.
 
-Example: a 3 kWp system, 4.3 peak sun hours and a PR of 0.82 gives 3 × 4.3 × 0.82 ≈ 10.6 kWh a day, or about 320 units a month. Our own 3 kW proposals quote about 11 to 12 units a day averaged across the year, around 350 a month. See the [3 kW system guide](https://suryavamshi.com/3kw-solar-system-kerala.html).
+Example: a 3 kWp system, 4.3 peak sun hours and a PR of 0.82 gives 3 × 4.3 × 0.82 ≈ 10.6 kWh a day, or about 320 units a month. Our own 3 kW proposals quote about 11 to 12 units a day averaged across the year, around 350 a month, and our [solar calculator](https://suryavamshi.com/calculator.html) uses 4.9 peak sun hours on a tilted roof (about 4 units per kW a day) to match. See the [3 kW system guide](https://suryavamshi.com/3kw-solar-system-kerala.html).
 
 ### Where the losses go
 
@@ -1689,7 +1689,7 @@ URL: https://suryavamshi.com/library/solar-cost-and-payback.html
 Topic: Cost & finance
 Last reviewed: 2026-12-05
 
-**How long does it take for solar panels to pay for themselves?** Simple payback is the net cost after subsidy divided by annual savings. As an illustration only, a 3 kW home system costing about ₹1,27,000 after the ₹78,000 subsidy and offsetting about 4,200 units a year at ₹7.20 a unit pays back in a little over four years. Your result depends on tariff slab, use, roof and export.
+**How long does it take for solar panels to pay for themselves?** Simple payback is the net cost after subsidy divided by annual savings. As an illustration only, a home using 350 units a month pays KSEB about ₹38,500 a year. A 3 kW system costing about ₹1,27,000 after the ₹78,000 subsidy could save about ₹36,000 of that, a payback of about three and a half years. Your result depends on your tariff slab, use, roof and export.
 
 - Indicative 3 kW home price: About ₹2,05,000 before subsidy (our standard proposal)
 - After PM Surya Ghar subsidy: About ₹1,27,000
@@ -1731,7 +1731,7 @@ For homes using DCR panels, PM Surya Ghar pays up to ₹78,000. A ₹2,05,000 3 
 
 > **Payback (years) ≈ net cost ÷ annual savings**
 
-**Illustration only:** a 3 kW system producing about 350 units a month (4,200 a year), all of which offset units valued at ₹7.20 each, saves about ₹30,000 a year. At a net cost of ₹1,27,000, simple payback is a little over 4 years. Your result will differ with your tariff slab, consumption, roof and how much you export.
+**Illustration only:** a home using 350 units a month pays KSEB about ₹3,210 a month on the 2025–27 domestic tariff (non-telescopic rate of ₹7.60 a unit, fixed charge, 10% duty, fuel surcharge and meter rent), or about ₹38,500 a year. If a 3 kW system covers 90% of those units, the bill falls to the fixed charge and a few cheap units, about ₹190 a month, saving about ₹36,000 a year. At a net cost of ₹1,27,000, simple payback is about three and a half years. Your result will differ with your tariff slab, consumption, roof and how much you export. Our [solar calculator](https://suryavamshi.com/calculator.html) does this sum for your own bill.
 
 ### Cost per unit over the system's life
 

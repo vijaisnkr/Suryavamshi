@@ -4,7 +4,7 @@ summary: What makes up the price of a rooftop system, how savings are calculated
 seo_title: "Solar Panel Cost and Payback Period in Kerala | Suryavamshi"
 description: "What rooftop solar costs in Kerala, how savings and payback are calculated, cost per unit over the system's life, and what lengthens payback."
 question: "How long does it take for solar panels to pay for themselves?"
-answer: "Simple payback is the net cost after subsidy divided by annual savings. As an illustration only, a 3 kW home system costing about ₹1,27,000 after the ₹78,000 subsidy and offsetting about 4,200 units a year at ₹7.20 a unit pays back in a little over four years. Your result depends on tariff slab, use, roof and export."
+answer: "Simple payback is the net cost after subsidy divided by annual savings. As an illustration only, a home using 350 units a month pays KSEB about ₹38,500 a year. A 3 kW system costing about ₹1,27,000 after the ₹78,000 subsidy could save about ₹36,000 of that, a payback of about three and a half years. Your result depends on your tariff slab, use, roof and export."
 faq:
   - q: "How much does a 3 kW solar system cost in Kerala?"
     a: "Our standard proposal lists an indicative ₹2,05,000 for design, supply, installation and commissioning, about ₹1,27,000 after the ₹78,000 PM Surya Ghar subsidy. KSEB fees are extra."
@@ -60,7 +60,7 @@ For homes using DCR panels, PM Surya Ghar pays up to ₹78,000. A ₹2,05,000 3 
 
 > **Payback (years) ≈ net cost ÷ annual savings**
 
-**Illustration only:** a 3 kW system producing about 350 units a month (4,200 a year), all of which offset units valued at ₹7.20 each, saves about ₹30,000 a year. At a net cost of ₹1,27,000, simple payback is a little over 4 years. Your result will differ with your tariff slab, consumption, roof and how much you export.
+**Illustration only:** a home using 350 units a month pays KSEB about ₹3,210 a month on the 2025–27 domestic tariff (non-telescopic rate of ₹7.60 a unit, fixed charge, 10% duty, fuel surcharge and meter rent), or about ₹38,500 a year. If a 3 kW system covers 90% of those units, the bill falls to the fixed charge and a few cheap units, about ₹190 a month, saving about ₹36,000 a year. At a net cost of ₹1,27,000, simple payback is about three and a half years. Your result will differ with your tariff slab, consumption, roof and how much you export. Our [[guide:calculator|solar calculator]] does this sum for your own bill.
 
 ## Cost per unit over the system's life
 

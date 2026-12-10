@@ -22,7 +22,7 @@ facts:
   - Insolation: Energy of sunlight over a day, in kWh/m²/day
   - 1 peak sun hour: 1 kWh/m², or one hour at 1,000 W/m²
   - Kerala: Roughly 4 to 5.5 peak sun hours a day, lower in the monsoon
-  - Our calculator assumes: 4.3 peak sun hours, before losses
+  - Our calculator assumes: 4.9 peak sun hours on a tilted roof, before losses
 see_also: [how-much-power-does-solar-produce, roof-orientation-tilt-and-shading, "guide:monsoon"]
 sources:
   - title: "NREL PVWatts Calculator (free generation estimates for any location)"
@@ -56,7 +56,7 @@ Kerala sits between about 8° and 13° north of the equator, so the sun is high 
 - **Monsoon months** bring heavy cloud and lower output, though panels keep producing on overcast days. See our [[guide:monsoon|monsoon guide]].
 - **Year-round**, Kerala rooftops typically receive roughly 4 to 5.5 peak sun hours a day, varying by place, season and year.
 
-**Note:** Our [[guide:calculator|solar calculator]] assumes 4.3 peak sun hours and a performance ratio of 82%. That gives about 3.5 kWh per kWp per day, a deliberately careful figure. Actual generation depends on your site.
+**Note:** Our [[guide:calculator|solar calculator]] assumes 4.9 peak sun hours on a tilted roof, averaged over the whole year including the monsoon, and a performance ratio of 82%. That gives about 4 kWh per kWp per day, in line with what our own 3 kW systems make (about 350 units a month). Actual generation depends on your site.
 
 ## Where to look up sunlight data
 

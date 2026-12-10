@@ -38,7 +38,7 @@ The single most useful number in solar is how many units (kWh) a system will pro
 - **Peak sun hours** is the day's sunlight expressed as hours of full-strength sun. See [[sunlight-and-peak-sun-hours]].
 - **Performance ratio** (PR) is the share of that ideal energy that actually reaches your meter after all losses.
 
-Example: a 3 kWp system, 4.3 peak sun hours and a PR of 0.82 gives 3 × 4.3 × 0.82 ≈ 10.6 kWh a day, or about 320 units a month. Our own 3 kW proposals quote about 11 to 12 units a day averaged across the year, around 350 a month. See the [[guide:3kw|3 kW system guide]].
+Example: a 3 kWp system, 4.3 peak sun hours and a PR of 0.82 gives 3 × 4.3 × 0.82 ≈ 10.6 kWh a day, or about 320 units a month. Our own 3 kW proposals quote about 11 to 12 units a day averaged across the year, around 350 a month, and our [[guide:calculator|solar calculator]] uses 4.9 peak sun hours on a tilted roof (about 4 units per kW a day) to match. See the [[guide:3kw|3 kW system guide]].
 
 ## Where the losses go
 

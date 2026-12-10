@@ -266,7 +266,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="css/daylight.css?v=13.8">
+  <link rel="stylesheet" href="css/daylight.css?v=13.9">
   <link rel="stylesheet" href="css/library.css?v=1.0">
 
 </head>
@@ -392,13 +392,13 @@
         <p class="lede" data-reveal style="--d:3">Rooftop solar engineered for Kerala’s rain and coastal wind, with KSEB net metering and your ₹78,000 PM Surya Ghar subsidy handled for you.</p>
         <div class="hero-quick" data-reveal style="--d:4">
             <form id="quickCalc" action="calculator.html" method="get">
-              <label for="quickBill">Your monthly KSEB bill in rupees</label>
+              <label for="quickBill">Your KSEB bill in rupees</label>
               <span class="cur" aria-hidden="true">₹</span>
-              <input type="number" id="quickBill" name="bill" min="1" max="200000" step="1" inputmode="numeric" placeholder="Your monthly bill">
-              <span class="per">/ month</span>
+              <input type="number" id="quickBill" name="bill" min="1" max="400000" step="1" inputmode="numeric" placeholder="Your KSEB bill">
+              <select class="per-pick" id="quickMonths" name="months" aria-label="Your bill covers"><option value="2" selected>/ 2 months</option><option value="1">/ month</option></select>
               <button class="btn btn-sun" type="submit">Get my system size <svg class="ic"><use href="#i-arrow"/></svg></button>
             </form>
-          <p class="out" id="quickOut" aria-live="polite">KSEB bills cover two months, so type half your bill. Works for any bill up to ₹2,00,000.</p>
+          <p class="out" id="quickOut" aria-live="polite">Type the amount on your KSEB bill. Most homes are billed every 2 months.</p>
         </div>
       </div>
     </section>
@@ -767,11 +767,11 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/config.js?v=12.4"></script>
-  <script src="js/calculator.js?v=12.7"></script>
+  <script src="js/config.js?v=12.5"></script>
+  <script src="js/calculator.js?v=13.0"></script>
   <script src="js/library.js?v=1.0"></script>
   <script src="js/app.js?v=12.3"></script>
-  <script src="js/premium.js?v=12.9"></script>
+  <script src="js/premium.js?v=13.0"></script>
   <script src="js/analytics.js?v=1.7"></script>
 </body>
 </html>
