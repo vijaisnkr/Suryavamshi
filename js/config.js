@@ -48,29 +48,52 @@ const SOORYAVAMSHI_CONFIG = {
     // including renewables, FY 2023-24 = 0.727 t CO2 per MWh
     co2OffsetPerKwhKg: 0.727,
 
-    // KSEB LT-1A domestic tariff (KSERC schedule of 05.12.2024, rates in force 01.04.2025 to 31.03.2027).
-    // Monthly figures; KSEB bills every two months, so a two-month bill is twice these.
+    // KSEB bills most homes every 2 months, so the calculator reads a typed bill or units
+    // as covering 2 months unless the visitor picks "1 month"
+    defaultBillingMonths: 2,
+    // Savings count solar against at most this share of the units a home uses: Time-of-Day
+    // timing, cloudy spells and surplus settled at KSEB's lower rate mean bills rarely reach zero
+    solarOffsetCap: 0.9,
+
+    // KSEB LT-1A domestic tariff used for every bill <-> units figure on the site (SV_KSEB_BILL below).
+    // Slab limits are units a month (upTo null = no upper limit); fixed charges are Rs a month.
     // Up to 250 units a month: telescopic (each block at its own rate).
     // Above 250 units: non-telescopic (every unit at the rate of the band the total falls in).
-    // Fixed charges are single phase. Electricity duty is 10% of the energy charge.
+    // Electricity duty is 10% of the energy charge. Fuel surcharge changes every month.
+    // Everything between the KSEB_TARIFF markers must stay valid JSON: the monthly check
+    // (.github/workflows/kseb-tariff-check.yml) reads it and proposes updates.
+    // KSEB_TARIFF:START
     ksebTariff: {
-      telescopicLimit: 250,
-      telescopic: [
-        { upTo: 50,  rate: 3.35, fixed: 50 },
-        { upTo: 100, rate: 4.25, fixed: 85 },
-        { upTo: 150, rate: 5.35, fixed: 105 },
-        { upTo: 200, rate: 7.20, fixed: 140 },
-        { upTo: 250, rate: 8.50, fixed: 160 }
+      "category": "LT-1A Domestic",
+      "effectiveFrom": "2025-04-01",
+      "effectiveTo": "2027-03-31",
+      "lastChecked": "2026-12-10",
+      "source": "KSERC tariff order dated 05.12.2024; KSEB tariff revision circular dated 22.03.2025",
+      "sourceUrl": "https://kseb.in/articledetail/eyJpdiI6Ii83VFNwbUpLUFJsT1BIaVdsck1iSGc9PSIsInZhbHVlIjoiRVQxaXJ2RmMxN0E4akJjSWc1QStuZz09IiwibWFjIjoiZDVkMDA0YTUwZmQyMjRlOTIzYTBiNjQ2NGY2ZTI2NWUxMTczZTMwM2IyNTJmM2I1MTlmN2Y1YzU3ODc1ZjU4ZiIsInRhZyI6IiJ9",
+      "telescopicLimit": 250,
+      "telescopic": [
+        { "upTo": 50, "rate": 3.35, "fixedSingle": 50, "fixedThree": 130 },
+        { "upTo": 100, "rate": 4.25, "fixedSingle": 85, "fixedThree": 175 },
+        { "upTo": 150, "rate": 5.35, "fixedSingle": 105, "fixedThree": 205 },
+        { "upTo": 200, "rate": 7.20, "fixedSingle": 140, "fixedThree": 215 },
+        { "upTo": 250, "rate": 8.50, "fixedSingle": 160, "fixedThree": 235 }
       ],
-      nonTelescopic: [
-        { upTo: 300,      rate: 6.75, fixed: 220 },
-        { upTo: 350,      rate: 7.60, fixed: 240 },
-        { upTo: 400,      rate: 7.95, fixed: 260 },
-        { upTo: 500,      rate: 8.25, fixed: 285 },
-        { upTo: Infinity, rate: 9.20, fixed: 310 }
+      "nonTelescopic": [
+        { "upTo": 300, "rate": 6.75, "fixedSingle": 220, "fixedThree": 240 },
+        { "upTo": 350, "rate": 7.60, "fixedSingle": 240, "fixedThree": 250 },
+        { "upTo": 400, "rate": 7.95, "fixedSingle": 260, "fixedThree": 260 },
+        { "upTo": 500, "rate": 8.25, "fixedSingle": 285, "fixedThree": 285 },
+        { "upTo": null, "rate": 9.20, "fixedSingle": 310, "fixedThree": 310 }
       ],
-      electricityDuty: 0.10
+      "electricityDuty": 0.10,
+      "fuelSurcharge": { "monthly": 0.11, "bimonthly": 0.08, "appliesTo": "bills issued in December 2026" },
+      "meterRent": { "single": 6, "three": 15 },
+      "phase": "single",
+      "knownPageDifferences": [
+        { "slab": "0-500", "field": "fixedSingle", "page": 286, "note": "KSEB's tariff web page shows Rs 286; the tariff revision circular of 22.03.2025 says Rs 285" }
+      ]
     },
+    // KSEB_TARIFF:END
 
     // Regional insolation adjustment factors. We install in Kerala only,
     // so the calculator's region menu lists Kerala only.
@@ -798,44 +821,79 @@ if (typeof window !== 'undefined') {
 }
 
 /**
- * KSEB monthly bill <-> units, on the slab tariff above.
- * Used by the calculator, the home page estimate and the contact form, so all three agree.
+ * KSEB bill <-> units on the tariff above: slab energy charge, fixed charge, 10% duty,
+ * fuel surcharge and meter rent, for a bill covering 1 month or 2 months (slabs apply to
+ * the monthly average, as KSEB bills them). Used by the calculator, the home page estimate
+ * and the contact form, so all three agree.
+ * Not modelled: Time-of-Day billing (homes above 250 units a month with a ToD meter pay 10%
+ * less in the day and 25% more from 6 to 10 pm), BPL and other concessions.
  */
 const SV_KSEB_BILL = (function() {
   const T = SOORYAVAMSHI_CONFIG.calculator.ksebTariff;
+  const C = SOORYAVAMSHI_CONFIG.calculator;
 
-  // Monthly bill in Rs for this many units: energy charge + 10% duty + fixed charge
-  function billForUnits(units) {
-    units = Math.max(0, units || 0);
-    let energy = 0, fixed = 0;
-    if (units <= T.telescopicLimit) {
-      let prev = 0;
-      for (const s of T.telescopic) {
-        if (units > prev) energy += (Math.min(units, s.upTo) - prev) * s.rate;
-        if (units <= s.upTo) { fixed = s.fixed; break; }
-        prev = s.upTo;
-      }
-    } else {
-      const s = T.nonTelescopic.find(b => units <= b.upTo);
-      energy = units * s.rate;
-      fixed = s.fixed;
-    }
-    return energy * (1 + T.electricityDuty) + fixed;
+  function slabFor(u) {
+    const rows = u <= T.telescopicLimit ? T.telescopic : T.nonTelescopic;
+    return rows.find(s => s.upTo == null || u <= s.upTo) || rows[rows.length - 1];
   }
 
-  // Units a month behind a monthly bill. The bill rises with units (with jumps at 250, 300 ...),
-  // so a binary search finds it; a bill that falls inside a jump maps to the band's edge.
-  function unitsForBill(bill) {
-    if (!(bill > billForUnits(0))) return 0;
+  // Energy charge for one month of u units
+  function energyForMonth(u) {
+    if (u > T.telescopicLimit) return u * slabFor(u).rate;
+    let energy = 0, prev = 0;
+    for (const s of T.telescopic) {
+      if (u <= prev) break;
+      energy += (Math.min(u, s.upTo) - prev) * s.rate;
+      prev = s.upTo;
+    }
+    return energy;
+  }
+
+  // The bill, part by part, for an average of `units` a month over `months` (1 or 2)
+  function breakdown(units, months, phase) {
+    const m = months === 2 ? 2 : 1;
+    const u = Math.max(0, units || 0);
+    const three = (phase || T.phase) === 'three';
+    const slab = slabFor(u);
+    const energy = energyForMonth(u) * m;
+    const fixed = (three ? slab.fixedThree : slab.fixedSingle) * m;
+    const duty = energy * T.electricityDuty;
+    const fuel = u * m * (T.fuelSurcharge ? (m === 2 ? T.fuelSurcharge.bimonthly : T.fuelSurcharge.monthly) || 0 : 0);
+    const meterRent = (T.meterRent ? (three ? T.meterRent.three : T.meterRent.single) || 0 : 0) * m;
+    const total = energy + fixed + duty + fuel + meterRent;
+    return { months: m, monthlyUnits: u, periodUnits: u * m, telescopic: u <= T.telescopicLimit, slabRate: slab.rate,
+      energy, fixed, duty, fuel, meterRent, total };
+  }
+
+  // Bill in Rs for an average of `units` a month, for a bill covering `months` (default 1)
+  function billForUnits(units, months, phase) {
+    return breakdown(units, months, phase).total;
+  }
+
+  // Units a month behind a bill covering `months` (default 1). The bill rises with units
+  // (with jumps at 250, 300 ...), so a binary search finds it; a bill inside a jump maps to the band's edge.
+  function unitsForBill(bill, months, phase) {
+    if (!(bill > billForUnits(0, months, phase))) return 0;
     let lo = 0, hi = 100000;
     for (let i = 0; i < 60; i++) {
       const mid = (lo + hi) / 2;
-      if (billForUnits(mid) < bill) lo = mid; else hi = mid;
+      if (billForUnits(mid, months, phase) < bill) lo = mid; else hi = mid;
     }
     return hi;
   }
 
-  return { billForUnits, unitsForBill };
+  // Yearly saving with net metering: the bill before solar (as typed, or worked out from the units)
+  // minus the bill for what the home still draws after solar. Solar is counted against at most
+  // solarOffsetCap of the units; surplus beyond that isn't counted (KSEB pays a much lower rate for it).
+  function yearlySaving(monthlyUnits, monthlySolarUnits, months, billBefore, phase) {
+    const m = months === 2 ? 2 : 1;
+    const solar = Math.min(monthlySolarUnits, monthlyUnits * (C.solarOffsetCap > 0 ? C.solarOffsetCap : 1));
+    const before = billBefore > 0 ? billBefore : billForUnits(monthlyUnits, m, phase);
+    const after = billForUnits(Math.max(0, monthlyUnits - solar), m, phase);
+    return { before, after, yearlyBill: before * 12 / m, yearlySaving: Math.max(0, before - after) * 12 / m };
+  }
+
+  return { billForUnits, unitsForBill, breakdown, yearlySaving, tariff: () => T };
 })();
 if (typeof window !== 'undefined') {
   window.SvKsebBill = SV_KSEB_BILL;

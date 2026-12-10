@@ -1201,3 +1201,16 @@ html.sv-consent-open body { padding-bottom: var(--sv-consent-space, 0px); }
   .sv-consent { width: auto; }
 }
 /* === end cookie banner === */
+
+/* Calculator: billing period (2 months / 1 month) */
+.seg.left::before { transform: none; }
+.period-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.seg.seg-sm { grid-template-columns: 1fr 1fr; min-width: 220px; }
+.seg.seg-sm button { min-height: 38px; font-size: .86rem; padding: 0 14px; }
+.period-note { color: var(--fg-muted); font-size: .86rem; }
+.formula-h { margin: 16px 0 0; font-weight: 700; color: var(--sun-2); }
+.hero-quick select.per-pick { flex: none; appearance: none; -webkit-appearance: none; border: 0; border-radius: 999px; padding: 6px 22px 6px 8px; background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23ffffffb0' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 8px center; color: rgba(255, 255, 255, .78); font: 600 .9rem var(--sans); cursor: pointer; }
+.hero-quick select.per-pick:hover { color: #fff; background-color: rgba(255, 255, 255, .08); }
+.hero-quick select.per-pick:focus-visible { outline: 2px solid var(--sun-2); outline-offset: 2px; }
+.hero-quick select.per-pick option { color: #0B1B2E; }
+.formula dl .bd-note { grid-column: 1 / -1; font-weight: 500; color: rgba(244, 247, 251, .7); margin-top: 4px; }

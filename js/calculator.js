@@ -11,23 +11,26 @@
  * carries it (and opens the form on this page, prefilled), the result can be
  * sent on WhatsApp, savings never exceed 90% of the bill (fixed charges and
  * meter rent stay), and Bill <-> Units switching keeps the typed bill.
+ * v9: bills and units are worked out with KSEB's slab tariff (SvKsebBill and the
+ * rates in js/config.js) instead of a flat Rs 7.20 a unit, with fuel surcharge and meter rent. The visitor says
+ * whether the bill covers two months (the default, as KSEB bills most homes)
+ * or one, and the typed figure (bill or units) is for that period. Yearly
+ * savings are the bill before solar minus the bill after solar.
  */
 
 window.SolarCalculator = (function() {
-  const MAX_BILL = 200000;   // Rs per month, top of the typed range
-  const SLIDER_MAX_BILL = 10000; // Rs per month, right end of the slider
+  const MAX_BILL = 200000;   // Rs per month, top of the typed range (doubled for a two-month bill)
+  const SLIDER_MAX_BILL = 10000; // Rs per month, right end of the slider (doubled for a two-month bill)
   const MIN_UNITS = 50;      // left end of the slider
   const SLIDER_STEPS = 1000; // slider resolution (positions, not units)
   const WA_NUMBER = '919061626868';
-  // Solar can clear up to about 90% of a KSEB bill: fixed charges and meter rent stay
-  // (the same "up to 90%" the home page uses). Shown savings never go above this share of the bill.
-  const SAVINGS_SHARE = 0.9;
   // Booking buttons on this page: header, phone menu, phone bottom bar, closing band and the result button
   const BOOKING_LINKS = '.header-cta, .drawer-foot a.btn-sun, .mobile-bar a.primary, .closing a.btn-sun, #calcAssessmentBtn';
 
   // Internal state
-  let currentUnits = 400; // Default units
-  let currentBill = null; // Exact bill typed in bill mode
+  let currentUnits = 400; // Average units a month (the typed figure may be for two months)
+  let currentBill = null; // Exact bill typed in bill mode, for the billing period
+  let billMonths = 2;     // The bill or units typed cover 2 months (KSEB's usual) or 1
   let currentStateIndex = 0; // Default Kerala
   let isBillMode = false;
   let billMemo = null;    // the bill typed before switching to Units, so switching back restores it exactly
@@ -48,6 +51,9 @@ window.SolarCalculator = (function() {
       hint: document.getElementById('calcInputHint'),
       ticks: document.getElementById('calcTicks'),
       modeSeg: document.getElementById('calcModeSeg'),
+      periodSeg: document.getElementById('calcPeriodSeg'),
+      periodBtns: document.querySelectorAll('#calcPeriodSeg [data-months]'),
+      billBreakdown: document.getElementById('calcBillBreakdown'),
       fieldLabel: document.querySelector('.calc-field-label'),
       stateSelect: document.getElementById('calcStateSelect'),
       tabUnits: document.getElementById('tabUnitsMode'),
@@ -88,6 +94,8 @@ window.SolarCalculator = (function() {
     elements.slider.max = SLIDER_STEPS;
     elements.slider.step = 1;
 
+    // KSEB bills most homes every 2 months, so a typed bill or units cover 2 months unless the visitor says otherwise
+    setPeriod(SOORYAVAMSHI_CONFIG.calculator.defaultBillingMonths === 1 ? 1 : 2, true);
     populateStates();
     bindEvents();
     applyUrlParams();
@@ -103,15 +111,20 @@ window.SolarCalculator = (function() {
     try { params = new URLSearchParams(window.location.search); } catch (e) { params = null; }
     const bill = params ? parseFloat(params.get('bill')) : NaN;
     const units = params ? parseFloat(params.get('units')) : NaN;
+    // ?months=1 or 2: the period the bill covers (links from older pages meant one month)
+    const months = params ? parseInt(params.get('months'), 10) : NaN;
+    if (months === 1 || months === 2) setPeriod(months, true);
+    else if (bill > 0) setPeriod(1, true);
     if (bill > 0) {
       setMode(true);
-      currentBill = Math.round(Math.min(bill, MAX_BILL));
+      currentBill = Math.round(Math.min(bill, maxBill()));
       currentUnits = unitsFor(currentBill);
       userSet = true;
-      if (bill > MAX_BILL) setHint(`The calculator goes up to ₹${fmt(MAX_BILL)} a month, so we've used ₹${fmt(MAX_BILL)}.`, true);
+      if (bill > maxBill()) setHint(`The calculator goes up to ₹${fmt(maxBill())} ${periodWords()}, so we've used ₹${fmt(maxBill())}.`, true);
       else setHint(defaultHint());
     } else if (units > 0) {
       setMode(false);
+      // ?units= is always units a month
       currentUnits = Math.round(Math.min(units, maxUnits()));
       userSet = true;
       setHint(defaultHint());
@@ -123,18 +136,24 @@ window.SolarCalculator = (function() {
 
   /* ---------- Range helpers ---------- */
 
-  // Bills follow KSEB's slab tariff (config.js), not a flat rate per unit
-  function billFor(units) { return window.SvKsebBill.billForUnits(units); }
-  function unitsFor(bill) { return window.SvKsebBill.unitsForBill(bill); }
+  // KSEB bill (Rs) for the billing period, for an average of `units` a month (KSEB slab tariff in config.js)
+  function billFor(units) { return Math.round(window.SvKsebBill.billForUnits(units, billMonths)); }
 
-  // Highest monthly consumption the calculator covers: a Rs 2,00,000 bill
+  // Average units a month behind a bill (Rs) for the billing period
+  function unitsFor(bill) { return window.SvKsebBill.unitsForBill(bill, billMonths); }
+
+  function maxBill() { return MAX_BILL * billMonths; }
+  function sliderMaxBill() { return SLIDER_MAX_BILL * billMonths; }
+  function periodWords() { return billMonths === 2 ? 'for 2 months' : 'a month'; }
+
+  // Highest monthly consumption the calculator covers: a Rs 2,00,000 monthly bill
   function maxUnits() {
-    return Math.round(unitsFor(MAX_BILL));
+    return Math.round(unitsFor(maxBill()));
   }
 
-  // Right end of the slider in units: a Rs 10,000 bill at the selected tariff
+  // Right end of the slider in units: a Rs 10,000 monthly bill (Rs 20,000 for 2 months)
   function sliderMaxUnits() {
-    return Math.round(unitsFor(SLIDER_MAX_BILL));
+    return Math.round(unitsFor(sliderMaxBill()));
   }
 
   // Straight-line slider: position 0..SLIDER_STEPS <-> units MIN_UNITS..sliderMaxUnits()
@@ -147,14 +166,19 @@ window.SolarCalculator = (function() {
     return Math.round(Math.max(0, Math.min(1, p)) * SLIDER_STEPS);
   }
 
-  // The monthly bill shown and used for savings: the typed bill, or the KSEB bill for these units
-  function monthlyBill() {
+  // The bill for the billing period, shown and used for savings: the typed bill, or KSEB's bill for these units
+  function periodBill() {
     return isBillMode && currentBill != null ? currentBill : billFor(currentUnits);
+  }
+
+  // Units for the billing period (what the visitor reads on the bill)
+  function periodUnits() {
+    return currentUnits * billMonths;
   }
 
   // True when the typed value is beyond the slider's right end
   function isAboveSlider() {
-    return isBillMode ? monthlyBill() > SLIDER_MAX_BILL : currentUnits > sliderMaxUnits();
+    return isBillMode ? periodBill() > sliderMaxBill() : currentUnits > sliderMaxUnits();
   }
 
   // Round slider values to steps people would actually type
@@ -186,10 +210,10 @@ window.SolarCalculator = (function() {
     const labels = [0, 1 / 3, 2 / 3, 1].map((t, i) => {
       const u = unitsFromPosition(t * SLIDER_STEPS);
       if (isBillMode) {
-        const bill = i === 3 ? SLIDER_MAX_BILL : niceRound(billFor(u));
+        const bill = i === 3 ? sliderMaxBill() : niceRound(billFor(u));
         return fmtShortInr(bill);
       }
-      const val = i === 3 ? sliderMaxUnits() : niceRound(u);
+      const val = i === 3 ? Math.round(sliderMaxUnits() * billMonths) : niceRound(u * billMonths);
       return i === 3 ? `${fmt(val)} Units` : fmt(val);
     });
     elements.ticks.innerHTML = labels.map(l => `<span>${l}</span>`).join('');
@@ -204,13 +228,12 @@ window.SolarCalculator = (function() {
   function defaultHint() {
     if (isAboveSlider()) {
       return isBillMode
-        ? `Using your typed bill of ₹${fmt(monthlyBill())}. The slider stops at ₹${fmt(SLIDER_MAX_BILL)}; type any bill up to ₹${fmt(MAX_BILL)}.`
-        : `Using your typed ${fmt(currentUnits)} units. The slider stops at ${fmt(sliderMaxUnits())} units; type up to ${fmt(maxUnits())}.`;
+        ? `Using your typed bill of ₹${fmt(periodBill())}. The slider stops at ₹${fmt(sliderMaxBill())}; type any bill up to ₹${fmt(maxBill())}.`
+        : `Using your typed ${fmt(periodUnits())} units. The slider stops at ${fmt(sliderMaxUnits() * billMonths)} units; type up to ${fmt(maxUnits() * billMonths)}.`;
     }
-    // KSEB bills cover two months, so remind visitors to halve the figure on their bill
     return isBillMode
-      ? `KSEB bills cover two months: enter half your bill amount. Drag the slider up to ₹${fmt(SLIDER_MAX_BILL)}, or type up to ₹${fmt(MAX_BILL)}.`
-      : `KSEB bills cover two months: enter half the units on your bill. Type up to ${fmt(maxUnits())}, or drag the slider.`;
+      ? `Type any bill up to ₹${fmt(maxBill())} ${periodWords()}, or drag the slider up to ₹${fmt(sliderMaxBill())}.`
+      : `Type the units on your bill (up to ${fmt(maxUnits() * billMonths)} ${periodWords()}), or drag the slider.`;
   }
 
   // Push currentUnits / currentBill into the slider and the number box
@@ -218,15 +241,15 @@ window.SolarCalculator = (function() {
     elements.slider.value = positionFromUnits(currentUnits);
     elements.slider.classList.toggle('over', isAboveSlider());
     // Screen readers hear the bill or units, not the slider's position number
-    elements.slider.setAttribute('aria-label', isBillMode ? 'Monthly bill' : 'Monthly units');
+    elements.slider.setAttribute('aria-label', isBillMode ? `KSEB bill ${periodWords()}` : `Units ${periodWords()}`);
     elements.slider.setAttribute('aria-valuetext', isBillMode
-      ? `₹${fmt(monthlyBill())} a month`
-      : `${fmt(currentUnits)} units a month`);
+      ? `₹${fmt(periodBill())} ${periodWords()}`
+      : `${fmt(periodUnits())} units ${periodWords()}`);
     updateSliderProgress();
     if (!skipNumberBox) {
-      elements.numberInput.value = isBillMode ? Math.round(monthlyBill()) : Math.round(currentUnits);
+      elements.numberInput.value = isBillMode ? Math.round(periodBill()) : Math.round(periodUnits());
     }
-    elements.numberInput.max = isBillMode ? MAX_BILL : maxUnits();
+    elements.numberInput.max = isBillMode ? maxBill() : maxUnits() * billMonths;
     elements.presetPills.forEach(p => {
       const on = !isBillMode && parseInt(p.getAttribute('data-units'), 10) === Math.round(currentUnits);
       p.classList.toggle('active', on);
@@ -258,13 +281,14 @@ window.SolarCalculator = (function() {
     // Slider: straight-line position -> units
     const onSliderUpdate = function(e) {
       const pos = parseInt(e.target.value, 10);
-      const units = niceRound(unitsFromPosition(pos));
+      // Round to figures people would type: units on the bill, or rupees
+      const units = niceRound(unitsFromPosition(pos) * billMonths) / billMonths;
       currentUnits = Math.max(MIN_UNITS, Math.min(sliderMaxUnits(), units));
-      currentBill = isBillMode ? Math.min(SLIDER_MAX_BILL, niceRound(billFor(currentUnits))) : null;
+      currentBill = isBillMode ? Math.min(sliderMaxBill(), niceRound(billFor(currentUnits))) : null;
       billMemo = null;
       if (pos >= SLIDER_STEPS) {
-        // The right end is exactly Rs 10,000 (or its units)
-        if (isBillMode) { currentBill = SLIDER_MAX_BILL; currentUnits = unitsFor(SLIDER_MAX_BILL); }
+        // The right end is exactly Rs 10,000 a month (or its units)
+        if (isBillMode) { currentBill = sliderMaxBill(); currentUnits = unitsFor(currentBill); }
         else currentUnits = sliderMaxUnits();
       } else if (isBillMode) {
         currentUnits = unitsFor(currentBill);
@@ -281,10 +305,10 @@ window.SolarCalculator = (function() {
       const raw = String(e.target.value).replace(/[^\d.]/g, '');
       const val = parseFloat(raw);
       if (isNaN(val) || val <= 0) {
-        setHint(isBillMode ? 'Enter your monthly bill in ₹.' : 'Enter your monthly units.', true);
+        setHint(isBillMode ? `Enter your KSEB bill ${periodWords()} in ₹.` : `Enter the units on your bill (${periodWords()}).`, true);
         return;
       }
-      const cap = isBillMode ? MAX_BILL : maxUnits();
+      const cap = isBillMode ? maxBill() : maxUnits() * billMonths;
       const used = Math.min(val, cap);
       billMemo = null;
       if (isBillMode) {
@@ -292,13 +316,13 @@ window.SolarCalculator = (function() {
         currentUnits = unitsFor(used);
       } else {
         currentBill = null;
-        currentUnits = used;
+        currentUnits = used / billMonths;
       }
       if (val > cap) {
         elements.slider.classList.add('over');
         setHint(isBillMode
-          ? `The calculator goes up to ₹${fmt(MAX_BILL)} a month, so we've used ₹${fmt(MAX_BILL)}.`
-          : `The calculator goes up to ${fmt(cap)} units a month, so we've used ${fmt(cap)}.`, true);
+          ? `The calculator goes up to ₹${fmt(cap)} ${periodWords()}, so we've used ₹${fmt(cap)}.`
+          : `The calculator goes up to ${fmt(cap)} units ${periodWords()}, so we've used ${fmt(cap)}.`, true);
       } else {
         setHint(defaultHint());
       }
@@ -337,12 +361,28 @@ window.SolarCalculator = (function() {
       });
     }
 
+    // Billing period: the typed bill or units cover 2 months (default) or 1 month.
+    // The typed figure stays as it is; only what it means changes.
+    if (elements.periodSeg) {
+      elements.periodBtns.forEach(btn => btn.addEventListener('click', function() {
+        const m = parseInt(this.getAttribute('data-months'), 10);
+        if (m !== billMonths) { setPeriod(m); scheduleSummary(); }
+      }));
+      elements.periodSeg.addEventListener('keydown', function(e) {
+        if (!/^Arrow(Left|Right|Up|Down)$/.test(e.key)) return;
+        e.preventDefault();
+        setPeriod(billMonths === 2 ? 1 : 2);
+        scheduleSummary();
+        elements.periodSeg.querySelector(`[data-months="${billMonths}"]`).focus();
+      });
+    }
+
     // Preset pills (always in units)
     elements.presetPills.forEach(pill => {
       pill.addEventListener('click', function() {
+        // Presets are units a month
         currentUnits = parseInt(this.getAttribute('data-units'), 10);
-        currentBill = isBillMode ? Math.round(billFor(currentUnits)) : null;
-        if (isBillMode) currentUnits = unitsFor(currentBill);
+        currentBill = isBillMode ? billFor(currentUnits) : null;
         billMemo = null;
         setHint(defaultHint());
         syncInputs();
@@ -385,21 +425,54 @@ window.SolarCalculator = (function() {
     if (isBillMode) {
       // Back from Units with the same units: give back the exact bill that was typed (3500, not 3499)
       if (billMemo && Math.round(currentUnits) === billMemo.units) currentBill = billMemo.bill;
-      else currentBill = Math.round(billFor(currentUnits));
+      else currentBill = billFor(currentUnits);
       currentUnits = unitsFor(currentBill);
       billMemo = null;
-      elements.unitLabel.textContent = "/ month";
-      if (elements.fieldLabel) elements.fieldLabel.textContent = "Average Monthly Electricity Bill";
     } else {
       if (wasBill && currentBill != null) billMemo = { bill: currentBill, units: Math.round(currentUnits) };
       currentBill = null;
-      currentUnits = Math.round(currentUnits);
-      elements.unitLabel.textContent = "Units";
-      if (elements.fieldLabel) elements.fieldLabel.textContent = "Monthly Electricity Consumption";
+      currentUnits = Math.round(currentUnits * billMonths) / billMonths;
     }
+    setLabels();
     setHint(defaultHint());
     syncInputs();
     renderCalculations();
+  }
+
+  // Words around the number box for the mode and billing period
+  function setLabels() {
+    if (isBillMode) {
+      elements.unitLabel.textContent = billMonths === 2 ? '/ 2 months' : '/ month';
+      if (elements.fieldLabel) elements.fieldLabel.textContent = billMonths === 2 ? 'Your KSEB bill for 2 months' : 'Your monthly KSEB bill';
+    } else {
+      elements.unitLabel.textContent = 'Units';
+      if (elements.fieldLabel) elements.fieldLabel.textContent = billMonths === 2 ? 'Units on your bill (2 months)' : 'Units used in a month';
+    }
+  }
+
+  // The bill or units typed cover `months` (1 or 2). The number in the box stays the same.
+  function setPeriod(months, quiet) {
+    billMonths = months === 1 ? 1 : 2;
+    if (elements.periodSeg) {
+      elements.periodSeg.classList.toggle('left', billMonths === 2);
+      elements.periodBtns.forEach(btn => {
+        const on = parseInt(btn.getAttribute('data-months'), 10) === billMonths;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-checked', String(on));
+        btn.tabIndex = on ? 0 : -1;
+      });
+    }
+    if (quiet) return;
+    const typed = parseFloat(elements.numberInput.value);
+    if (typed > 0) {
+      if (isBillMode) { currentBill = Math.min(typed, maxBill()); currentUnits = unitsFor(currentBill); }
+      else currentUnits = Math.min(typed, maxUnits() * billMonths) / billMonths;
+    }
+    billMemo = null;
+    setLabels();
+    setHint(defaultHint());
+    syncInputs();
+    changed();
   }
 
   function getSelectedState() {
@@ -409,7 +482,7 @@ window.SolarCalculator = (function() {
   /**
    * Pure engineering calculation engine
    */
-  function compute(monthlyUnits, stateObj) {
+  function compute(monthlyUnits, stateObj, months) {
     const config = SOORYAVAMSHI_CONFIG.calculator;
     // A year of use spread over 365 days (monthly / 30 overstated the year by 5 days, about 1.4%,
     // because generation below is counted over 365 days)
@@ -447,13 +520,11 @@ window.SolarCalculator = (function() {
       inverterCap = `${Math.ceil(recommendedKw)} kW Commercial Array`; inverterKw = Math.ceil(recommendedKw); inverterPhase = "three phase, commercial";
     }
 
-    // Financial & Environmental returns, on KSEB's slab tariff.
-    // With net metering the bill after solar is the bill for the units solar doesn't cover (just the
-    // fixed charge when it covers them all). Never more than 90% of the bill: fixed charges and meter rent stay.
-    const yearlyBill = billFor(monthlyUnits) * 12;
-    const residualMonthlyUnits = Math.max(0, monthlyUnits - annualGen / 12);
-    const generationValue = yearlyBill - billFor(residualMonthlyUnits) * 12;
-    const annualSavings = Math.floor(Math.min(generationValue, yearlyBill * SAVINGS_SHARE) / 100) * 100;
+    // Financial & Environmental returns: the KSEB bill before solar minus the bill after solar
+    // (fixed charge and meter rent stay; surplus beyond the home's own use isn't counted)
+    const period = months === 1 ? 1 : 2;
+    const annualSavings = Math.floor(window.SvKsebBill.yearlySaving(monthlyUnits, annualGen / 12, period).yearlySaving / 100) * 100;
+    const generationValue = annualSavings;
     const monthlySavings = Math.round(annualSavings / 12);
     const co2Offset = ((annualGen * config.co2OffsetPerKwhKg) / 1000).toFixed(1);
 
@@ -471,7 +542,6 @@ window.SolarCalculator = (function() {
       inverterKw,
       inverterPhase,
       generationValue,
-      residualMonthlyUnits,
       annualSavingsValue: annualSavings,
       annualSavings: `₹${annualSavings.toLocaleString('en-IN')}`,
       monthlySavings: `₹${monthlySavings.toLocaleString('en-IN')}`,
@@ -479,28 +549,60 @@ window.SolarCalculator = (function() {
     };
   }
 
-  // The estimate as the visitor sees it (the typed bill wins over units x tariff)
+  // The estimate as the visitor sees it (the typed bill wins over the bill worked out from units)
   function currentEstimate() {
-    const results = compute(Math.round(currentUnits), getSelectedState());
-    const bill = monthlyBill();
-    const yearlyBill = Math.round(bill * 12);
-    // Savings: the bill the visitor gave less the KSEB bill for what solar leaves, never above 90% of it
-    const solarValue = yearlyBill - billFor(results.residualMonthlyUnits) * 12;
-    const capped = solarValue >= yearlyBill * SAVINGS_SHARE;
-    const savings = Math.max(0, Math.floor(Math.min(solarValue, yearlyBill * SAVINGS_SHARE) / 100) * 100);
+    const results = compute(Math.round(currentUnits), getSelectedState(), billMonths);
+    const bill = periodBill();
     // A bill worked out from units is shown to the nearest ₹10 (₹3,500, not ₹3,499)
     const shownBill = isBillMode ? Math.round(bill) : Math.round(bill / 10) * 10;
+    // Savings: the bill before solar (as typed, or KSEB's bill for these units) minus the bill after solar
+    const annualGen = parseInt(String(results.annualGen).replace(/,/g, ''), 10) || 0;
+    const s = window.SvKsebBill.yearlySaving(results.monthlyUnits, annualGen / 12, billMonths, isBillMode ? bill : null);
+    const yearlyBill = Math.round(s.yearlyBill);
+    const savings = Math.floor(s.yearlySaving / 100) * 100;
     return {
       results,
       kw: results.recommendedKw,
       panels: results.panelCount,
-      units: results.monthlyUnits,
-      bill: shownBill,
+      units: results.monthlyUnits,          // a month
+      periodUnits: Math.round(currentUnits * billMonths),
+      bill: shownBill,                      // for the billing period
+      months: billMonths,
       mode: isBillMode ? 'bill' : 'units',
-      yearlyBill: isBillMode ? yearlyBill : shownBill * 12,
+      yearlyBill,
       savings,
-      share: capped ? Math.round(SAVINGS_SHARE * 100) : (yearlyBill > 0 ? Math.round(savings / yearlyBill * 100) : 0)
+      share: yearlyBill > 0 ? Math.min(100, Math.round(savings / yearlyBill * 100)) : 0
     };
+  }
+
+  // "₹9,900 bill for 2 months" / "₹4,950 monthly bill"
+  function billWords(est) {
+    return est.months === 2 ? `₹${fmt(est.bill)} bill for 2 months` : `₹${fmt(est.bill)} monthly bill`;
+  }
+
+  // The bill worked out, line by line, under the formula
+  function renderBillBreakdown(est) {
+    if (!elements.billBreakdown) return;
+    const b = window.SvKsebBill.breakdown(est.units, est.months);
+    const t = window.SvKsebBill.tariff();
+    const per = est.months === 2 ? 'for 2 months' : 'for the month';
+    const rows = [
+      ['Units ' + per, `${fmt(b.periodUnits)} (${fmt(est.units)} a month)`],
+      [b.telescopic ? 'Energy charge (slab rates)' : `Energy charge (all units at ₹${b.slabRate.toFixed(2)})`, `₹${fmt(b.energy)}`],
+      ['Fixed charge', `₹${fmt(b.fixed)}`],
+      [`Electricity duty (${Math.round(t.electricityDuty * 100)}%)`, `₹${fmt(b.duty)}`],
+      ['Fuel surcharge', `₹${fmt(b.fuel)}`],
+      ['Meter rent', `₹${fmt(b.meterRent)}`],
+      ['KSEB bill ' + per, `₹${fmt(Math.round(b.total))}`]
+    ];
+    let html = rows.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
+    // A typed bill can fall in the jump between two slabs (above 250, 300, 350, 400 or 500 units a month
+    // every unit moves to a higher rate), so no number of units gives exactly that bill
+    if (est.mode === 'bill' && Math.abs(est.bill - b.total) > Math.max(30, b.total * 0.01)) {
+      const next = window.SvKsebBill.billForUnits(Math.floor(est.units) + 1, est.months);
+      html += `<dt class="bd-note">Your ₹${fmt(est.bill)} is between KSEB slabs: bills from ₹${fmt(Math.round(b.total))} to ₹${fmt(next)} all mean about ${fmt(est.units)} units a month. Use the Units tab for an exact figure.</dt>`;
+    }
+    elements.billBreakdown.innerHTML = html;
   }
 
   function setText(el, text) { if (el) el.textContent = text; }
@@ -512,8 +614,10 @@ window.SolarCalculator = (function() {
     // Update Hero badge
     setText(elements.heroKw, `${results.recommendedKw} kW`);
     setText(elements.heroKwSub, est.mode === 'bill'
-      ? `For your ₹${fmt(est.bill)} monthly bill (about ${fmt(est.units)} units a month).`
-      : `For your ${fmt(est.units)} units a month (a bill of about ₹${fmt(est.bill)}).`);
+      ? `For your ${billWords(est)} (about ${fmt(est.units)} units a month).`
+      : (est.months === 2
+        ? `For ${fmt(est.periodUnits)} units in 2 months (a KSEB bill of about ₹${fmt(est.bill)}).`
+        : `For your ${fmt(est.units)} units a month (a KSEB bill of about ₹${fmt(est.bill)}).`));
 
     // Circular gauge (log scale, so 3 kW homes and 250 kW plants both read clearly)
     if (elements.gaugeFill) {
@@ -534,7 +638,7 @@ window.SolarCalculator = (function() {
     setText(elements.inverterCap, `${results.inverterKw} kW`);
     setText(elements.inverterNote, results.inverterPhase);
     setText(elements.annualSavings, `₹${fmt(est.savings)}`);
-    setText(elements.savingsNote, `up to ${est.share}% of your ₹${fmt(est.yearlyBill)} bill`);
+    setText(elements.savingsNote, `about ${est.share}% of your ₹${fmt(est.yearlyBill)} yearly bill`);
     setText(elements.co2Offset, results.co2Offset);
 
     // Render interactive solar panel array
@@ -545,6 +649,7 @@ window.SolarCalculator = (function() {
     setText(elements.formulaSunHours, `${results.effectiveSunHours} hrs`);
     setText(elements.formulaDerate, `${results.systemDerate}%`);
     setText(elements.formulaResult, `${results.recommendedKw} kWp`);
+    renderBillBreakdown(est);
 
     updateBookingLinks(est);
     updateWhatsAppLinks(est);
@@ -594,7 +699,7 @@ window.SolarCalculator = (function() {
     clearTimeout(summaryTimer);
     summaryTimer = setTimeout(function() {
       const est = currentEstimate();
-      elements.summary.textContent = `${est.kw} kilowatt system, ${est.panels} panels, yearly savings up to ₹${fmt(est.savings)}.`;
+      elements.summary.textContent = `${est.kw} kilowatt system, ${est.panels} panels, yearly savings about ₹${fmt(est.savings)}.`;
     }, 900);
   }
 
@@ -609,7 +714,8 @@ window.SolarCalculator = (function() {
   // records link addresses (the privacy page says it doesn't see what visitors type into the form).
   function bookingHref(est) {
     const p = new URLSearchParams();
-    if (est.mode === 'bill') p.set('bill', est.bill); else p.set('units', est.units);
+    // The form asks for a monthly figure: a monthly bill as typed, otherwise units a month
+    if (est.mode === 'bill' && est.months === 1) p.set('bill', est.bill); else p.set('units', est.units);
     p.set('kw', est.kw);
     const loc = urlParam('location');
     const pin = urlParam('pin').replace(/\D/g, '');
@@ -631,8 +737,8 @@ window.SolarCalculator = (function() {
   function whatsappText(est) {
     est = est || currentEstimate();
     const usage = est.mode === 'bill'
-      ? `Monthly bill: ₹${fmt(est.bill)} (about ${fmt(est.units)} units)`
-      : `Monthly use: ${fmt(est.units)} units (bill about ₹${fmt(est.bill)})`;
+      ? `KSEB bill: ${billWords(est)} (about ${fmt(est.units)} units a month)`
+      : `Use: ${fmt(est.units)} units a month (KSEB bill about ₹${fmt(est.bill)} ${est.months === 2 ? 'for 2 months' : 'a month'})`;
     return [
       'Hi, I used the solar calculator on suryavamshi.com.',
       usage,
@@ -658,7 +764,8 @@ window.SolarCalculator = (function() {
 
   function estimateForForm(est) {
     est = est || currentEstimate();
-    return { kw: est.kw, panels: est.panels, bill: est.mode === 'bill' ? est.bill : null, units: est.mode === 'units' ? est.units : null };
+    const asBill = est.mode === 'bill' && est.months === 1;
+    return { kw: est.kw, panels: est.panels, bill: asBill ? est.bill : null, units: asBill ? null : est.units };
   }
 
   function prefillForm() {
@@ -668,15 +775,17 @@ window.SolarCalculator = (function() {
 
     if (monthlyInput) {
       // Carry over whichever the visitor used: their bill, or their units
-      if (window.svSetUsageMode) window.svSetUsageMode(est.mode);
-      monthlyInput.value = est.mode === 'bill' ? est.bill : est.units;
+      // The form asks for a monthly figure: a monthly bill as typed, otherwise units a month
+      const asBill = est.mode === 'bill' && est.months === 1;
+      if (window.svSetUsageMode) window.svSetUsageMode(asBill ? 'bill' : 'units');
+      monthlyInput.value = asBill ? est.bill : est.units;
       monthlyInput.dataset.autoValue = String(monthlyInput.value);
     }
 
     if (msgInput) {
       const usage = est.mode === 'bill'
-        ? `my monthly bill of about ₹${fmt(est.bill)} (about ${fmt(est.units)} units)`
-        : `my monthly use of ${fmt(est.units)} units (a bill of about ₹${fmt(est.bill)})`;
+        ? `my KSEB ${billWords(est)} (about ${fmt(est.units)} units a month)`
+        : `my use of ${fmt(est.units)} units a month (a KSEB bill of about ₹${fmt(est.bill)} ${est.months === 2 ? 'for 2 months' : 'a month'})`;
       const text = `I used the solar calculator: about ${est.kw} kW (${est.panels} panels, about ${fmt(est.results.roofSpaceSqFt)} sq ft of roof) for ${usage}. Please arrange a free site visit.`;
       // Don't overwrite something the visitor wrote themselves
       if (!msgInput.value.trim() || msgInput.value === msgInput.dataset.autoText) {
@@ -737,13 +846,13 @@ window.SolarCalculator = (function() {
     init,
     compute,
     getCurrentResults: function() {
-      return compute(Math.round(currentUnits), getSelectedState());
+      return compute(Math.round(currentUnits), getSelectedState(), billMonths);
     },
     // The visitor's estimate for the form's WhatsApp links, or null until they have given a bill or units
     getEstimate: function() {
       if (!ready || !(userSet || formPrefilled)) return null;
       const est = currentEstimate();
-      return { kw: est.kw, panels: est.panels, bill: est.bill, units: est.units, mode: est.mode };
+      return { kw: est.kw, panels: est.panels, bill: est.bill, units: est.units, mode: est.mode, months: est.months };
     },
     whatsappText: function() { return ready ? whatsappText() : ''; },
     openForm: function() { openForm(true); },

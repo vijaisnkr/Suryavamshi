@@ -1,0 +1,62 @@
+# Once a month, checks KSEB's published LT-1 Domestic tariff against the rates the
+# website's solar calculator uses (js/config.js, between the KSEB_TARIFF markers).
+#  - Rates unchanged: nothing happens.
+#  - Rates changed: opens a pull request that updates js/config.js. Review it and merge
+#    it to put the new rates on the website.
+#  - KSEB's page couldn't be read (moved, redesigned or offline): opens an issue so
+#    someone can check by hand. Nothing on the website changes.
+# The fuel surcharge changes every month by a few paise and isn't read automatically;
+# update "fuelSurcharge" in js/config.js when KSEB announces a new rate.
+name: Check KSEB tariff
+
+on:
+  schedule:
+    - cron: "41 4 3 * *"   # 3rd of every month, 04:41 UTC (10:11 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compare KSEB's tariff page with js/config.js
+        id: check
+        run: python3 tools/kseb-tariff/check_tariff.py --write
+
+      - name: Open a pull request with the new rates
+        if: steps.check.outputs.status == 'changed'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: kseb-tariff-update
+          delete-branch: true
+          commit-message: "Update KSEB domestic tariff from kseb.in"
+          title: "KSEB tariff changed: update the solar calculator's rates"
+          body: |
+            The monthly tariff check found new figures on KSEB's LT-1 Domestic tariff page.
+
+            ${{ steps.check.outputs.summary }}
+
+            Please compare with KSEB's page before merging: ${{ github.server_url }}/${{ github.repository }}/blob/main/js/config.js
+            Merging this puts the new rates on the website's calculator, home page estimate and enquiry form.
+            The fuel surcharge isn't read automatically; check it too.
+
+      - name: Open an issue if KSEB's page couldn't be read
+        if: steps.check.outputs.status == 'failed'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY: ${{ steps.check.outputs.summary }}
+        run: |
+          title="Monthly KSEB tariff check couldn't read KSEB's page"
+          if gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number' | grep -q .; then
+            echo "An issue is already open."
+          else
+            gh issue create --title "$title" --body "$SUMMARY
+
+          KSEB may have moved or redesigned its tariff page. Please check the current LT-1 Domestic tariff on kseb.in by hand, update \"ksebTariff\" in js/config.js if it changed, and update \"sourceUrl\" there if the page moved."
+          fi

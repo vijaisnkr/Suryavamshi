@@ -50,7 +50,8 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="css/daylight.css?v=13.8">
+  <link rel="stylesheet" href="css/daylight.css?v=13.9">
+  <link rel="stylesheet" href="css/library.css?v=1.0">
   <link rel="stylesheet" href="css/sv-select.css?v=1.0">
 
   <script type="application/ld+json">
@@ -149,6 +150,7 @@
       </a>
       <nav class="nav-main" aria-label="Main">
         <a href="./" class="nav-item-link">Home</a>
+        <a href="library/" class="nav-item-link">Solar Library</a>
         <a href="calculator.html" class="nav-item-link current" aria-current="page">Solar Calculator</a>
         <a href="equipment.html" class="nav-item-link">Equipment</a>
         <a href="./#kseb-section" class="nav-item-link">KSEB Feasibility</a>
@@ -174,6 +176,7 @@
     <div class="drawer-badge"><svg class="ic" style="color:var(--accent-ink)"><use href="#i-rupee"/></svg><div><strong>Up to ₹78,000 subsidy</strong>PM Surya Ghar paperwork handled for you</div></div>
     <nav class="drawer-links">
       <a class="mobile-nav-link" href="./"><svg class="ic"><use href="#i-home"/></svg>Home</a>
+      <a class="mobile-nav-link" href="library/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>Solar Library</a>
       <a class="mobile-nav-link" href="calculator.html"><svg class="ic"><use href="#i-calc"/></svg>Solar Calculator</a>
       <a class="mobile-nav-link" href="pm-surya-ghar-subsidy-kerala.html"><svg class="ic"><use href="#i-rupee"/></svg>PM Surya Ghar Subsidy</a>
       <a class="mobile-nav-link" href="./#kseb-section"><svg class="ic"><use href="#i-bolt"/></svg>Check KSEB Feasibility</a>
@@ -212,40 +215,49 @@
           <div class="calc-in">
             <div>
               <h2><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>Your Home Energy Profile</h2>
-              <p class="muted" style="margin-top:6px">Type your monthly bill or units, or drag the slider. Your result updates as you go.</p>
+              <p class="muted" style="margin-top:6px">Type the amount or units on your KSEB bill, or drag the slider. Your result updates as you go.</p>
             </div>
 
-            <div class="seg bill" id="calcModeSeg" role="radiogroup" aria-label="Enter your monthly">
-              <button type="button" class="calc-tab-btn active" id="tabBillMode" role="radio" aria-checked="true">Monthly Bill (₹)</button>
-              <button type="button" class="calc-tab-btn" id="tabUnitsMode" role="radio" aria-checked="false" tabindex="-1">Monthly Units (kWh)</button>
+            <div class="seg bill" id="calcModeSeg" role="radiogroup" aria-label="Enter your">
+              <button type="button" class="calc-tab-btn active" id="tabBillMode" role="radio" aria-checked="true">KSEB Bill (₹)</button>
+              <button type="button" class="calc-tab-btn" id="tabUnitsMode" role="radio" aria-checked="false" tabindex="-1">Units (kWh)</button>
+            </div>
+
+            <div class="period-row">
+              <span class="label-sm" id="calcPeriodLabel">Your bill covers</span>
+              <div class="seg seg-sm left" id="calcPeriodSeg" role="radiogroup" aria-labelledby="calcPeriodLabel">
+                <button type="button" class="active" data-months="2" role="radio" aria-checked="true">2 months</button>
+                <button type="button" data-months="1" role="radio" aria-checked="false" tabindex="-1">1 month</button>
+              </div>
+              <span class="period-note">KSEB bills most homes every two months.</span>
             </div>
 
             <div>
               <span class="label-sm" id="calcPresetsLabel">Quick household presets</span>
               <div class="presets" role="group" aria-labelledby="calcPresetsLabel">
-                <button type="button" class="preset-pill" data-units="150" aria-pressed="false">150 Units (1-2 BHK)</button>
-                <button type="button" class="preset-pill" data-units="300" aria-pressed="false">300 Units (2-3 BHK)</button>
-                <button type="button" class="preset-pill active" data-units="400" aria-pressed="true">400 Units (Standard)</button>
-                <button type="button" class="preset-pill" data-units="600" aria-pressed="false">600 Units (3+ ACs)</button>
-                <button type="button" class="preset-pill" data-units="1000" aria-pressed="false">1000 Units (Villa)</button>
+                <button type="button" class="preset-pill" data-units="150" aria-pressed="false">150 units/mo (1-2 BHK)</button>
+                <button type="button" class="preset-pill" data-units="300" aria-pressed="false">300 units/mo (2-3 BHK)</button>
+                <button type="button" class="preset-pill active" data-units="400" aria-pressed="true">400 units/mo (Standard)</button>
+                <button type="button" class="preset-pill" data-units="600" aria-pressed="false">600 units/mo (3+ ACs)</button>
+                <button type="button" class="preset-pill" data-units="1000" aria-pressed="false">1000 units/mo (Villa)</button>
               </div>
             </div>
 
             <div class="field">
               <div class="value-row">
-                <label for="calcUnitsInput" class="calc-field-label">Monthly Electricity Consumption</label>
+                <label for="calcUnitsInput" class="calc-field-label">Your KSEB bill for 2 months</label>
                 <div class="big-input">
                   <span class="cur" id="calcCurrency" hidden>₹</span>
                   <input type="number" id="calcUnitsInput" value="400" min="0" step="1" inputmode="numeric" aria-describedby="calcInputHint">
                   <span class="unit-tag" id="calcUnitLabel">Units</span>
                 </div>
               </div>
-              <div class="input-hint" id="calcInputHint">KSEB bills cover two months: enter half the figure on your bill.</div>
+              <div class="input-hint" id="calcInputHint">Type the amount on your bill, or drag the slider.</div>
               <input type="range" id="calcUnitsSlider" class="calc-range-slider" min="0" max="1000" value="385" step="1" aria-label="Monthly bill">
               <div class="ticks" id="calcTicks" aria-hidden="true"><span>₹230</span><span>₹3.4k</span><span>₹6.9k</span><span>₹10k</span></div>
             </div>
 
-            <p class="calc-region-note"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Bills are worked out on KSEB’s domestic slab tariff (2025–27), with 10% electricity duty and the single-phase fixed charge.</p>
+            <p class="calc-region-note"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Units and bills use KSEB’s domestic tariff (2025–27 slab rates, single-phase fixed charge, fuel surcharge, meter rent and 10% duty). Indicative only: your actual bill may differ.</p>
 
             <span class="live"><i></i>Live calculations update instantly as you adjust</span>
           </div>
@@ -274,9 +286,9 @@
               <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-grid"/></svg></span><span class="ml">Panels</span><span class="mv" id="resultPanelCount">6 panels</span><span class="ms">550 W each</span></div>
               <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-home"/></svg></span><span class="ml">Roof space</span><span class="mv" id="resultRoofSpace">330 sq ft</span><span class="ms" id="resultRoofNote">about 31 m², free of shade</span></div>
               <div class="metric"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-chip"/></svg></span><span class="ml">Inverter</span><span class="mv" id="resultInverterCap">3.3 kW</span><span class="ms" id="resultInverterNote">single phase</span></div>
-              <div class="metric good"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-rupee"/></svg></span><span class="ml">Yearly savings</span><span class="mv" id="resultAnnualSavings">₹40,500</span><span class="ms" id="resultSavingsNote">up to 90% of your ₹45,096 bill</span></div>
+              <div class="metric good"><span class="mi" aria-hidden="true"><svg class="ic"><use href="#i-rupee"/></svg></span><span class="ml">Yearly savings</span><span class="mv" id="resultAnnualSavings">₹40,500</span><span class="ms" id="resultSavingsNote">of your yearly KSEB bill</span></div>
             </div>
-            <p class="calc-note">Solar cuts your KSEB bill by up to 90%. Fixed charges and meter rent stay on it.</p>
+            <p class="calc-note">Estimated savings: your KSEB bill before solar minus the bill after it, with net metering. We count solar against at most 90% of your units, and the fixed charge and meter rent stay on the bill.</p>
 
             <div class="modules">
               <div class="row"><span>Modules</span><span class="tagp" id="resultPanelCountTag">6 x 550W Modules</span></div>
@@ -291,6 +303,8 @@
                 <dt>Performance ratio</dt><dd id="formulaDerate">82%</dd>
                 <dt>Daily ÷ (sun hours × ratio)</dt><dd id="formulaResult">3.3 kWp</dd>
               </dl>
+              <p class="formula-h">Your KSEB bill, worked out</p>
+              <dl id="calcBillBreakdown" aria-label="Your KSEB bill, worked out"></dl>
             </details>
 
             <div class="calc-actions">
@@ -409,6 +423,15 @@
         <a class="btn btn-sun" href="contact.html" data-reveal>Request Free Site Assessment <svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
     </section>
+    <!-- SOLAR LIBRARY LINKS:START (generated by tools/library/build.py) -->
+    <section class="section lib-related" aria-labelledby="lib-related-h">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">From the Solar Library</span><h2 id="lib-related-h">Learn more about <span class="serif">solar.</span></h2></div>
+        <div class="lib-cards"><a class="card lib-card" href="library/how-to-size-a-solar-system.html"><span class="lc-k">Systems &amp; design</span><strong>How to size a rooftop solar system</strong><span>The right system size comes from your electricity use, your roof and the rules for your connection. Here is the method installers use, step by step.</span></a><a class="card lib-card" href="library/how-much-power-does-solar-produce.html"><span class="lc-k">Solar basics</span><strong>How much electricity does a solar system produce?</strong><span>Generation depends on sunlight, panel temperature, shade, dust and equipment losses. Engineers bundle these into a &quot;performance ratio&quot; to turn system size into units per day.</span></a><a class="card lib-card" href="library/solar-cost-and-payback.html"><span class="lc-k">Cost &amp; finance</span><strong>Solar cost, savings and payback</strong><span>What makes up the price of a rooftop system, how savings are calculated, and how to work out payback and cost per unit for yourself, without relying on anyone&#x27;s promises.</span></a><a class="card lib-card" href="library/kw-vs-kwh.html"><span class="lc-k">Solar basics</span><strong>kW vs kWh, and what a “unit” is</strong><span>Kilowatts (kW) measure power, the rate of energy flow. Kilowatt-hours (kWh) measure energy, the amount used over time. One kWh is the &quot;unit&quot; on your KSEB bill.</span></a></div>
+        <p class="lib-related-more"><a href="library/">Browse all 34 articles</a> · <a href="library/glossary.html">Solar glossary A to Z</a></p>
+      </div>
+    </section>
+    <!-- SOLAR LIBRARY LINKS:END -->
   </main>
 
   <!-- FOOTER -->
@@ -429,6 +452,8 @@
       <div>
         <h4>Explore</h4>
         <ul>
+          <li><a href="library/">Solar Library</a></li>
+          <li><a href="library/glossary.html">Solar glossary</a></li>
           <li><a href="calculator.html">Solar Calculator</a></li>
           <li><a href="./#kseb-section">KSEB Grid Feasibility</a></li>
           <li><a href="equipment.html">Equipment</a></li>
@@ -524,10 +549,10 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/config.js?v=12.4"></script>
-  <script src="js/calculator.js?v=12.7"></script>
+  <script src="js/config.js?v=12.5"></script>
+  <script src="js/calculator.js?v=13.0"></script>
   <script src="js/app.js?v=12.3"></script>
-  <script src="js/premium.js?v=12.9"></script>
+  <script src="js/premium.js?v=13.0"></script>
   <script src="js/sv-select.js?v=1.0"></script>
   <script src="js/analytics.js?v=1.7"></script>
   <script src="js/supabase-config.js?v=12.0"></script>
