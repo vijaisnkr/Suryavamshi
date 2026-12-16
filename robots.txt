@@ -8,5 +8,6 @@ Allow: /
 Disallow: /admin.html
 Disallow: /login.html
 Disallow: /set-password.html
+Disallow: /crm/
 
 Sitemap: https://suryavamshi.com/sitemap.xml

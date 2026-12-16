@@ -20,3 +20,11 @@ jobs:
             -H "apikey: sb_publishable_mxMYpObR0l_Sl5UKK2a8IA_FSSHCFXu")
           echo "Supabase answered HTTP $status"
           test "$status" = "200"
+
+      - name: Query the CRM database with its public key
+        run: |
+          status=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 \
+            "https://uhmgolbszdlzspyctuqi.supabase.co/rest/v1/leads?select=id&limit=1" \
+            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVobWdvbGJzemRsenNweWN0dXFpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczOTQzNzEsImV4cCI6MjExMjk3MDM3MX0.h4XGHuIDnxrk6RhMUtkTXsFXHP48Qvgld2nSt6o5ufo")
+          echo "CRM Supabase answered HTTP $status"
+          test "$status" = "200"
